@@ -6,7 +6,12 @@ window.CONTENIDO = {
    "codigo": "INICIO",
    "titulo": "Una conversación honesta sobre Dios y sobre Jesús",
    "tipo": "selector",
-   "botones": [],
+   "botones": [
+    {
+     "etiqueta": "🏺 Solo quiero ver qué se ha descubierto sobre la Biblia",
+     "destino": "X0"
+    }
+   ],
    "cuerpo": "Bienvenido. Esta página no es un sermón. Es una conversación: te haremos preguntas, te mostraremos razones y **tú decides**.\n\n- No te pediremos tu nombre ni tu correo.\n- Tus respuestas se quedan en tu navegador; no se envían a nadie.\n- Puedes salir cuando quieras, y volver donde lo dejaste.\n- En cualquier momento puedes pulsar **\"Pero ¿y…?\"** para ver la respuesta a tu objeción favorita.\n\n**Para empezar, ¿desde dónde partes?**",
    "opciones": [
     {
@@ -17,6 +22,11 @@ window.CONTENIDO = {
     {
      "etiqueta": "**No sé si Dios existe**",
      "destino": "B1",
+     "respuesta": null
+    },
+    {
+     "etiqueta": "**La Biblia me parece un cuento de hadas**",
+     "destino": "L0",
      "respuesta": null
     },
     {
@@ -60,8 +70,9 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
-   "botones_txt": "cada opción lleva a su ruta"
+   "botones_txt": "[🏺 Solo quiero ver qué se ha descubierto sobre la Biblia → X0]"
   },
   "INICIO2": {
    "codigo": "INICIO2",
@@ -76,6 +87,11 @@ window.CONTENIDO = {
      "respuesta": null
     },
     {
+     "etiqueta": "**Que todo eso de la Biblia me suena a cuento de hadas**",
+     "destino": "L0",
+     "respuesta": null
+    },
+    {
      "etiqueta": "**El sufrimiento del mundo, o lo que he visto en la religión**",
      "destino": "H0",
      "respuesta": null
@@ -86,6 +102,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "cada opción lleva a su ruta"
   },
@@ -96,10 +113,10 @@ window.CONTENIDO = {
    "botones": [
     {
      "etiqueta": "Vale, veamos",
-     "destino": "A1"
+     "destino": "A0b"
     }
    ],
-   "cuerpo": "Si no crees en Dios porque no ves pruebas, esta página no va a pedirte que \"simplemente tengas fe\".\n\nAl contrario. El cristianismo, a diferencia de casi todas las religiones, se juega **todo** a un hecho histórico que se puede investigar. Pablo lo escribió sin rodeos:\n\n> \"Si Cristo no resucitó, vana es entonces nuestra predicación, vana es también vuestra fe.\" *(1 Corintios 15:14)*\n\nEs decir: **si alguien demuestra que Jesús no resucitó, el cristianismo cae.** Pocas creencias se exponen así.\n\nTe proponemos un trato justo. Mira los argumentos con el mismo rigor que aplicarías a cualquier teoría. Si alguno falla, dínoslo: cada pantalla tiene un botón **\"Pero ¿y…?\"**.",
+   "cuerpo": "Si no crees en Dios porque no ves pruebas, esta página no va a pedirte que \"simplemente tengas fe\".\n\nAl contrario. El cristianismo, a diferencia de casi todas las religiones, se juega **todo** a un hecho histórico que se puede investigar. Pablo lo escribió sin rodeos:\n\n> \"Si Cristo no resucitó, vana es entonces nuestra predicación, vana es también vuestra fe.\" *(1 Corintios 15:14)*\n\nEs decir: **si alguien demuestra que Jesús no resucitó, el cristianismo cae.** Pocas creencias se exponen así.\n\nTe proponemos un trato justo. Mira los argumentos con el mismo rigor que aplicarías a cualquier teoría. Si alguno no te convence, di que no: lo tendremos en cuenta. Y si tienes una objeción, búscala arriba, en el botón **\"Pero ¿y…?\"**.",
    "opciones": [],
    "comun": "",
    "desplegables": [],
@@ -108,8 +125,55 @@ window.CONTENIDO = {
    ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
-   "botones_txt": "[Vale, veamos → A1] · [📚 Fuente]"
+   "botones_txt": "[Vale, veamos → A0b] · [📚 Fuente]"
+  },
+  "A0b": {
+   "codigo": "A0b",
+   "titulo": "¿Qué te haría cambiar de opinión?",
+   "tipo": "selector",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "A1"
+    },
+    {
+     "etiqueta": "Llévame directo a Jesús y la resurrección",
+     "destino": "J1"
+    }
+   ],
+   "cuerpo": "Un buen científico sabe de antemano qué dato le haría abandonar su teoría. Nosotros ya te dijimos el nuestro: si Jesús no resucitó, estamos equivocados.\n\nAhora te toca a ti. **¿Qué te haría tomarte en serio que Dios existe?** Al final te recordaremos tu respuesta.",
+   "opciones": [
+    {
+     "etiqueta": "**Un hecho histórico sólido**",
+     "destino": null,
+     "respuesta": "Es justo, y el cristianismo lo acepta como prueba. Puedes ir ya a esa parte con el botón de abajo, o ver antes unas pistas sobre si Dios existe."
+    },
+    {
+     "etiqueta": "**Una buena explicación de por qué existe todo**",
+     "destino": null,
+     "respuesta": "Entonces empieza por aquí: las próximas pantallas tratan justo de eso."
+    },
+    {
+     "etiqueta": "**Que Dios se me mostrara de alguna forma**",
+     "destino": null,
+     "respuesta": "Es muy humano, y una página no puede hacerlo por Él. Lo que sí podemos es enseñarte dónde decimos que ya se mostró. Al final te propondremos una forma de pedírselo."
+    },
+    {
+     "etiqueta": "**Nada, la verdad**",
+     "destino": null,
+     "respuesta": "Gracias por la franqueza. Solo una pregunta, que también nos hacemos nosotros: si ninguna prueba pudiera cambiar lo que pienso, ¿es una conclusión o un punto de partida?"
+    }
+   ],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "hechos": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → A1] · [Llévame directo a Jesús y la resurrección → J1]"
   },
   "A1": {
    "codigo": "A1",
@@ -141,6 +205,7 @@ window.CONTENIDO = {
    ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "las 3 opciones → respuesta → A2 · [📚 Fuente]"
   },
@@ -161,6 +226,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "Sí / No / No estoy seguro → A2b"
   },
@@ -169,20 +235,21 @@ window.CONTENIDO = {
    "titulo": "El universo empezó a existir",
    "tipo": "acuerdo",
    "botones": [],
-   "cuerpo": "Hasta el siglo XX, muchos científicos y filósofos daban por hecho que el universo era eterno. Hoy la cosmología habla de un **principio**: el Big Bang, hace unos 13.800 millones de años. El primero que lo propuso fue Georges Lemaître, físico… y sacerdote.\n\nAdemás, en 2003 tres cosmólogos (Borde, Guth y Vilenkin) probaron un teorema: cualquier universo que, en promedio, se haya ido **expandiendo** **no puede extenderse infinitamente hacia el pasado**: tuvo un comienzo. Vilenkin lo resumió así: los cosmólogos \"ya no pueden esconderse\" tras la idea de un universo eterno.\n\n> **¿De acuerdo en que el universo empezó a existir?**",
+   "cuerpo": "Hasta el siglo XX, muchos científicos y filósofos daban por hecho que el universo era eterno y estático. Hoy sabemos que se expande desde un estado muy denso y caliente, el **Big Bang**, hace unos 13.800 millones de años. Uno de los primeros en proponerlo fue Georges Lemaître, físico y sacerdote.\n\nEn 2003, tres cosmólogos (Borde, Guth y Vilenkin) probaron un teorema: un universo que, en promedio, se expande **no puede llevar expandiéndose desde siempre**. Para Vilenkin, eso apunta a un comienzo.\n\n**Con honestidad:** el teorema no dice qué hubo en ese límite, y no todos sacan la misma conclusión. El propio Guth ha dicho que quizá el universo sea eterno, \"pero nadie lo sabe\". A nosotros nos parece que las pistas se inclinan hacia un principio.\n\n> **¿Te parece lo más razonable que el universo empezara a existir?**",
    "opciones": [],
    "comun": "",
    "desplegables": [
     {
      "titulo": "Lo que diría un escéptico:",
-     "cuerpo": "El teorema se aplica también a esos modelos si se expanden en promedio. Los modelos que lo esquivan son especulativos y tienen problemas propios. Lo honesto: **la evidencia disponible apunta a un principio.**"
+     "cuerpo": "Es posible, y hay físicos serios que lo estudian. El teorema se aplica también a esos modelos si se expanden en promedio; otros lo esquivan, pero por ahora son especulativos. Si este paso no te convence, responde que no: hay otras pistas que no dependen de él."
     }
    ],
    "fuentes": [
-    "**Fuentes:** A. Borde, A. Guth y A. Vilenkin, \"Inflationary Spacetimes Are Incomplete in Past Directions\", *Physical Review Letters* 90 (2003). A. Vilenkin, *Many Worlds in One* (2006), p. 176. G. Lemaître, \"The Beginning of the World from the Point of View of Quantum Theory\", *Nature* 127 (1931). Edad del universo: Planck Collaboration (2018)."
+    "**Fuentes:** A. Borde, A. Guth y A. Vilenkin, \"Inflationary Spacetimes Are Incomplete in Past Directions\", *Physical Review Letters* 90 (2003). A. Vilenkin, *Many Worlds in One* (2006), p. 176. La opinión de Guth: carteles mostrados por Sean Carroll en su debate con W. L. Craig (2014), [descritos aquí](https://scienceandculture.com/2014/08/the_borde-guth/). G. Lemaître, \"The Beginning of the World from the Point of View of Quantum Theory\", *Nature* 127 (1931). Edad del universo: Planck Collaboration (2018)."
    ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "Sí / No / No estoy seguro → A2c · [📚 Fuentes]"
   },
@@ -206,8 +273,14 @@ window.CONTENIDO = {
     }
    ],
    "fuentes": [],
-   "variantes": [],
+   "variantes": [
+    {
+     "cond": "Si en A2 dijo que no",
+     "texto": "En alguno de los dos pasos no dijiste que sí. Entonces esta conclusión **no te obliga**, y no la contaremos como tuya. Léela como lo que pensamos quienes sí los aceptamos."
+    }
+   ],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → A3]"
   },
@@ -221,7 +294,7 @@ window.CONTENIDO = {
      "destino": "A4"
     }
    ],
-   "cuerpo": "Las leyes de la física contienen constantes: la intensidad de la gravedad, la masa del electrón, la constante cosmológica… Los físicos han descubierto que muchas de ellas están en un margen **estrechísimo**. Si cambiaran un poco, no habría estrellas estables, ni química compleja, ni vida de ningún tipo.\n\nEsto **no lo discute nadie** en física: lo que se discute es **cómo explicarlo**.\n\n**¿Cuál es la mejor explicación?**",
+   "cuerpo": "Las leyes de la física contienen constantes: la intensidad de la gravedad, la masa del electrón, la constante cosmológica… Los físicos han descubierto que muchas de ellas parecen estar en un margen **estrecho**. Con otros valores, probablemente no habría estrellas estables, ni química compleja, ni vida.\n\n![](dibujo:diales)\n\nMuchos físicos, creyentes o no, ven aquí algo que pide explicación. Lo que se discute es **cuánto margen hay** y **por qué** es así.\n\n**¿Cuál es la mejor explicación?**",
    "opciones": [
     {
      "etiqueta": "**Necesidad física:** \"no podían ser de otra forma\".",
@@ -231,7 +304,7 @@ window.CONTENIDO = {
     {
      "etiqueta": "**Azar:** \"tuvimos suerte\".",
      "destino": null,
-     "respuesta": "El físico Roger Penrose (Nobel de Física 2020) calculó la probabilidad de que el universo empezara con el orden que tuvo: 1 entre 10 elevado a 10¹²³. Es solo una de las condiciones. Apelar a la suerte con esas cifras ya no es ciencia."
+     "respuesta": "El físico Roger Penrose (Nobel de Física 2020) calculó la probabilidad de que el universo empezara con el orden que tuvo: 1 entre 10 elevado a 10¹²³. Penrose no deduce de ahí que haya un Dios. Pero con cifras así, 'tuvimos suerte' explica muy poco."
     },
     {
      "etiqueta": "**Multiverso:** \"hay infinitos universos y nos tocó uno bueno\".",
@@ -247,10 +320,11 @@ window.CONTENIDO = {
    "comun": "",
    "desplegables": [],
    "fuentes": [
-    "**Fuentes:** L. Barnes y G. Lewis, *A Fortunate Universe* (Cambridge, 2016), una revisión rigurosa del ajuste fino. R. Penrose, *La nueva mente del emperador* (1989), cap. 7. F. Hoyle, *Engineering and Science* (noviembre de 1981)."
+    "**Fuentes:** L. Barnes y G. Lewis, *A Fortunate Universe* (Cambridge, 2016), a favor del ajuste fino. F. Adams, [\"The degree of fine-tuning in our universe – and others\"](https://arxiv.org/abs/1902.03928), *Physics Reports* (2019), que ve más margen del que suele decirse. R. Penrose, *La nueva mente del emperador* (1989), cap. 7. F. Hoyle, *Engineering and Science* (noviembre de 1981)."
    ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "cada opción → su respuesta → vuelve aquí · [Seguir → A4] · [📚 Fuentes]"
   },
@@ -268,20 +342,16 @@ window.CONTENIDO = {
    ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "Sí / No / No estoy seguro → A4b · [📚 Fuentes]"
   },
   "A4b": {
    "codigo": "A4b",
    "titulo": "Cortar la rama",
-   "tipo": "texto",
-   "botones": [
-    {
-     "etiqueta": "Continuar",
-     "destino": "A5"
-    }
-   ],
-   "cuerpo": "John Lennox, matemático de Oxford, lo compara con **serrar la rama en la que estás sentado**: usar la razón para concluir que la razón no es fiable.\n\nEl cristianismo ofrece una explicación sencilla de por qué funciona la ciencia: **la misma Mente** que hizo el universo hizo nuestra mente. Por eso el cosmos es **comprensible**. Por eso las matemáticas, que inventamos en una pizarra, describen galaxias. El físico Eugene Wigner (Nobel de Física 1963) lo llamó \"la irrazonable eficacia de las matemáticas\".\n\nNo por casualidad, la ciencia moderna nació en manos de hombres como Kepler, Newton o Maxwell, que esperaban encontrar leyes porque creían en un **Legislador**.",
+   "tipo": "texto y acuerdo",
+   "botones": [],
+   "cuerpo": "John Lennox, matemático de Oxford, lo compara con **serrar la rama en la que estás sentado**: usar la razón para concluir que la razón no es fiable.\n\n![](dibujo:rama)\n\nEl cristianismo ofrece una explicación sencilla de por qué funciona la ciencia: **la misma Mente** que hizo el universo hizo nuestra mente. Por eso el cosmos es **comprensible**. Por eso las matemáticas, que inventamos en una pizarra, describen galaxias. El físico Eugene Wigner (Nobel de Física 1963) lo llamó \"la irrazonable eficacia de las matemáticas\".\n\nNo por casualidad, la ciencia moderna nació en manos de hombres como Kepler, Newton o Maxwell, que esperaban encontrar leyes porque creían en un **Legislador**.\n\n> **¿Te parece que nuestra razón encaja mejor con una Mente detrás del universo que con un proceso ciego?**",
    "opciones": [],
    "comun": "",
    "desplegables": [
@@ -295,8 +365,9 @@ window.CONTENIDO = {
    ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
-   "botones_txt": "[Continuar → A5]"
+   "botones_txt": "Sí / No / No estoy seguro → A5"
   },
   "A5": {
    "codigo": "A5",
@@ -310,20 +381,16 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "Sí / No / No estoy seguro → A5b"
   },
   "A5b": {
    "codigo": "A5b",
    "titulo": "¿De dónde sale ese \"siempre\"?",
-   "tipo": "texto",
-   "botones": [
-    {
-     "etiqueta": "Continuar",
-     "destino": "A6 (opcional) / A7"
-    }
-   ],
-   "cuerpo": "Si respondiste que sí, acabas de afirmar algo muy fuerte: que hay un bien y un mal **reales**, que no dependen de la opinión, la cultura ni la evolución.\n\nPero en un universo sin Dios, ¿de dónde sale ese \"deber\"? Richard Dawkins fue coherente: en ese universo no hay \"ni mal ni bien, nada más que ciega y despiadada indiferencia\".\n\nEn su debate con John Lennox, este le hizo ver el problema. Si es así, **¿con qué criterio llamamos \"malo\" a nada?** Una piedra que cae y mata a alguien no es \"malvada\".\n\nQuizá tu conciencia, que se indigna ante la injusticia, sea una pista: **existe una ley moral porque existe un Legislador.**",
+   "tipo": "texto y acuerdo",
+   "botones": [],
+   "cuerpo": "Si respondiste que sí, acabas de afirmar algo muy fuerte: que hay un bien y un mal **reales**, que no dependen de la opinión, la cultura ni la evolución.\n\nPero en un universo sin Dios, ¿de dónde sale ese \"deber\"? Richard Dawkins fue coherente: en ese universo no hay \"ni mal ni bien, nada más que ciega y despiadada indiferencia\".\n\nEn su debate con John Lennox, este le hizo ver el problema. Si es así, **¿con qué criterio llamamos \"malo\" a nada?** Una piedra que cae y mata a alguien no es \"malvada\".\n\nQuizá tu conciencia, que se indigna ante la injusticia, sea una pista: **existe una ley moral porque existe un Legislador.**\n\n> **¿Te parece que un bien y un mal reales encajan mejor con un Dios bueno que con un universo indiferente?**",
    "opciones": [],
    "comun": "",
    "desplegables": [
@@ -346,12 +413,13 @@ window.CONTENIDO = {
    ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
-   "botones_txt": "[Continuar → A6 (opcional) / A7] · [📚 Fuente]"
+   "botones_txt": "Sí / No / No estoy seguro → A7 · [📚 Fuente]"
   },
   "A7": {
    "codigo": "A7",
-   "titulo": "Tu propia escalera",
+   "titulo": "Lo que a ti te ha convencido",
    "tipo": "interactivo (resumen dinámico)",
    "botones": [
     {
@@ -359,22 +427,27 @@ window.CONTENIDO = {
      "destino": "A8"
     }
    ],
-   "cuerpo": "Esto es lo que **tú** has respondido:\n- ✔/✖/? Lo que empieza a existir tiene causa.\n- ✔/✖/? El universo empezó a existir.\n- (opción) La mejor explicación del ajuste fino.\n- ✔/✖/? La ciencia necesita confiar en la razón.\n- ✔/✖/? Hay un mal objetivo.\n\nNingún argumento por separado es una demostración. Pero en ciencia, cuando **varias líneas de evidencia independientes** apuntan al mismo sitio, eso cuenta. Aquí apuntan a una causa del universo **inmaterial, eterna, poderosa, personal, racional y buena**.",
+   "cuerpo": "Has visto cuatro pistas. Esto es lo que **tú** has dicho de cada una:\n- ✔/✖/? **El principio:** el universo empezó, y tiene una causa.\n- ✔/✖/? **Los números justos:** la mejor explicación es que alguien los eligió.\n- ✔/✖/? **La razón:** encaja mejor con una Mente que con un proceso ciego.\n- ✔/✖/? **El bien y el mal:** encajan mejor con un Dios bueno que con un universo indiferente.\n\n**Solo cuentan las que llevan ✔.** Ninguna es una demostración, y cada una tiene críticos serios.",
    "opciones": [],
    "comun": "",
    "desplegables": [],
    "fuentes": [],
    "variantes": [
     {
-     "cond": "Con 3 \"Sí\" o más",
-     "texto": "Si aceptas estas premisas, la conclusión de que existe una Mente detrás del universo es, al menos, **razonable**. No es un salto de fe: es seguir la evidencia."
+     "cond": "3 o 4 pistas",
+     "texto": "Son pistas independientes, y tú ves que apuntan al mismo sitio. No es una prueba matemática, pero sí una buena razón para pensar que **hay Alguien detrás**. Queda saber quién."
     },
     {
-     "cond": "Con menos de 3",
-     "texto": "Gracias por pensar cada paso en serio. Si quieres, cada objeción tiene su respuesta en 'Pero ¿y…?'. Pero antes queremos hacerte una pregunta distinta."
+     "cond": "1 o 2 pistas",
+     "texto": "No todas te convencieron, y está bien. Pero basta con que **una** sea cierta para que el universo no sea solo materia. Quédate con la que más te hizo pensar."
+    },
+    {
+     "cond": "Ninguna pista",
+     "texto": "Ninguna te ha convencido, y no vamos a fingir lo contrario. Gracias por pensarlas. Lo que viene no depende de la filosofía: es **un hecho histórico** que se puede investigar."
     }
    ],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → A8]"
   },
@@ -408,8 +481,32 @@ window.CONTENIDO = {
    ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "las 3 opciones → respuesta → A9 · [📚 Fuente]"
+  },
+  "A8b": {
+   "codigo": "A8b",
+   "titulo": "El médico que no había mirado las pruebas",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "A9"
+    }
+   ],
+   "cuerpo": "Francis Collins era ateo. Venía de la física cuántica, y la fe le parecía un resto de épocas sin ciencia.\n\nLuego estudió Medicina. Una paciente muy enferma le habló de su fe y le preguntó qué creía él. No supo qué contestar. Y se dio cuenta de algo incómodo para un científico: **había rechazado la fe sin haberla examinado nunca.**\n\nSe puso a investigar. Un pastor le dejó *Mero cristianismo*, de C. S. Lewis, y allí encontró respuestas a sus propias objeciones. Se hizo cristiano a los 27 años.\n\nAños después dirigió el **Proyecto Genoma Humano**, y siguió creyendo.\n\nQue Collins crea **no demuestra nada**: hay científicos brillantes que no creen. Su historia solo deja una pregunta:\n\n> **Lo que tú rechazas, ¿lo has examinado?**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [
+    "**Fuentes:**\n- [Entrevista a Francis Collins](https://www.pbs.org/wgbh/questionofgod/voices/collins.html) en la serie *The Question of God* (PBS).\n- [Entrevista en *Salon*](https://salon.com/2006/08/07/collins_6/) (2006), donde cuenta la pregunta de su paciente.\n- F. Collins, *The Language of God* (2006), cap. 1."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "hechos": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → A9] · [📚 Fuentes]"
   },
   "A9": {
    "codigo": "A9",
@@ -418,7 +515,7 @@ window.CONTENIDO = {
    "botones": [
     {
      "etiqueta": "Investigar a Jesús",
-     "destino": "J0"
+     "destino": "J1"
     }
    ],
    "cuerpo": "Hasta aquí, los argumentos apuntan a **alguna** Mente creadora. Pero eso no dice si ese Dios ha hablado ni cómo es.\n\nHay una manera de averiguarlo que te va a gustar, porque no es filosofía: es **historia**. Se puede investigar con los mismos métodos con que estudiamos a Julio César.\n\nUn judío del siglo I afirmó ser Dios y anunció que la prueba sería **su propia resurrección**. Si eso ocurrió, la pregunta queda resuelta. Si no ocurrió, el cristianismo es falso, y lo dice la propia Biblia.\n\n**Vamos a ponerlo a prueba.**",
@@ -428,8 +525,9 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
-   "botones_txt": "[Investigar a Jesús → J0]"
+   "botones_txt": "[Investigar a Jesús → J1]"
   },
   "H0": {
    "codigo": "H0",
@@ -464,6 +562,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "las 4 opciones → H1"
   },
@@ -501,6 +600,7 @@ window.CONTENIDO = {
     }
    ],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → H2]"
   },
@@ -529,6 +629,7 @@ window.CONTENIDO = {
     "Una **institución** que pide dinero y obediencia",
     "Un Dios que **se lleva a la gente que quieres** \"porque lo necesitaba en el cielo\""
    ],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Ya está → H2b]"
   },
@@ -549,6 +650,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → H3 o H4, según H0]"
   },
@@ -576,6 +678,7 @@ window.CONTENIDO = {
    ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → H4 o H5, según el orden] · [📚 Fuentes]"
   },
@@ -611,6 +714,7 @@ window.CONTENIDO = {
    ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → H4e] · [📚 Fuentes]"
   },
@@ -625,7 +729,7 @@ window.CONTENIDO = {
     },
     {
      "etiqueta": "Ver los argumentos con calma",
-     "destino": "abre A2-A7 de la ruta A1 en una capa y vuelve aquí"
+     "destino": "leer A2a+A2b+A2c+A3+A4+A4b+A5+A5b"
     }
    ],
    "cuerpo": "Estar enfadado con Dios es muy humano. Muchos personajes de la Biblia lo estuvieron: Job, Jeremías, los salmistas. Dios no se ofende por tu sinceridad.\n\nPero el dolor, por sí solo, no decide si Dios existe. Y hay razones serias para pensar que sí:\n- **El universo empezó**, y algo tuvo que causarlo.\n- Sus leyes están **ajustadas** con una precisión asombrosa para que pudiera haber vida.\n- Y tú sabes que hay cosas que **están mal de verdad**, siempre: eso apunta a un bien que está por encima de nosotros.\n\nSi quieres verlas con calma, pulsa el botón de abajo. Si no, sigamos: lo más importante viene después.",
@@ -635,8 +739,9 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
-   "botones_txt": "[Continuar → H6] · [Ver los argumentos con calma → abre A2-A7 de la ruta A1 en una capa y vuelve aquí]"
+   "botones_txt": "[Continuar → H6] · [Ver los argumentos con calma → leer A2a+A2b+A2c+A3+A4+A4b+A5+A5b]"
   },
   "H6": {
    "codigo": "H6",
@@ -668,6 +773,7 @@ window.CONTENIDO = {
    ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "las 3 opciones → respuesta → H6b · [📚 Fuente]"
   },
@@ -688,6 +794,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → H7]"
   },
@@ -708,6 +815,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → H8]"
   },
@@ -728,8 +836,474 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Conocer a ese Dios → J0]"
+  },
+  "L0": {
+   "codigo": "L0",
+   "titulo": "¿Un cuento de hadas?",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "L1"
+    }
+   ],
+   "cuerpo": "Una serpiente que habla. Un mar que se abre. Un muerto que vuelve a la vida.\n\nSi te suena a cuento, **es normal**. No creerte cualquier cosa es una virtud, y no vamos a pedirte que la dejes en la puerta.\n\nDe hecho, la Biblia te da la razón en algo. Pablo escribió que, si lo de Jesús no ocurrió de verdad, la fe **no sirve para nada**: \"Si Cristo no resucitó, vana es entonces nuestra predicación, **vana es también vuestra fe**\" *(1 Corintios 15:14)*.\n\nNingún cuento se pone a prueba así.\n\nTe proponemos algo sencillo: haz de **detective**. Mira si esto se parece a un cuento o a otra cosa.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "hechos": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → L1]"
+  },
+  "L1": {
+   "codigo": "L1",
+   "titulo": "Empecemos por lo que más te choca",
+   "tipo": "selector",
+   "botones": [],
+   "cuerpo": "> **¿Qué es lo que más te suena a cuento?**",
+   "opciones": [
+    {
+     "etiqueta": "**Los milagros**",
+     "destino": null,
+     "respuesta": "Es lo más difícil de creer, y lo entendemos. Si solo existe la naturaleza, son imposibles. Pero si hay un Dios que hizo el universo entero, un milagro sería lo fácil. Así que la pregunta es otra: ¿son de fiar los que lo contaron?"
+    },
+    {
+     "etiqueta": "**Las historias antiguas**: Adán y Eva, el diluvio, Jonás",
+     "destino": null,
+     "respuesta": "Los propios cristianos debatimos cómo leer algunas de esas páginas: en la Biblia hay historia, poesía, leyes y parábolas. Un consejo: no empieces por ahí. Empieza por Jesús, que es la parte más cercana y la mejor documentada."
+    },
+    {
+     "etiqueta": "**Que la escribieron hombres** hace miles de años",
+     "destino": null,
+     "respuesta": "Es verdad. También escribieron hombres la historia de Roma, y no por eso la llamamos cuento. Lo que hacemos es comprobarla. Es justo lo que vas a hacer ahora."
+    },
+    {
+     "etiqueta": "**Que Dios es como Papá Noel**",
+     "destino": null,
+     "respuesta": "Es una comparación con gracia. Pero fíjate: casi nadie empieza a creer en Papá Noel a los 30 años. En Jesús, sí: muchos adultos, también ateos convencidos, llegaron a creer después de pensarlo mucho. Algo distinto habrá."
+    }
+   ],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "hechos": [],
+   "teorias": [],
+   "botones_txt": "las 4 opciones → respuesta → L2"
+  },
+  "L2": {
+   "codigo": "L2",
+   "titulo": "¿Así empieza un cuento?",
+   "tipo": "acuerdo",
+   "botones": [],
+   "cuerpo": "Compara cómo empieza un cuento con cómo sitúa Lucas la historia de Jesús *(Lucas 3:1-2)*:\n\n| Un cuento | El Evangelio de Lucas |\n|---|---|\n| \"Érase una vez…\" | \"En el año decimoquinto del imperio de **Tiberio César**\" |\n| \"…en un reino muy lejano…\" | Judea, Galilea, Iturea, Traconite, Abilinia |\n| \"…había un rey\" | **Poncio Pilato**, Herodes, Felipe, Anás y Caifás |\n\nLos nombres reales no demuestran por sí solos que todo sea verdad: también una novela puede usarlos. Pero quien escribe así **se expone**: cualquiera puede ir a comprobarlo.\n\n> **¿De acuerdo en que esto está escrito como algo que se puede comprobar, y no como un cuento?**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "hechos": [],
+   "teorias": [],
+   "botones_txt": "Sí / No / No estoy seguro → L3"
+  },
+  "L3": {
+   "codigo": "L3",
+   "titulo": "Los héroes quedan fatal",
+   "tipo": "acuerdo",
+   "botones": [],
+   "cuerpo": "En los cuentos, los héroes son valientes. En los evangelios, los que luego dirigieron la Iglesia **salen muy mal parados**: no entienden nada, discuten quién es más importante y huyen cuando detienen a Jesús. Pedro, el líder, dice tres veces que ni lo conoce *(Marcos 14:66-72)*.\n\nY Lucas explica cómo trabajó: \"después de haber **investigado con diligencia** todas las cosas\" *(Lucas 1:3)*.\n\nEn aquella época ya sabían lo que era un cuento, y decían que esto **no lo era**:\n\n> \"No os hemos dado a conocer el poder y la venida de nuestro Señor Jesucristo siguiendo **fábulas artificiosas**, sino como habiendo visto **con nuestros propios ojos** su majestad.\" *(2 Pedro 1:16)*\n\n> **¿De acuerdo en que quien inventa una historia para quedar bien no se deja a sí mismo en ridículo?**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [
+    "**Fuente:** los historiadores lo llaman \"criterio de dificultad\" o \"de vergüenza\": J. P. Meier, *Un judío marginal*, vol. 1 (1991)."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "hechos": [],
+   "teorias": [],
+   "botones_txt": "Sí / No / No estoy seguro → X1"
+  },
+  "L4": {
+   "codigo": "L4",
+   "titulo": "Nadie ha excavado el castillo de la Cenicienta",
+   "tipo": "acuerdo",
+   "botones": [],
+   "cuerpo": "Acabas de ver un túnel por el que se puede caminar, la piedra de un gobernador, los estanques donde Juan sitúa dos milagros y un rollo más antiguo que Jesús.\n\nNadie busca los huesos de Caperucita ni la inscripción del rey de Blancanieves. Con la Biblia, los arqueólogos llevan más de un siglo **encontrando cosas**.\n\nEso no demuestra cada página. Pero sí dice **qué clase de libro es**.\n\n> **¿De acuerdo en que la Biblia habla de personas y lugares reales?**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "hechos": [],
+   "teorias": [],
+   "botones_txt": "Sí / No / No estoy seguro → L5"
+  },
+  "L5": {
+   "codigo": "L5",
+   "titulo": "Mira tus conclusiones, detective",
+   "tipo": "interactivo (resumen dinámico)",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "L6"
+    }
+   ],
+   "cuerpo": "Esto es lo que **tú** has respondido:\n- ✔/✖/? Está escrito como algo que se puede comprobar, no como un cuento.\n- ✔/✖/? Quien inventa una historia para quedar bien no se deja en ridículo.\n- ✔/✖/? La Biblia habla de personas y lugares reales.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [
+    {
+     "cond": "Si respondió \"Sí\" en 2 o más",
+     "texto": "Entonces quizá 'cuento de hadas' no sea el nombre adecuado. Puede ser verdad o puede no serlo, pero merece que la mires en serio."
+    },
+    {
+     "cond": "Si respondió \"Sí\" en menos de 2",
+     "texto": "Gracias por no responder por compromiso. Un buen detective no se conforma con poco. Sigue mirando: aún falta lo más importante."
+    }
+   ],
+   "casillas": [],
+   "hechos": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → L6]"
+  },
+  "L6": {
+   "codigo": "L6",
+   "titulo": "Seamos honestos con los límites",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "L7"
+    }
+   ],
+   "cuerpo": "Una excavación puede encontrar el estanque de Siloé. **No puede encontrar el milagro** que Juan cuenta allí *(Juan 9:1-7)*. Los milagros no dejan ruinas.\n\nEntonces, ¿de qué sirve todo esto? De lo mismo que en un juicio. Si un testigo acierta en lo que **sí** puedes comprobar (la calle, la hora, los nombres), no demuestra todo lo demás. Pero ya no puedes decir: \"se lo inventó todo\".\n\nLos autores del Nuevo Testamento conocían el terreno. La pregunta que queda es si también decían la verdad en **lo más importante**: que Jesús murió y volvió a la vida.\n\nEso también se puede investigar, y lo harás enseguida.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "hechos": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → L7]"
+  },
+  "L7": {
+   "codigo": "L7",
+   "titulo": "Una pregunta solo para ti",
+   "tipo": "selector privado (\"tu respuesta no se guarda ni se envía\")",
+   "botones": [],
+   "cuerpo": "Deja un momento a un lado las pruebas.\n\n> **Si descubrieras que es verdad, que Dios existe y te quiere, ¿qué sentirías?**",
+   "opciones": [
+    {
+     "etiqueta": "**Alivio o alegría**",
+     "destino": null,
+     "respuesta": "Quizá una parte de ti lo desea. Que algo sea hermoso no lo hace verdadero, pero tampoco lo hace falso. Vale la pena averiguarlo."
+    },
+    {
+     "etiqueta": "**Miedo**: tendría que cambiar cosas",
+     "destino": null,
+     "respuesta": "Gracias por ser tan sincero. Jesús no esperaba a que la gente cambiara para acercarse a ella. Primero se acercaba. Lo demás venía después."
+    },
+    {
+     "etiqueta": "**Enfado**: ¿dónde estaba cuando lo necesité?",
+     "destino": null,
+     "respuesta": "Es una pregunta enorme, y tienes derecho a hacerla. En la Biblia hay personas que se la gritaron a Dios, y Él no las echó. Dentro de poco verás qué hizo Dios con el dolor."
+    },
+    {
+     "etiqueta": "**Nada**: me daría igual",
+     "destino": null,
+     "respuesta": "De acuerdo. Aun así, si fuera verdad, sería lo más importante que ha pasado nunca. Dale unos minutos más y decide."
+    }
+   ],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "hechos": [],
+   "teorias": [],
+   "botones_txt": "las 4 opciones → respuesta → L8"
+  },
+  "L8": {
+   "codigo": "L8",
+   "titulo": "Dos expertos en cuentos",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Investigar a Jesús",
+     "destino": "J1"
+    }
+   ],
+   "cuerpo": "**J. R. R. Tolkien** escribió *El Señor de los Anillos*. **C. S. Lewis**, *Las crónicas de Narnia*. Los dos eran profesores en Oxford y sabían muchísimo de mitos.\n\nLewis había sido ateo. A él también le parecía que lo de Jesús era **un mito más**. Una noche de 1931 lo habló con Tolkien hasta la madrugada. Poco después escribió a un amigo que la historia de Cristo es, sencillamente, **un mito verdadero**: emociona como los demás, con una diferencia enorme: **ocurrió**.\n\nQuizá por eso nos gustan tanto los cuentos en que alguien da la vida por amor y la muerte no tiene la última palabra. Puede que sean **el eco** de algo real.\n\n¿Ocurrió de verdad? Ven a comprobarlo.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [
+    "**Fuentes:**\n- C. S. Lewis, carta a Arthur Greeves del 18 de octubre de 1931, en *They Stand Together* (1979).\n- J. R. R. Tolkien, *Sobre los cuentos de hadas* (1947), epílogo."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "hechos": [],
+   "teorias": [],
+   "botones_txt": "[Investigar a Jesús → J1]"
+  },
+  "X0": {
+   "codigo": "X0",
+   "titulo": "¿Qué se ha descubierto sobre la Biblia?",
+   "tipo": "selector",
+   "botones": [],
+   "cuerpo": "La Biblia habla de reyes, ciudades, estanques y gobernadores. ¿Existieron de verdad? En muchos casos **hay restos que se pueden ver y tocar**.\n\nTambién hay titulares que prometen más de lo que se sabe. Te enseñamos las dos cosas, **por separado**.\n\n**¿Por dónde quieres empezar?**",
+   "opciones": [
+    {
+     "etiqueta": "**Reyes y túneles**: el Antiguo Testamento",
+     "destino": "X1",
+     "respuesta": null
+    },
+    {
+     "etiqueta": "**Pilato, Caifás y los estanques**: el tiempo de Jesús",
+     "destino": "X2",
+     "respuesta": null
+    },
+    {
+     "etiqueta": "**Escrito antes de que pasara**: los rollos y las profecías",
+     "destino": "X3",
+     "respuesta": null
+    },
+    {
+     "etiqueta": "**Lo que aún no está demostrado**: la Sábana Santa y el arca de Noé",
+     "destino": "X4",
+     "respuesta": null
+    }
+   ],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "hechos": [],
+   "teorias": [],
+   "botones_txt": "cada opción lleva a su pantalla"
+  },
+  "X1": {
+   "codigo": "X1",
+   "titulo": "Reyes de piedra y un túnel bajo Jerusalén",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "X2"
+    }
+   ],
+   "cuerpo": "Durante siglos, de muchos reyes de la Biblia casi no había noticia fuera de ella. Luego se empezó a excavar.\n\nEl investigador Lawrence Mykytiuk ha reunido **53 personas del Antiguo Testamento** identificadas en inscripciones antiguas, casi todas de su propia época o muy cercanas.\n\n**Pulsa las que quieras:**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [
+    {
+     "titulo": "El rey David",
+     "cuerpo": "En 1993 apareció en Tel Dan, al norte de Israel, una piedra del siglo IX a. C. en la que un rey enemigo presume de sus victorias. En ella, la mayoría de especialistas lee \"**casa de David**\", es decir, su dinastía. Unos pocos proponen otra lectura. Está en el Museo de Israel.\n\n![Fragmentos de piedra oscura con una inscripción antigua](img/tel-dan.jpg) Estela de Tel Dan, siglo IX a. C. Museo de Israel, Jerusalén. [Foto: Oren Rozen](https://commons.wikimedia.org/wiki/File:JRSLM_300116_Tel_Dan_Stele_01.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es)."
+    },
+    {
+     "titulo": "El pueblo de Israel, en una piedra egipcia",
+     "cuerpo": "La estela del faraón Merneptah, de hacia el **1208 a. C.**, nombra a **Israel** entre los pueblos que dice haber vencido. Es la mención más antigua que se conoce. Está en El Cairo."
+    },
+    {
+     "titulo": "El túnel del rey Ezequías",
+     "cuerpo": "La Biblia cuenta que Ezequías \"hizo el estanque y el conducto, y metió las aguas en la ciudad\" *(2 Reyes 20:20)*. Bajo Jerusalén hay un túnel de ese tipo, y **hoy se puede caminar por él**. Una inscripción hebrea antigua contaba cómo dos equipos cavaron desde extremos opuestos hasta encontrarse. La mayoría lo atribuye a Ezequías; algunos arqueólogos lo creen algo anterior.\n\n![Un túnel estrecho excavado en la roca, con agua en el suelo](img/tunel-ezequias.jpg) El túnel por dentro, bajo Jerusalén. [Foto: Ian Scott](https://commons.wikimedia.org/wiki/File:Inside_Hezekiah%27s_Tunnel_%283783435234%29.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/deed.es)."
+    },
+    {
+     "titulo": "El rey asirio que no tomó Jerusalén",
+     "cuerpo": "La Biblia dice que Senaquerib conquistó las ciudades de Judá, pero no Jerusalén *(2 Reyes 18-19)*. Sus propios anales, grabados en arcilla, cuentan que encerró a Ezequías \"**como a un pájaro en una jaula**\". Presume de todo… pero **nunca dice que tomara la ciudad**."
+    },
+    {
+     "titulo": "El rey Jehú, en una imagen",
+     "cuerpo": "El Obelisco Negro de Salmanasar III, del siglo IX a. C., muestra a un rey de Israel postrado ante el rey asirio. La mayoría lo identifica con **Jehú** *(2 Reyes 9-10)*. Sería la imagen más antigua que existe de un personaje bíblico. Está en el Museo Británico."
+    },
+    {
+     "titulo": "Mesa, rey de Moab",
+     "cuerpo": "La Biblia habla de un rey Mesa de Moab que se rebeló contra Israel *(2 Reyes 3:4-5)*. En 1868 apareció **su propia versión**, grabada en piedra hacia el 840 a. C. Cada uno lo cuenta a su favor, pero hablan de los mismos protagonistas. Está en el Louvre."
+    },
+    {
+     "titulo": "La comida de un rey preso",
+     "cuerpo": "La Biblia termina el libro de Reyes con un detalle pequeño: Joaquín, rey de Judá cautivo en Babilonia, recibía cada día su comida de parte del rey *(2 Reyes 25:27-30)*. En Babilonia se hallaron **tablillas con las raciones** de aceite para \"Ya'u-kinu, rey de Judá\" y sus cinco hijos."
+    }
+   ],
+   "fuentes": [
+    "**Fuentes:**\n- L. Mykytiuk, [53 personas de la Biblia hebrea confirmadas](https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/people-in-the-bible/50-people-in-the-bible-confirmed-archaeologically/), *Biblical Archaeology Review* (2014 y 2017).\n- [Estela de Tel Dan](https://en.wikipedia.org/wiki/Tel_Dan_stele), [estela de Merneptah](https://en.wikipedia.org/wiki/Merneptah_Stele) y [estela de Mesa](https://en.wikipedia.org/wiki/Mesha_Stele).\n- [Túnel de Siloé](https://en.wikipedia.org/wiki/Siloam_tunnel) y [su inscripción](https://en.wikipedia.org/wiki/Siloam_inscription).\n- [Anales de Senaquerib](https://en.wikipedia.org/wiki/Sennacherib%27s_Annals), [Obelisco Negro](https://en.wikipedia.org/wiki/Black_Obelisk_of_Shalmaneser_III) y [tablillas de Joaquín](https://en.wikipedia.org/wiki/Jehoiachin%27s_Rations_Tablets)."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "hechos": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → X2]"
+  },
+  "X2": {
+   "codigo": "X2",
+   "titulo": "Los nombres del juicio de Jesús",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "X3"
+    }
+   ],
+   "cuerpo": "El mismo investigador cuenta **30 personas del Nuevo Testamento** confirmadas por escritos, monedas o inscripciones de fuera de la Biblia: emperadores, gobernadores, la familia de Herodes… y el propio Jesús.\n\n**Pulsa las que quieras:**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [
+    {
+     "titulo": "Poncio Pilato",
+     "cuerpo": "En 1961 apareció en Cesarea una piedra del siglo I con **su nombre y su cargo**: prefecto de Judea. Es el gobernador que condenó a Jesús. La piedra está en el Museo de Israel.\n\n![Bloque de piedra con letras latinas grabadas](img/piedra-pilato.jpg) Piedra de Pilato, siglo I. Museo de Israel, Jerusalén. [Foto: Carole Raddato](https://commons.wikimedia.org/wiki/File:Dedicatory_inscription_found_reused_in_the_staircase_of_the_theatre_of_Caesarea%2C_the_first_and_only_mention_of_Pontius_Pilates%27_name_ever_unearthed%2C_26-36_AD%2C_Israel_Museum%2C_Jerusalem_%2815655925251%29.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/deed.es)."
+    },
+    {
+     "titulo": "Caifás, el sumo sacerdote",
+     "cuerpo": "En 1990 se encontró en Jerusalén una caja de piedra para huesos, muy adornada, con el nombre \"**José, hijo de Caifás**\". Dentro había restos de un hombre de unos 60 años. Muchos creen que es el que interrogó a Jesús; otros lo discuten."
+    },
+    {
+     "titulo": "El estanque de Betesda",
+     "cuerpo": "Juan dice que en Jerusalén había un estanque \"el cual tiene **cinco pórticos**\" *(Juan 5:2)*. Hasta el siglo XIX no había rastro claro de él. Las excavaciones sacaron a la luz un gran estanque doble en esa zona: cuatro pórticos alrededor y uno en medio explicarían los cinco."
+    },
+    {
+     "titulo": "El estanque de Siloé",
+     "cuerpo": "Allí mandó Jesús a lavarse a un ciego *(Juan 9:7)*. En **2004**, unos obreros que trabajaban en un desagüe dieron con sus escalones, de la época de Jesús.\n\n![Escalones antiguos de piedra](img/estanque-siloe.jpg) Escalones del estanque de Siloé, en Jerusalén. [Foto: Ian Scott](https://commons.wikimedia.org/wiki/File:Pool_of_Siloam_%283734427511%29.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/deed.es)."
+    },
+    {
+     "titulo": "Un crucificado con el clavo puesto",
+     "cuerpo": "En 1968 se halló en Jerusalén la tumba de Yehohanán, un hombre crucificado en el siglo I. Su talón **seguía atravesado por el clavo**. Muestra que así se ejecutaba, y que un crucificado sí podía recibir sepultura, como dicen los evangelios de Jesús."
+    },
+    {
+     "titulo": "Galión, el juez de Pablo",
+     "cuerpo": "Hechos dice que llevaron a Pablo ante \"Galión procónsul de Acaya\" *(Hechos 18:12)*. Una inscripción de Delfos, con una carta del emperador Claudio, **nombra a Galión como procónsul** hacia el año 52. Gracias a ella podemos fechar el viaje de Pablo."
+    },
+    {
+     "titulo": "\"Dios Jesucristo\", en un mosaico",
+     "cuerpo": "Hay quien dice que a Jesús lo hicieron Dios en el concilio de Nicea, en el 325. En Meguido, en 2005, apareció el suelo de una sala de oración cristiana con una dedicatoria \"**a Dios Jesucristo**\". Sus excavadores la fechan hacia el **año 230**; otros, algo más tarde."
+    }
+   ],
+   "fuentes": [
+    "**Fuentes:**\n- L. Mykytiuk, [30 personas del Nuevo Testamento confirmadas](https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/people-in-the-bible/new-testament-political-figures-the-evidence/), Biblical Archaeology Society (2025). A Jesús lo confirman escritos, no inscripciones.\n- [Piedra de Pilato](https://en.wikipedia.org/wiki/Pilate_stone), [osario de Caifás](https://en.wikipedia.org/wiki/Caiaphas_ossuary) y [Yehohanán](https://en.wikipedia.org/wiki/Jehohanan).\n- [Estanque de Betesda](https://en.wikipedia.org/wiki/Pool_of_Bethesda) y [estanque de Siloé](https://en.wikipedia.org/wiki/Pool_of_Siloam).\n- [Galión y la inscripción de Delfos](https://en.wikipedia.org/wiki/Lucius_Junius_Gallio_Annaeanus) y [mosaico de Meguido](https://en.wikipedia.org/wiki/Megiddo_church_%28Israel%29)."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "hechos": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → X3]"
+  },
+  "X3": {
+   "codigo": "X3",
+   "titulo": "Un rollo más antiguo que Jesús",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "X4"
+    }
+   ],
+   "cuerpo": "Hacia 1947, unos pastores encontraron en una cueva junto al mar Muerto unas vasijas con rollos. Uno era el libro de **Isaías entero**, copiado más de **100 años antes de Jesús**.\n\n![Columna de texto hebreo escrita a mano en un rollo antiguo](img/rollo-isaias.jpg) El Gran Rollo de Isaías, abierto por el capítulo 53. [Foto: Ardon Bar Hama](https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll_Ch53.jpg), dominio público.\n\nLee lo que dice de un siervo que sufre por otros:\n\n> \"Mas él **herido fue por nuestras rebeliones**, molido por nuestros pecados… y por su llaga fuimos nosotros curados.\" *(Isaías 53:5)*\n> \"Como cordero fue llevado al matadero… y no abrió su boca.\" *(Isaías 53:7)*\n> \"Y se dispuso con los impíos su sepultura, **mas con los ricos fue en su muerte**.\" *(Isaías 53:9)*\n\n¿A quién te recuerda? Ningún cristiano pudo añadirlo después: **el rollo ya estaba escrito**.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [
+    {
+     "titulo": "¿Todos lo entienden así?",
+     "cuerpo": "No, y es justo decirlo. La mayoría de los intérpretes judíos, desde la Edad Media, ve en ese siervo al **pueblo de Israel**; otros han visto a una persona concreta, incluso al Mesías. Los primeros cristianos, que eran judíos, vieron a Jesús. Lee el capítulo entero y juzga tú."
+    },
+    {
+     "titulo": "¿Y el texto no cambió con los siglos?",
+     "cuerpo": "Este rollo permitió comprobarlo. Era unos **mil años más antiguo** que las copias hebreas que se conocían. Hay muchas diferencias pequeñas, sobre todo de ortografía y de palabras sueltas, pero **en lo esencial es el mismo libro**."
+    },
+    {
+     "titulo": "Belén",
+     "cuerpo": "Siglos antes de Jesús, el libro de Miqueas decía: \"Pero tú, **Belén** Efrata, pequeña… de ti me saldrá el que será Señor en Israel\" *(Miqueas 5:2)*. Mateo y Lucas sitúan allí su nacimiento. Un escéptico dirá que lo escribieron para que encajara. Es una objeción razonable; por eso no lo apoyamos todo en un solo texto."
+    },
+    {
+     "titulo": "El Templo, piedra a piedra",
+     "cuerpo": "Jesús dijo del gran Templo de Jerusalén: \"No quedará piedra sobre piedra, que no sea derribada\" *(Marcos 13:2)*. En el **año 70**, los romanos lo destruyeron. En Roma, el Arco de Tito aún muestra a los soldados llevándose su candelabro. Los especialistas discuten si Marcos se escribió poco antes o poco después."
+    }
+   ],
+   "fuentes": [
+    "**Fuentes:**\n- [Gran Rollo de Isaías](https://en.wikipedia.org/wiki/Isaiah_Scroll) (Museo de Israel), fechado hacia el 125 a. C.\n- [Isaías 53: lecturas judías y cristianas](https://en.wikipedia.org/wiki/Isaiah_53) y [libro de Miqueas](https://en.wikipedia.org/wiki/Book_of_Micah).\n- [Asedio de Jerusalén del año 70](https://en.wikipedia.org/wiki/Siege_of_Jerusalem_%2870_CE%29) y [Arco de Tito](https://en.wikipedia.org/wiki/Arch_of_Titus)."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "hechos": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → X4]"
+  },
+  "X4": {
+   "codigo": "X4",
+   "titulo": "Y ahora, lo que NO está demostrado",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "L4"
+    }
+   ],
+   "cuerpo": "Seguro que has visto titulares como \"¡Encuentran el arca de Noé!\" o \"La Sábana Santa es auténtica\".\n\nNos encantaría decirte que sí. Pero te prometimos una conversación **honesta**, y hoy la respuesta es: **no se sabe**.\n\n**Pulsa para ver cómo está cada caso:**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [
+    {
+     "titulo": "El arca de Noé",
+     "cuerpo": "En Durupınar, en el este de Turquía, hay una formación con forma de barco y unos 160 metros de largo, parecida a los 300 codos de la Biblia *(Génesis 6:15)*.\n- **Lo nuevo:** en 2026, un equipo con una universidad turca sacó madera quemada de unos 9 metros de profundidad. Según el grupo promotor, un laboratorio fechó dos muestras entre el **2410 y el 2193 a. C.**\n- **Lo que falta:** los resultados de otros laboratorios y un estudio revisado por otros científicos. El propio grupo reconoce que no sabe **cómo llegó allí** esa madera.\n- **En contra:** los geólogos que la han estudiado la ven como una **formación natural**. Hasta Ken Ham, que cree en el diluvio al pie de la letra, dice que no es el arca.\n\n**En resumen:** interesante, en estudio y **sin demostrar**."
+    },
+    {
+     "titulo": "La Sábana Santa de Turín",
+     "cuerpo": "Es una tela de lino con la imagen de un hombre con heridas de crucifixión.\n- **En contra:** en 1988, tres laboratorios la fecharon con carbono 14 entre **1260 y 1390**. Ya en el siglo XIV un obispo dijo que era falsa.\n- **A favor:** algunos investigadores critican cómo se hizo aquella prueba. En 2022, un estudio con rayos X de un hilo la vio compatible con **unos 2.000 años**, aunque sus autores piden más análisis para confirmarlo.\n- **El misterio:** todavía no hay una explicación aceptada por todos de **cómo se formó la imagen**.\n\n**En resumen:** los especialistas en carbono 14 mantienen la fecha medieval y el debate sigue. **No la usamos como prueba.**"
+    },
+    {
+     "titulo": "La caja de \"Santiago, hermano de Jesús\"",
+     "cuerpo": "En 2002 se presentó una caja para huesos con la inscripción \"Jacobo, hijo de José, **hermano de Jesús**\". La caja es antigua. La inscripción se discute: unos expertos la creen auténtica y otros, falsificada en parte. Un juicio de años terminó **sin aclararlo**."
+    },
+    {
+     "titulo": "¿Y por qué nos lo cuentan?",
+     "cuerpo": "Porque la fe cristiana **no depende de una tela ni de un barco**. Si mañana se demostrara que la Sábana es medieval, no cambiaría nada de lo que sabemos de Jesús. Y si alguien te exagera una prueba, acabas dudando de las buenas. Preferimos darte menos, pero **sólido**."
+    }
+   ],
+   "fuentes": [
+    "**Fuentes (consultadas en diciembre de 2026):**\n- Arca: [nota de prensa de Noah's Ark Scans](https://www.manilatimes.net/2026/11/24/tmt-newswire/globenewswire/world-shaking-match-carbon-dating-confirms-wood-from-the-durupinar-noahs-ark-site-is-from-the-flood-era/2477148) (24 de noviembre de 2026); [Wood Central](https://woodcentral.com.au/noahs-ark-carbon-dating/) y [NewsCubby](https://www.newscubby.com/briefings/noahs-ark-turkey-durupinar-wood-evidence-october-28-2026), con las dudas; [Durupınar](https://en.wikipedia.org/wiki/Durup%C4%B1nar_site), sobre la geología.\n- Sábana: [datación por carbono 14](https://en.wikipedia.org/wiki/Radiocarbon_dating_of_the_Shroud_of_Turin); L. De Caro y otros, [estudio con rayos X](https://www.mdpi.com/2571-9408/5/2/47), *Heritage* 5 (2022); [historia de la Sábana](https://en.wikipedia.org/wiki/Shroud_of_Turin).\n- Caja de Santiago: [osario de Santiago](https://en.wikipedia.org/wiki/James_Ossuary)."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "hechos": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → L4]"
+  },
+  "X5": {
+   "codigo": "X5",
+   "titulo": "Entonces, ¿qué demuestra todo esto?",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Investigar a Jesús",
+     "destino": "J1"
+    },
+    {
+     "etiqueta": "Elegir mi punto de partida",
+     "destino": "inicio"
+    }
+   ],
+   "cuerpo": "Seamos claros: una piedra no demuestra un milagro.\n\nPero sí demuestra algo: la Biblia **no ocurre en un reino imaginario**. Habla de gobernadores que dejaron su nombre en piedra, de estanques con escalones y de reyes que salen en los archivos de sus enemigos.\n\nEs como un testigo que acierta en todo lo que puedes comprobar. Aún te toca decidir si le crees en **lo que más importa**.\n\nY lo que más importa, según ese testigo, es una persona: **Jesús**. Dicen que murió, que resucitó y que era **Dios hecho hombre**.\n\n¿Lo investigamos?",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "hechos": [],
+   "teorias": [],
+   "botones_txt": "[Investigar a Jesús → J1] · [Elegir mi punto de partida → inicio]"
   },
   "B1": {
    "codigo": "B1",
@@ -759,6 +1333,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "las 3 respuestas → B1b"
   },
@@ -792,6 +1367,7 @@ window.CONTENIDO = {
     }
    ],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → B2]"
   },
@@ -807,6 +1383,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "Sí / No / No estoy seguro → B3"
   },
@@ -827,6 +1404,7 @@ window.CONTENIDO = {
     }
    ],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "Sí / No / No estoy seguro → B3b"
   },
@@ -835,7 +1413,7 @@ window.CONTENIDO = {
    "titulo": "El universo tuvo un principio",
    "tipo": "acuerdo",
    "botones": [],
-   "cuerpo": "Durante siglos muchos pensaron que el universo era eterno. Hoy la cosmología dice otra cosa: el universo, con su espacio, su tiempo y su materia, **empezó** hace unos 13.800 millones de años. Es lo que llamamos el Big Bang.\n\nIncluso los modelos que imaginan algo \"antes\" se topan con lo mismo. El cosmólogo Alexander Vilenkin, uno de los autores de un teorema famoso sobre este punto, escribió que los científicos \"ya no pueden esconderse\" tras la idea de un universo eterno.\n\n> **¿Estás de acuerdo en que el universo empezó a existir?**",
+   "cuerpo": "Durante siglos muchos pensaron que el universo era eterno y siempre igual. Hoy sabemos que se expande desde un estado muy denso y caliente, hace unos 13.800 millones de años. Es lo que llamamos el **Big Bang**.\n\n¿Hubo algo \"antes\"? Los físicos lo siguen debatiendo. Pero el cosmólogo Alexander Vilenkin, uno de los autores de un teorema famoso sobre este punto, escribió que ya no es posible \"esconderse\" tras la idea de un universo eterno.\n\n> **¿Estás de acuerdo en que el universo empezó a existir?**",
    "opciones": [],
    "comun": "",
    "desplegables": [],
@@ -844,6 +1422,7 @@ window.CONTENIDO = {
    ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "Sí / No / No estoy seguro → B3c · [📚 Fuente]"
   },
@@ -869,6 +1448,7 @@ window.CONTENIDO = {
     }
    ],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → B3d]"
   },
@@ -882,7 +1462,7 @@ window.CONTENIDO = {
     {
      "etiqueta": "**Necesidad:** no podía ser de otra forma.",
      "destino": null,
-     "respuesta": "Nada en la física exige esos valores. Podrían haber sido otros."
+     "respuesta": "Ninguna teoría conocida exige esos valores. Que sepamos, podrían haber sido otros."
     },
     {
      "etiqueta": "**Azar:** tuvimos una suerte increíble.",
@@ -902,6 +1482,7 @@ window.CONTENIDO = {
    ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "las 3 opciones → respuesta → B3e · [📚 Fuente]"
   },
@@ -919,6 +1500,7 @@ window.CONTENIDO = {
    ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "Sí / No / No estoy seguro → B3f"
   },
@@ -939,15 +1521,16 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [
     {
-     "cond": "Si respondió \"Sí\" en 3 o más",
+     "cond": "Si respondió \"Sí\" en 3 o más, incluidos B3a y B3b",
      "texto": "Has aceptado más de lo que muchos agnósticos creen posible. Quizá tu 'no sé' esté más cerca de un 'sí' de lo que pensabas."
     },
     {
-     "cond": "Si respondió \"Sí\" en menos de 3",
+     "cond": "En los demás casos",
      "texto": "Gracias por ser honesto con cada paso. Sigue con nosotros: lo que viene no es un argumento, es una pregunta personal."
     }
    ],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → B4]"
   },
@@ -970,6 +1553,7 @@ window.CONTENIDO = {
    ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → B4b] · [📚 Fuente]"
   },
@@ -992,6 +1576,7 @@ window.CONTENIDO = {
    ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → B4c] · [📚 Fuente]"
   },
@@ -1025,6 +1610,7 @@ window.CONTENIDO = {
    ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "las 3 opciones → respuesta → B5"
   },
@@ -1045,6 +1631,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Investigar a Jesús → J0]"
   },
@@ -1065,6 +1652,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → R1]"
   },
@@ -1101,6 +1689,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "las 4 opciones → respuesta común → R2 · [Leer en contexto]"
   },
@@ -1116,6 +1705,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "Sí / No / No estoy seguro → R2b"
   },
@@ -1141,6 +1731,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → R3] · [Leer en contexto]"
   },
@@ -1173,6 +1764,7 @@ window.CONTENIDO = {
    ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → R4] · [📚 Fuentes]"
   },
@@ -1193,6 +1785,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → R5]"
   },
@@ -1213,6 +1806,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → R6]"
   },
@@ -1244,6 +1838,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "las 3 opciones → respuesta → R7"
   },
@@ -1264,6 +1859,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Conocer a Jesús → J0]"
   },
@@ -1284,6 +1880,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → E1]"
   },
@@ -1320,6 +1917,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "las 4 opciones → E2"
   },
@@ -1342,6 +1940,7 @@ window.CONTENIDO = {
    ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → E3a] · [📚 Fuente]"
   },
@@ -1357,6 +1956,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "Sí / No / No estoy seguro → E3b"
   },
@@ -1372,6 +1972,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "Sí / No / No estoy seguro → E3c"
   },
@@ -1392,6 +1993,7 @@ window.CONTENIDO = {
     }
    ],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "Sí / No / No estoy seguro → E4"
   },
@@ -1407,6 +2009,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": []
   },
   "E4b": {
@@ -1421,6 +2024,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": []
   },
   "E4c": {
@@ -1440,6 +2044,7 @@ window.CONTENIDO = {
     }
    ],
    "casillas": [],
+   "hechos": [],
    "teorias": []
   },
   "E4d": {
@@ -1454,6 +2059,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": []
   },
   "E5a": {
@@ -1473,6 +2079,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → E5b]"
   },
@@ -1499,6 +2106,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "las 2 opciones → respuesta → E6"
   },
@@ -1519,6 +2127,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Conocer su rostro → J0]"
   },
@@ -1551,6 +2160,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Islam → I1] · [Judaísmo → T1] · [Religión oriental o espiritual → O1] · [Otra → R3]"
   },
@@ -1573,6 +2183,7 @@ window.CONTENIDO = {
    ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → I2] · [📚 Fuentes]"
   },
@@ -1595,6 +2206,7 @@ window.CONTENIDO = {
    ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → I3] · [📚 Fuentes]"
   },
@@ -1617,6 +2229,7 @@ window.CONTENIDO = {
    ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → I4] · [📚 Fuentes]"
   },
@@ -1637,6 +2250,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → I5] · [Leer en contexto]"
   },
@@ -1659,6 +2273,7 @@ window.CONTENIDO = {
    ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → I6] · [📚 Fuente]"
   },
@@ -1692,6 +2307,7 @@ window.CONTENIDO = {
    ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "las 3 opciones → respuesta → J0 · [📚 Fuente]"
   },
@@ -1712,6 +2328,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → T2]"
   },
@@ -1734,6 +2351,7 @@ window.CONTENIDO = {
    ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → T3] · [📚 Fuentes]"
   },
@@ -1754,6 +2372,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → T4] · [Leer en contexto]"
   },
@@ -1774,6 +2393,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → T5] · [Leer en contexto]"
   },
@@ -1794,6 +2414,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → T6] · [Leer en contexto]"
   },
@@ -1814,6 +2435,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Investigar a Jesús → J0]"
   },
@@ -1834,6 +2456,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → O2]"
   },
@@ -1854,6 +2477,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → O3]"
   },
@@ -1874,6 +2498,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → O4]"
   },
@@ -1896,6 +2521,7 @@ window.CONTENIDO = {
    ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → O5] · [📚 Fuente]"
   },
@@ -1916,6 +2542,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Investigar a Jesús → J0]"
   },
@@ -1936,6 +2563,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → K1]"
   },
@@ -1972,6 +2600,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "las 4 opciones → respuesta → K2"
   },
@@ -1985,85 +2614,154 @@ window.CONTENIDO = {
      "destino": "K3"
     }
    ],
-   "cuerpo": "A partir de aquí, cada idea va acompañada de **un versículo completo** de la Biblia y un botón **\"Leer en contexto\"** que te lleva al capítulo entero.\n\n¿Por qué? Porque no queremos que creas lo que **nosotros** decimos. Queremos que veas lo que dice **Dios**.\n\nHay un ejemplo en la Biblia. Cuando el apóstol Pablo predicó en la ciudad de Berea, los que lo escuchaban **no se lo creyeron sin más**: \"recibieron la palabra con toda solicitud, **escudriñando cada día las Escrituras para ver si estas cosas eran así**\" *(Hechos 17:11)*. Y la Biblia los llama \"**más nobles**\" por hacerlo.\n\n**Sé como los de Berea.** Incluso con esta página.",
+   "cuerpo": "A partir de aquí, cada idea va acompañada de **un versículo completo** de la Biblia y un botón **\"Leer en contexto\"** que te lleva al capítulo entero.\n\n¿Por qué? Porque no queremos que creas lo que **nosotros** decimos. Queremos que veas lo que dice **Dios**.\n\nHay un ejemplo en la Biblia. Cuando el apóstol Pablo predicó en la ciudad de Berea, los que lo escuchaban **no se lo creyeron sin más**: \"recibieron la palabra con toda solicitud, **escudriñando cada día las Escrituras para ver si estas cosas eran así**\" *(Hechos 17:11)*. Y la Biblia los llama \"**más nobles**\" por hacerlo.\n\n**Hazlo con tu propia Biblia católica.** Casi todos los textos que verás son del Nuevo Testamento, que tiene los mismos libros en la tuya y en la nuestra.\n\n**Sé como los de Berea.** Incluso con esta página.",
    "opciones": [],
    "comun": "",
    "desplegables": [],
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Empezar → K3]"
   },
   "K3": {
    "codigo": "K3",
    "titulo": "Un regalo no se gana",
-   "tipo": "texto (escalera de versículos) y desplegable",
-   "botones": [
+   "tipo": "selector",
+   "botones": [],
+   "cuerpo": "Seamos justos: la Iglesia católica **también** enseña que todo empieza por la gracia, y que nadie puede merecer el primer perdón. La diferencia está en lo que viene **después**: si nuestros méritos, con la ayuda de Dios, cuentan para obtener la vida eterna.\n\nLee despacio:\n\n> \"Porque por gracia sois salvos por medio de la fe; y esto no de vosotros, pues es **don de Dios**; **no por obras**, para que nadie se gloríe.\" *(Efesios 2:8-9)*\n\n> \"Al que obra, no se le cuenta el salario como gracia, sino como deuda; mas **al que no obra, sino cree**… su fe le es contada por justicia.\" *(Romanos 4:4-5)*\n\n**Según estos textos, ¿qué parte de tu salvación pones tú?**",
+   "opciones": [
     {
-     "etiqueta": "Continuar",
-     "destino": "K4"
+     "etiqueta": "**Ninguna: es un regalo**",
+     "destino": null,
+     "respuesta": "Eso significa **gracia**: regalo inmerecido. No se paga. Se recibe, y se vive agradecido."
+    },
+    {
+     "etiqueta": "**Una parte: mis obras también cuentan**",
+     "destino": null,
+     "respuesta": "Importan mucho, pero mira el orden. Pablo dice 'no por obras' y, en el versículo siguiente, que fuimos creados 'para buenas obras' (Efesios 2:10). Son el **fruto**, no la **raíz**."
+    },
+    {
+     "etiqueta": "**No lo tengo claro**",
+     "destino": null,
+     "respuesta": "Es normal: son siglos de debate. Prueba con esta pregunta: si una parte dependiera de ti, ¿cómo sabrías que ya es suficiente?"
     }
    ],
-   "cuerpo": "¿Cómo nos salvamos? Lee despacio:\n\n> \"Porque por gracia sois salvos por medio de la fe; y esto no de vosotros, pues es **don de Dios**; **no por obras**, para que nadie se gloríe.\" *(Efesios 2:8-9)*\n\n> \"Nos salvó, **no por obras de justicia que nosotros hubiéramos hecho**, sino por su misericordia.\" *(Tito 3:5)*\n\n> \"Siendo justificados **gratuitamente** por su gracia, mediante la redención que es en Cristo Jesús.\" *(Romanos 3:24)*\n\n**Gracia** significa **regalo inmerecido**. Si la salvación dependiera de lo que hago, nunca sabría si he hecho lo suficiente. Pero si es un regalo, solo puedo hacer una cosa: **recibirlo**.",
-   "opciones": [],
    "comun": "",
    "desplegables": [
     {
      "titulo": "\"Entonces, ¿las buenas obras no importan?\"",
-     "cuerpo": "¡Claro que importan! Pero son el **fruto**, no la **raíz**. El versículo siguiente lo dice: \"somos hechura suya, creados en Cristo Jesús **para buenas obras**\" *(Efesios 2:10)*. No hacemos el bien **para** que Dios nos salve, sino **porque** ya nos salvó. Como un hijo que ayuda en casa porque es hijo, no para que lo adopten."
+     "cuerpo": "¡Claro que importan! No hacemos el bien **para** que Dios nos salve, sino **porque** ya nos salvó. Como un hijo que ayuda en casa porque es hijo, no para que lo adopten."
+    },
+    {
+     "titulo": "\"Pero Santiago dice: no solamente por la fe\"",
+     "cuerpo": "Es el texto más fuerte en contra, y hay que tomarlo en serio: \"el hombre es justificado por las obras, y no solamente por la fe\" *(Santiago 2:24)*. ¿Contradice a Pablo? Mira a quién le habla cada uno. Pablo, a quien cree que puede **ganarse** a Dios. Santiago, a quien **dice** que cree y no ayuda al hermano que pasa hambre *(Santiago 2:14-17)*. Por eso añade: \"yo te mostraré mi fe **por mis obras**\" *(Santiago 2:18)*. Las obras no compran la salvación: muestran que la fe está **viva**."
     }
    ],
-   "fuentes": [],
+   "fuentes": [
+    "**Fuentes:** [Catecismo de la Iglesia Católica](https://www.vatican.va/archive/catechism_sp/p3s1c3a2_sp.html), n. 1996 (la justificación es obra de la gracia), 2008 y 2010 (el mérito). Católicos y luteranos firmaron en 1999 una [declaración conjunta](https://www.ewtn.com/catholicism/library/joint-declaration-on-the-doctrine-of-justification-28863) sobre este tema."
+   ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
-   "botones_txt": "[Continuar → K4] · [Leer en contexto] en cada versículo"
+   "botones_txt": "las 3 opciones → respuesta → K4 · [Leer en contexto] en cada versículo · [📚 Fuentes]"
   },
   "K4": {
    "codigo": "K4",
    "titulo": "Pagado del todo",
-   "tipo": "texto",
-   "botones": [
+   "tipo": "selector",
+   "botones": [],
+   "cuerpo": "En la cruz, antes de morir, Jesús dijo una sola palabra en griego: ***tetélestai***, \"**Consumado es**\" *(Juan 19:30)*. Significa **terminado, cumplido del todo**.\n\nLa carta a los Hebreos insiste en que ese sacrificio fue **único y suficiente**:\n\n> \"Con **una sola ofrenda** hizo **perfectos para siempre** a los santificados.\" *(Hebreos 10:14)*\n\nPor eso Pablo pudo escribir: \"**Ninguna condenación hay** para los que están en Cristo Jesús\" *(Romanos 8:1)*.\n\n**Si la deuda quedó pagada del todo, ¿qué te queda por pagar?**",
+   "opciones": [
     {
-     "etiqueta": "Continuar",
-     "destino": "K5"
+     "etiqueta": "**Nada**",
+     "destino": null,
+     "respuesta": "Entonces puedes descansar. No porque el pecado dé igual, sino porque Él ya cargó con todo."
+    },
+    {
+     "etiqueta": "**Mi parte: penitencias, sacrificios**",
+     "destino": null,
+     "respuesta": "Querer reparar el daño es bueno: Zaqueo devolvió lo que había robado (Lucas 19:8). Pero eso se lo debes a las personas. Ante Dios, 'donde hay remisión de estos, **no hay más ofrenda por el pecado**' (Hebreos 10:18)."
+    },
+    {
+     "etiqueta": "**No me atrevo a decir que nada**",
+     "destino": null,
+     "respuesta": "Te entendemos: parece demasiado bueno. Quizá por eso Hebreos lo repite tantas veces: **una vez para siempre**."
     }
    ],
-   "cuerpo": "En la cruz, antes de morir, Jesús dijo una sola palabra en griego: ***tetélestai***, \"**Consumado es**\" *(Juan 19:30)*. Significa **terminado, cumplido del todo**: no queda nada por hacer.\n\nLa carta a los Hebreos insiste en que ese sacrificio fue **único y suficiente**:\n\n> \"Somos santificados mediante la ofrenda del cuerpo de Jesucristo hecha **una vez para siempre**.\" *(Hebreos 10:10)*\n> \"Con **una sola ofrenda** hizo **perfectos para siempre** a los santificados.\" *(Hebreos 10:14)*\n\nPor eso Pablo pudo escribir: \"**Ninguna condenación hay** para los que están en Cristo Jesús\" *(Romanos 8:1)*. Y Jesús pudo decirle al ladrón arrepentido: \"**Hoy** estarás conmigo en el paraíso\" *(Lucas 23:43)*.\n\nUna pregunta para pensar: **si la deuda quedó pagada del todo, ¿qué queda por pagar?**",
-   "opciones": [],
    "comun": "",
-   "desplegables": [],
-   "fuentes": [],
+   "desplegables": [
+    {
+     "titulo": "\"La misa no es otro sacrificio: es el mismo, hecho presente\"",
+     "cuerpo": "Es lo que enseña el Catecismo, y hay que decirlo bien: no afirma que Cristo muera otra vez. Nuestra pregunta es otra. Hebreos compara al sacerdote que ofrece \"muchas veces\" con Cristo, que ofreció \"una vez para siempre un solo sacrificio por los pecados\" y \"**se ha sentado**\" *(Hebreos 10:11-12)*. Se sienta quien ha terminado. Y Jesús nos pidió: \"haced esto **en memoria** de mí\" *(Lucas 22:19)*."
+    },
+    {
+     "titulo": "\"¿Y el purgatorio?\"",
+     "cuerpo": "El Catecismo no lo presenta como una segunda oportunidad, sino como la purificación de quien ya está salvado. Suele apoyarse en \"será salvo, aunque así como por fuego\" *(1 Corintios 3:15)*. Pero ahí el fuego prueba \"**la obra** de cada uno\" *(1 Corintios 3:13)*; no habla de pagar pecados. El otro texto, 2 Macabeos 12, está en un libro que las Biblias evangélicas no incluyen. Al ladrón de la cruz, Jesús le dijo: \"**hoy** estarás conmigo en el paraíso\" *(Lucas 23:43)*."
+    }
+   ],
+   "fuentes": [
+    "**Fuentes:** Catecismo de la Iglesia Católica, [n. 1366-1367](https://www.vatican.va/archive/catechism_sp/p2s2c1a3_sp.html) (la misa) y [n. 1030-1032](https://www.vatican.va/archive/catechism_sp/p123a12_sp.html) (el purgatorio)."
+   ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
-   "botones_txt": "[Continuar → K5] · [Leer en contexto]"
+   "botones_txt": "las 3 opciones → respuesta → K5 · [Leer en contexto] · [📚 Fuentes]"
   },
   "K5": {
    "codigo": "K5",
-   "titulo": "No necesitas intermediarios",
-   "tipo": "texto y desplegable",
-   "botones": [
+   "titulo": "La puerta está abierta",
+   "tipo": "selector privado (\"tu respuesta no se guarda ni se envía\")",
+   "botones": [],
+   "cuerpo": "> \"Hay **un solo Dios**, y **un solo mediador** entre Dios y los hombres, **Jesucristo hombre**.\" *(1 Timoteo 2:5)*\n\nJesús no es un juez lejano al que hay que acercarse a través de otros. Él mismo te invita:\n\n> \"Acerquémonos, pues, **confiadamente** al trono de la gracia, para alcanzar misericordia y hallar gracia para el oportuno socorro.\" *(Hebreos 4:16)*\n\nEl que dio la vida por ti **es quien más desea escucharte**.\n\n**Cuando algo te duele de verdad, ¿a quién le hablas primero?**",
+   "opciones": [
     {
-     "etiqueta": "Continuar",
-     "destino": "K6"
+     "etiqueta": "**A Jesús**",
+     "destino": null,
+     "respuesta": "Qué bien. Sigue haciéndolo, con tus palabras y sin miedo."
+    },
+    {
+     "etiqueta": "**A la Virgen o a un santo**",
+     "destino": null,
+     "respuesta": "Seguro que lo haces con cariño y confianza. Prueba algo sencillo esta noche: cuéntale eso mismo **a Jesús**. Él te dijo 'venid a mí' (Mateo 11:28)."
+    },
+    {
+     "etiqueta": "**A un sacerdote o a alguien de confianza**",
+     "destino": null,
+     "respuesta": "Hablar con alguien ayuda, y es bueno. Pero para hablar con Dios no tienes que esperar a nadie: puedes hacerlo ahora mismo."
+    },
+    {
+     "etiqueta": "**A nadie: me lo guardo**",
+     "destino": null,
+     "respuesta": "Gracias por decirlo. No tienes que cargar solo. Jesús ya conoce lo que callas, y puedes contárselo aunque no encuentres las palabras."
     }
    ],
-   "cuerpo": "> \"Hay **un solo Dios**, y **un solo mediador** entre Dios y los hombres, **Jesucristo hombre**.\" *(1 Timoteo 2:5)*\n\nJesús no es un juez lejano al que hay que acercarse a través de otros. Él mismo te invita:\n\n> \"Acerquémonos, pues, **confiadamente** al trono de la gracia, para alcanzar misericordia y hallar gracia para el oportuno socorro.\" *(Hebreos 4:16)*\n\nY si alguna vez te sientes acusado, ya tienes quien te defienda: \"**abogado tenemos para con el Padre, a Jesucristo el justo**\" *(1 Juan 2:1)*.\n\nJesús, que dio la vida por ti, **es la persona más dispuesta del universo a escucharte**. Puedes hablarle hoy, con tus palabras, **directamente**.",
-   "opciones": [],
    "comun": "",
    "desplegables": [
     {
      "titulo": "\"Pero yo solo le pido a la Virgen o a un santo que interceda, como le pido a un amigo que rece por mí.\"",
-     "cuerpo": "Es una distinción que vale la pena tomar en serio. Pedir a otros **creyentes vivos** que oren por nosotros es bíblico: \"orad unos por otros\" *(Santiago 5:16)*. Pero en la Biblia **no hay ningún ejemplo ni ninguna instrucción** de orar a un creyente que ya murió. Y, sobre todo, ¿por qué ir a otro, si **Jesús mismo** te abre la puerta y te dice \"venid a mí\" *(Mateo 11:28)*?"
+     "cuerpo": "Es una distinción que vale la pena tomar en serio, y el Catecismo insiste en que María no le hace sombra a Cristo. Pedir a otros **creyentes vivos** que oren por nosotros es bíblico: \"orad unos por otros\" *(Santiago 5:16)*. Pero en la Biblia **no hay ningún ejemplo ni ninguna instrucción** de orar a un creyente que ya murió. ¿Por qué ir a otro, si **Jesús mismo** te abre la puerta?"
+    },
+    {
+     "titulo": "\"En el Apocalipsis, los del cielo presentan nuestras oraciones\"",
+     "cuerpo": "Es un buen argumento. Unos ancianos tienen copas de incienso, \"que son las oraciones de los santos\" *(Apocalipsis 5:8)*. Muestra que el cielo no es ajeno a lo que pedimos. Pero el texto no dice que esas oraciones fueran dirigidas **a los ancianos**: se presentan delante **del Cordero**, que es Jesús."
+    },
+    {
+     "titulo": "\"¿Y la confesión con un sacerdote?\"",
+     "cuerpo": "Se apoya en un texto serio: \"A quienes remitiereis los pecados, les son remitidos\" *(Juan 20:23)*. ¿Cómo lo pusieron en práctica los apóstoles? En el libro de los Hechos los vemos **anunciar** que \"todos los que en él creyeren, recibirán perdón de pecados por su nombre\" *(Hechos 10:43)*. Y en la primera carta de Juan leemos: \"Si confesamos nuestros pecados, **él** es fiel y justo para perdonar\" *(1 Juan 1:9)*. Contarle tu carga a un creyente maduro es bueno *(Santiago 5:16)*. Quien perdona es Dios."
     }
    ],
-   "fuentes": [],
+   "fuentes": [
+    "**Fuentes:** Catecismo de la Iglesia Católica, [n. 970](https://www.vatican.va/archive/catechism_sp/p123a9p6_sp.html) (María y la única mediación de Cristo) y [n. 1441 y 1461](https://www.vatican.va/archive/catechism_sp/p2s2c2a4_sp.html) (la confesión)."
+   ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
-   "botones_txt": "[Continuar → K6] · [Leer en contexto]"
+   "botones_txt": "las 4 opciones → respuesta → K6 · [Leer en contexto] · [📚 Fuentes]"
   },
   "K6": {
    "codigo": "K6",
@@ -2082,6 +2780,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → K7] · [Leer en contexto]"
   },
@@ -2107,57 +2806,157 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → K8] · [Leer en contexto]"
   },
   "K8": {
    "codigo": "K8",
    "titulo": "¿Con qué medimos todo?",
-   "tipo": "texto y desplegables",
-   "botones": [
+   "tipo": "selector",
+   "botones": [],
+   "cuerpo": "> \"Toda la Escritura es inspirada por Dios, y útil para enseñar, para redargüir, para corregir, para instruir en justicia, a fin de que el hombre de Dios sea perfecto, **enteramente preparado** para toda buena obra.\" *(2 Timoteo 3:16-17)*\n\nLa Biblia es la **única** fuente que todos los cristianos reconocemos como Palabra de Dios. Por eso es la brújula para medir cualquier enseñanza, también la nuestra.\n\n**Si una enseñanza y la Biblia no coincidieran, ¿quién debería tener la última palabra?**",
+   "opciones": [
     {
-     "etiqueta": "Continuar",
-     "destino": "K9"
+     "etiqueta": "**La Biblia**",
+     "destino": null,
+     "respuesta": "Entonces ya tienes una brújula. Úsala con todo, también con esta página."
+    },
+    {
+     "etiqueta": "**La Iglesia**",
+     "destino": null,
+     "respuesta": "Tiene su lógica: confiar en quien ha estudiado más. Pero los de Berea comprobaron en las Escrituras incluso lo que decía **un apóstol**, y la Biblia los elogia por ello (Hechos 17:11)."
+    },
+    {
+     "etiqueta": "**Nunca deberían chocar**",
+     "destino": null,
+     "respuesta": "Ojalá sea siempre así. La pregunta es qué harías el día en que te pareciera que sí."
     }
    ],
-   "cuerpo": "> \"Toda la Escritura es inspirada por Dios, y útil para enseñar, para redargüir, para corregir, para instruir en justicia, a fin de que el hombre de Dios sea perfecto, **enteramente preparado** para toda buena obra.\" *(2 Timoteo 3:16-17)*\n\nLa Biblia es la **única** fuente que todos los cristianos reconocemos como Palabra de Dios. Por eso es la brújula para medir cualquier enseñanza, también la nuestra.",
-   "opciones": [],
    "comun": "",
    "desplegables": [
     {
      "titulo": "\"Pero la Biblia hay que leerla con la Tradición de la Iglesia.\"",
-     "cuerpo": "Leer con humildad, aprendiendo de los que nos precedieron, es sabio. Pero Jesús puso un límite claro: cuando una tradición religiosa contradecía la Palabra de Dios, la corrigió. \"Invalidando la palabra de Dios **con vuestra tradición**\" *(Marcos 7:13)*. La pregunta no es si hay tradición, sino **quién tiene la última palabra**."
+     "cuerpo": "Es lo que enseña el Catecismo, y Pablo pidió retener lo aprendido \"sea por palabra, o por carta nuestra\" *(2 Tesalonicenses 2:15)*. Lo que los apóstoles enseñaron de viva voz tenía toda la autoridad. ¿Cómo sabemos hoy qué enseñaron? Lo seguro es lo que dejaron **escrito**. Y Jesús puso un límite: cuando una tradición religiosa contradecía la Palabra de Dios, la corrigió. \"Invalidando la palabra de Dios **con vuestra tradición**\" *(Marcos 7:13)*. La pregunta no es si hay tradición, sino **quién tiene la última palabra**."
+    },
+    {
+     "titulo": "\"Pero la Iglesia nos dio la Biblia\"",
+     "cuerpo": "Les debemos mucho a los cristianos que copiaron, guardaron y reunieron estos libros. Pero **reconocer** no es lo mismo que **crear**. En el propio Nuevo Testamento, las cartas de Pablo ya aparecen junto a \"las otras Escrituras\" *(2 Pedro 3:16)*, siglos antes de que un concilio hiciera la lista. Quien reconoce la voz de un amigo no le da la voz."
     },
     {
      "titulo": "Las imágenes",
      "cuerpo": "\"No te harás imagen, ni ninguna semejanza de lo que esté arriba en el cielo… **No te inclinarás a ellas, ni las honrarás**.\" *(Éxodo 20:4-5)*\nTe dejamos el texto. Léelo en contexto y saca tus propias conclusiones."
     }
    ],
-   "fuentes": [],
+   "fuentes": [
+    "**Fuentes:** Catecismo de la Iglesia Católica, [n. 82](https://www.vatican.va/archive/catechism_sp/p1s1c2a2_sp.html) (Escritura y Tradición) y [n. 120](https://www.vatican.va/archive/catechism_sp/p1s1c2a3_sp.html) (la lista de los libros)."
+   ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
-   "botones_txt": "[Continuar → K9] · [Leer en contexto]"
+   "botones_txt": "las 3 opciones → respuesta → K8b · [Leer en contexto] · [📚 Fuentes]"
+  },
+  "K8b": {
+   "codigo": "K8b",
+   "titulo": "\"Pero mi Iglesia la fundó Cristo\"",
+   "tipo": "texto y desplegables",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "K9"
+    },
+    {
+     "etiqueta": "¿Por qué hay tantas iglesias?",
+     "destino": "leer N1"
+    }
+   ],
+   "cuerpo": "Quizá llevas un rato pensándolo: la tuya viene de los apóstoles, y las evangélicas llegaron muchos siglos después. Es una objeción seria. Esto es lo que podemos decirte:\n\n- Cristo prometió edificar **su** iglesia, y que nada la vencería *(Mateo 16:18)*. Lo creemos.\n- Les debemos mucho a los cristianos de todos esos siglos. También son **nuestra** historia.\n- Los primeros reformadores no querían inventar otra fe, sino **volver a lo escrito**.\n\nEn el Nuevo Testamento, la iglesia es **la gente** que pertenece a Cristo: \"él es la cabeza del cuerpo que es la iglesia\" *(Colosenses 1:18)*.\n\nPor eso la primera pregunta no es qué institución es más antigua. Es esta: **¿estás tú unido a Él?**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [
+    {
+     "titulo": "\"Tú eres Pedro, y sobre esta roca…\"",
+     "cuerpo": "Es el texto principal a favor del papado, y Pedro tuvo de verdad un papel especial. La duda es qué es \"esta roca\": ¿Pedro, o lo que acaba de confesar, \"Tú eres el Cristo\"? San Agustín lo explicó de las dos maneras y dejó elegir al lector. En la primera carta de Pedro, la piedra viva es **Cristo** *(1 Pedro 2:4-6)*, y Pedro se presenta como \"anciano también con ellos\" *(1 Pedro 5:1)*. Pablo lo resume: \"nadie puede poner otro fundamento que el que está puesto, el cual es **Jesucristo**\" *(1 Corintios 3:11)*."
+    },
+    {
+     "titulo": "\"¿Y la eucaristía? Jesús dijo: esto es mi cuerpo\"",
+     "cuerpo": "Los católicos creen que Cristo está ahí de forma real, y no todos los protestantes piensan igual: los luteranos también creen en una presencia real. Es un tema para tratar con respeto. Fíjate en cómo habla Jesús en Juan 6: \"el que a mí **viene**, nunca tendrá hambre; y el que en mí **cree**, no tendrá sed jamás\" *(Juan 6:35)*. Y al final: \"las palabras que yo os he hablado son espíritu y son vida\" *(Juan 6:63)*. Muchos entendemos que alimentarse de Él es, ante todo, **creer en Él**."
+    }
+   ],
+   "fuentes": [
+    "**Fuentes:** Catecismo de la Iglesia Católica, [n. 881-882](https://www.vatican.va/archive/catechism_sp/p123a9p4_sp.html) (Pedro y el papa) y [n. 1374](https://www.vatican.va/archive/catechism_sp/p2s2c1a3_sp.html) (la presencia de Cristo). Agustín de Hipona, *Retractaciones* I, 21 (I, 20 en algunas ediciones)."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "hechos": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → K9] · [¿Por qué hay tantas iglesias? → leer N1] · [Leer en contexto] · [📚 Fuentes]"
   },
   "K9": {
    "codigo": "K9",
    "titulo": "Dios quiere que lo sepas",
-   "tipo": "texto",
+   "tipo": "texto y desplegable",
    "botones": [
     {
      "etiqueta": "Continuar",
-     "destino": "K10"
+     "destino": "K9b"
     }
    ],
-   "cuerpo": "¿Recuerdas la pregunta del principio? Mira lo que escribió el apóstol Juan:\n\n> \"Estas cosas os he escrito a vosotros que creéis en el nombre del Hijo de Dios, **para que sepáis que tenéis vida eterna**.\" *(1 Juan 5:13)*\n\nNo \"para que **esperéis**\". **Para que sepáis.**\n\nY Jesús: \"El que oye mi palabra, y cree al que me envió, **tiene** vida eterna\" *(Juan 5:24)*. No dice \"tendrá\": dice \"**tiene**\".\n\nNo es orgullo estar seguro. **El orgullo sería pensar que tus obras pueden añadir algo a lo que Jesús ya hizo.** La seguridad no está en ti, sino en Él.\n\n**Puedes cambiar el miedo por descanso.** \"Venid a mí todos los que estáis trabajados y cargados, y yo os haré **descansar**\" *(Mateo 11:28)*.",
+   "cuerpo": "¿Recuerdas la pregunta del principio? Mira lo que escribió el apóstol Juan:\n\n> \"Estas cosas os he escrito a vosotros que creéis en el nombre del Hijo de Dios, **para que sepáis que tenéis vida eterna**.\" *(1 Juan 5:13)*\n\nNo \"para que **esperéis**\". **Para que sepáis.**\n\nY Jesús: \"El que oye mi palabra, y cree al que me envió, **tiene** vida eterna\" *(Juan 5:24)*. No dice \"tendrá\": dice \"**tiene**\".\n\nNo es orgullo estar seguro, porque **la seguridad no está en ti, sino en Él**.\n\n**Puedes cambiar el miedo por descanso.** \"Venid a mí todos los que estáis trabajados y cargados, y yo os haré **descansar**\" *(Mateo 11:28)*.",
    "opciones": [],
+   "comun": "",
+   "desplegables": [
+    {
+     "titulo": "\"¿No es presunción? La Biblia habla de temor y temblor\"",
+     "cuerpo": "El Catecismo dice que no podemos deducir de nuestros sentimientos ni de nuestras obras que estamos salvados. **Estamos de acuerdo**: la seguridad no sale de ahí, sino de la promesa de Jesús. Pablo escribió \"ocupaos en vuestra salvación con temor y temblor\", y siguió: \"porque **Dios** es el que en vosotros produce así el querer como el hacer\" *(Filipenses 2:12-13)*. Es tomarse en serio lo que Dios hace en ti, no vivir con miedo a perderlo."
+    }
+   ],
+   "fuentes": [
+    "**Fuente:** [Catecismo de la Iglesia Católica](https://www.vatican.va/archive/catechism_sp/p3s1c3a2_sp.html), n. 2005."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "hechos": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → K9b] · [Leer en contexto] · [📚 Fuente]"
+  },
+  "K9b": {
+   "codigo": "K9b",
+   "titulo": "No es traicionar a los tuyos",
+   "tipo": "selector privado (\"tu respuesta no se guarda ni se envía\")",
+   "botones": [],
+   "cuerpo": "Quizá la fe te la enseñó tu madre o tu abuela. Y al leer esto puede doler, como si les dieras la espalda.\n\nNo es así. Si ellas te enseñaron a amar a Jesús, **acercarte más a Él es honrar lo mejor que te dieron**.\n\nLa Biblia pide: \"Honra a tu padre y a tu madre\" *(Efesios 6:2)*. Y Jesús, en plena cruz, se ocupó de que alguien cuidara de la suya *(Juan 19:26-27)*.\n\n**¿Qué es lo que más te frena?**",
+   "opciones": [
+    {
+     "etiqueta": "**Mi familia: no quiero hacerles daño**",
+     "destino": null,
+     "respuesta": "No tienes que discutir con nadie ni romper nada. Quiérelos más que antes, y que noten tu paz antes que tus argumentos. Jesús pide el primer lugar (Mateo 10:37), y quien se lo da aprende a amar mejor a los suyos."
+    },
+    {
+     "etiqueta": "**Mi bautismo, mi comunión, mi historia**",
+     "destino": null,
+     "respuesta": "Nadie te pide borrarla. La pregunta es solo si hoy, ya adulto, **confías tú** en Jesús, y no solo quienes te llevaron de la mano."
+    },
+    {
+     "etiqueta": "**No quiero cambiar de iglesia**",
+     "destino": null,
+     "respuesta": "No tienes que decidir eso hoy. Empieza por lo primero: hablar con Jesús y leer su Palabra. Después, deja que lo que leas te guíe."
+    },
+    {
+     "etiqueta": "**Nada: quiero seguir**",
+     "destino": null,
+     "respuesta": "Entonces, adelante."
+    }
+   ],
    "comun": "",
    "desplegables": [],
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
-   "botones_txt": "[Continuar → K10] · [Leer en contexto]"
+   "botones_txt": "las 4 opciones → respuesta → K10"
   },
   "K10": {
    "codigo": "K10",
@@ -2173,13 +2972,14 @@ window.CONTENIDO = {
      "destino": "J0"
     }
    ],
-   "cuerpo": "Tú ya crees que Jesús es Dios y que resucitó. No necesitas que te convenzamos de eso.\n\nLo que te proponemos ahora es mirar **la cruz** con ojos nuevos: no como un sacrificio que hay que completar con nuestros esfuerzos, sino como **un regalo terminado**. Y mirar a Jesús no como alguien a quien hay que acercarse con miedo y a través de otros, sino como el **Padre que corre** a abrazarte.\n\n**¿Por dónde quieres seguir?**",
+   "cuerpo": "Tú ya crees que Jesús es Dios y que resucitó. No necesitas que te convenzamos de eso.\n\nLo que te proponemos ahora es mirar **la cruz** con ojos nuevos: no como un sacrificio que hay que completar con nuestros esfuerzos, sino como **un regalo terminado**. Y mirar a Dios no como alguien a quien hay que acercarse con miedo, sino como el **Padre que corre** a abrazarte.\n\n**¿Por dónde quieres seguir?**",
    "opciones": [],
    "comun": "",
    "desplegables": [],
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Sí, ya lo creo: ir a \"Dios hecho hombre\" → J5] · [Quiero repasar las pruebas igualmente → J0]"
   },
@@ -2204,6 +3004,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → V1] · [También creo en los orishas: ir a esa ruta → Y0]"
   },
@@ -2240,6 +3041,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "las 4 opciones → V2"
   },
@@ -2267,6 +3069,7 @@ window.CONTENIDO = {
    ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → V3]"
   },
@@ -2294,6 +3097,7 @@ window.CONTENIDO = {
    ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → V3]"
   },
@@ -2316,6 +3120,7 @@ window.CONTENIDO = {
    ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → V3]"
   },
@@ -2336,6 +3141,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → V3]"
   },
@@ -2372,6 +3178,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "las 4 opciones → respuesta → V4a"
   },
@@ -2387,6 +3194,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "Sí / No / No estoy seguro → V4b"
   },
@@ -2407,6 +3215,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "Sí / No / No estoy seguro → V4c"
   },
@@ -2427,6 +3236,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "Sí / No / No estoy seguro → V5"
   },
@@ -2456,6 +3266,7 @@ window.CONTENIDO = {
     }
    ],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → V6]"
   },
@@ -2476,6 +3287,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → V7]"
   },
@@ -2505,6 +3317,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → V8]"
   },
@@ -2529,6 +3342,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Quiero saber quién es Jesús, desde el principio → J1] · [Ya creo en Él: ir a \"Dios hecho hombre\" → J5]"
   },
@@ -2555,6 +3369,7 @@ window.CONTENIDO = {
    ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → Y1] · [Le rezo sobre todo a un santo o a una Virgen: ir a esa ruta → V0]"
   },
@@ -2591,6 +3406,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "las 4 opciones → respuesta → Y2"
   },
@@ -2613,6 +3429,7 @@ window.CONTENIDO = {
    ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → Y3a]"
   },
@@ -2630,6 +3447,7 @@ window.CONTENIDO = {
    ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "Sí / No / No estoy seguro → Y3b"
   },
@@ -2645,6 +3463,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "Sí / No / No estoy seguro → Y3c"
   },
@@ -2660,6 +3479,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "Sí / No / No estoy seguro → Y4"
   },
@@ -2689,6 +3509,7 @@ window.CONTENIDO = {
     }
    ],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → Y5]"
   },
@@ -2711,6 +3532,7 @@ window.CONTENIDO = {
    ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → Y6]"
   },
@@ -2738,6 +3560,7 @@ window.CONTENIDO = {
    ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → Y7]"
   },
@@ -2774,6 +3597,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "las 4 opciones → respuesta → Y7b"
   },
@@ -2799,6 +3623,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → Y8]"
   },
@@ -2824,6 +3649,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Investigar a Jesús → J1]"
   },
@@ -2844,6 +3670,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "los 8 módulos (F1-F8) · [Recorrer las rutas como visitante → inicio]"
   },
@@ -2864,6 +3691,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Volver al menú] · [Siguiente módulo → F2]"
   },
@@ -2877,13 +3705,14 @@ window.CONTENIDO = {
      "destino": "F3"
     }
    ],
-   "cuerpo": "La pregunta más útil no es \"¿crees en Dios?\", sino \"**¿por qué no crees?**\" o \"**¿qué te alejó?**\". Muchas veces la respuesta no es un argumento, sino **una historia**.\n\n| Si tu amigo dice… | Probablemente es… | Lo que necesita primero | Ruta |\n|---|---|---|---|\n| \"No hay evidencia\" | Ateo racionalista | Rigor, respeto y buenas razones | A1 |\n| \"Si Dios existe, ¿por qué permitió…?\" o \"La Iglesia me hizo daño\" | Ateo herido | **Ser escuchado.** Compasión antes que argumentos | A2 |\n| \"No sé, no se puede saber\" | Agnóstico | Un motivo para buscar | B |\n| \"Creo en Dios, pero no en las religiones\" | Dios sin religión | Ver que Jesús no es una religión, sino una Persona | C |\n| \"Creo en la energía, en el universo\" | Espiritual sin Dios personal | Pasar de \"algo\" a \"Alguien\" | C2 |\n| \"Soy musulmán / judío / budista…\" | Otra religión | Respeto profundo y la pregunta sobre Jesús | D |\n| \"Soy católico\" | Católico | Lo que compartimos, y la Biblia en la mano | E |\n| \"San Lázaro me cumplió\", \"Le debo una promesa a la Virgen\" | Devoto de un santo o una Virgen | Respeto por lo que vivió, y descubrir que Jesús no cobra | G |\n| \"Tengo hecho santo\", \"Soy hijo de Ochún\" | Cree en los orishas | Respeto por su historia, y nada de miedo | Y |\n\n**Un consejo:** si alguien está **enfadado** con Dios, no está siendo \"irracional\": quizá esté **herido**. No le respondas con un silogismo. Pregúntale qué pasó.",
+   "cuerpo": "La pregunta más útil no es \"¿crees en Dios?\", sino \"**¿por qué no crees?**\" o \"**¿qué te alejó?**\". Muchas veces la respuesta no es un argumento, sino **una historia**.\n\n| Si tu amigo dice… | Probablemente es… | Lo que necesita primero | Qué pulsar en el inicio |\n|---|---|---|---|\n| \"No hay evidencia\" | Ateo racionalista | Rigor, respeto y buenas razones | \"No creo en Dios\" y \"La falta de evidencia\" |\n| \"Si Dios existe, ¿por qué permitió…?\" o \"La Iglesia me hizo daño\" | Ateo herido | **Ser escuchado.** Compasión antes que argumentos | \"No creo en Dios\" y \"El sufrimiento del mundo…\" |\n| \"No sé, no se puede saber\" | Agnóstico | Un motivo para buscar | \"No sé si Dios existe\" |\n| \"Eso es un cuento de hadas\" | Ve la Biblia como un mito | Datos que pueda comprobar, sin exagerar ninguno | \"La Biblia me parece un cuento de hadas\" |\n| \"Creo en Dios, pero no en las religiones\" | Dios sin religión | Ver que Jesús no es una religión, sino una Persona | \"Creo en Dios, pero no en las religiones\" |\n| \"Creo en la energía, en el universo\" | Espiritual sin Dios personal | Pasar de \"algo\" a \"Alguien\" | \"Creo en una energía…\" |\n| \"Soy musulmán / judío / budista…\" | Otra religión | Respeto profundo y la pregunta sobre Jesús | \"Tengo otra religión\" |\n| \"Soy católico\" | Católico | Lo que compartimos, y la Biblia en la mano | \"Soy católico\" |\n| \"San Lázaro me cumplió\", \"Le debo una promesa a la Virgen\" | Devoto de un santo o una Virgen | Respeto por lo que vivió, y descubrir que Jesús no cobra | \"Le rezo a un santo o a una Virgen…\" |\n| \"Tengo hecho santo\", \"Soy hijo de Ochún\" | Cree en los orishas | Respeto por su historia, y nada de miedo | \"Creo en los orishas…\" |\n\n**Un consejo:** si alguien está **enfadado** con Dios, no está siendo \"irracional\": quizá esté **herido**. No le respondas con un silogismo. Pregúntale qué pasó.",
    "opciones": [],
    "comun": "",
    "desplegables": [],
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Volver al menú] · [Siguiente → F3]"
   },
@@ -2904,6 +3733,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Volver al menú] · [Siguiente → F4]"
   },
@@ -2917,13 +3747,14 @@ window.CONTENIDO = {
      "destino": "F5"
     }
    ],
-   "cuerpo": "| Argumento | En una frase | Dónde está completo |\n|---|---|---|\n| **Origen del universo** | Lo que empieza a existir tiene causa; el universo empezó; su causa está fuera del espacio y el tiempo | A2 (ruta A1), B3 |\n| **Ajuste fino** | Las constantes del universo están ajustadas para la vida: necesidad, azar o diseño | A3, B3d |\n| **La razón** | Si la mente es solo un producto ciego, ¿por qué fiarse de ella? | A4 |\n| **La moral** | Si hay un mal objetivo, hay un bien por encima de nosotros. **Primero concede: un ateo puede ser buena persona** | A5, B3e |\n| **El deseo** | Tenemos una sed que nada en este mundo llena | B4b |\n| **Jesús existió** | Tácito, Josefo y Plinio, y el consenso de los historiadores | J1 |\n| **Quién era** | Mito, leyenda, mentiroso, loco o Señor | J3 |\n| **La resurrección** | Cuatro hechos que solo explica una teoría | J4 |\n| **La cruz** | El juez que baja del estrado y paga tu multa | J7 |\n| **La gracia** | Todas las religiones suben escaleras; en Cristo, Dios baja | J5, R4 |\n\n**Importante:** ningún argumento \"demuestra\" a Dios como un teorema. Di \"apunta a\", \"es la mejor explicación\". Exagerar te quita credibilidad.",
+   "cuerpo": "| Argumento | En una frase |\n|---|---|\n| **Origen del universo** | Lo que empieza a existir tiene causa; el universo empezó; su causa está fuera del espacio y el tiempo |\n| **Ajuste fino** | Las constantes del universo están ajustadas para la vida: necesidad, azar o diseño |\n| **La razón** | Si la mente es solo un producto ciego, ¿por qué fiarse de ella? |\n| **La moral** | Si hay un mal objetivo, hay un bien por encima de nosotros. **Primero concede: un ateo puede ser buena persona** |\n| **El deseo** | Tenemos una sed que nada en este mundo llena |\n| **Jesús existió** | Tácito, Josefo y Plinio, y el consenso de los historiadores |\n| **Quién era** | Mito, leyenda, mentiroso, loco o Señor |\n| **La resurrección** | Cuatro hechos que solo explica una teoría |\n| **La cruz** | El juez que baja del estrado y paga tu multa |\n| **La gracia** | Todas las religiones suben escaleras; en Cristo, Dios baja |\n| **Los hallazgos** | Pilato, Ezequías o el estanque de Siloé: la arqueología confirma personas y lugares, no milagros |\n\n**Importante:** ningún argumento \"demuestra\" a Dios como un teorema. Di \"apunta a\", \"es la mejor explicación\". Exagerar te quita credibilidad.",
    "opciones": [],
    "comun": "",
    "desplegables": [],
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Volver al menú] · [Siguiente → F5]"
   },
@@ -2937,13 +3768,14 @@ window.CONTENIDO = {
      "destino": "F6"
     }
    ],
-   "cuerpo": "Un solo dato falso basta para que un escéptico descarte **todo** lo demás. Evita estos:\n\n| ❌ No digas | ✅ Di mejor |\n|---|---|\n| \"Más de 5.000 testigos vieron a Jesús resucitado\" | **Más de 500**, a la vez *(1 Corintios 15:6)* |\n| \"El 95 % de los premios Nobel son creyentes\" | Muchos científicos han sido y son creyentes (Newton, Maxwell, Lemaître, Collins). Sin porcentajes inventados |\n| \"El 82 % de los jóvenes deja la fe por la ciencia\" | Sin cifra, salvo un estudio citado con su fuente |\n| \"Gödel demostró que Dios existe\" | Gödel formalizó una versión del argumento ontológico. No es una prueba aceptada |\n| \"Chesterton dijo que quien no cree en Dios cree en cualquier cosa\" | La frase no aparece en sus obras; es apócrifa |\n| \"Isaías predijo la crucifixión\" | Isaías 53 describe a un siervo **traspasado** que sufre por otros, siglos antes |\n| \"Los once apóstoles murieron mártires, está documentado\" | Estaban **dispuestos a morir**; las tradiciones mejor atestiguadas son las de Pedro, Pablo y Santiago |\n| \"Darwin se convirtió en su lecho de muerte\" | Es una leyenda que su propia familia desmintió |\n| \"Hay 365 'no temáis' en la Biblia, uno por día\" | No es cierto. Basta con decir que la Biblia repite muchas veces \"no temas\" |\n| \"Jesús dijo que todo ayuda a bien\" | Lo escribió **Pablo** *(Romanos 8:28)* |\n\n## Actitudes que cierran puertas\n\n- ❌ **Interrumpir** o hablar más alto.\n- ❌ **\"Tú no puedes opinar porque no lo has vivido.\"** Suena a desprecio.\n- ❌ **Profetizar sobre la vida del otro** (\"Dios me dice que tú…\"). Se percibe como manipulación.\n- ❌ **Sarcasmo**, aunque tengas razón.\n- ❌ **Amenazar con el infierno** para presionar.\n- ❌ **Atacar la religión o la iglesia del otro.** Refuerza su identidad y cierra la conversación.\n- ❌ **Dar una respuesta evasiva** a una pregunta sincera (\"eso no se pregunta\", \"ya lo entenderás\"). Un ateo de uno de los debates contó que, a los 8 años, preguntó \"¿quién creó a Dios?\", le contestaron \"lo entenderás mañana\", y eso lo empujó a buscar respuestas fuera de la fe.",
+   "cuerpo": "Un solo dato falso basta para que un escéptico descarte **todo** lo demás. Evita estos:\n\n| ❌ No digas | ✅ Di mejor |\n|---|---|\n| \"Ya encontraron el arca de Noé\" | Hay una formación en estudio en Turquía, pero **nada está demostrado** |\n| \"La ciencia demostró que la Sábana Santa es de Jesús\" | Su fecha se discute; el carbono 14 la sitúa en la Edad Media. **No la uses como prueba** |\n| \"Más de 5.000 testigos vieron a Jesús resucitado\" | **Más de 500**, a la vez *(1 Corintios 15:6)* |\n| \"El 95 % de los premios Nobel son creyentes\" | Muchos científicos han sido y son creyentes (Newton, Maxwell, Lemaître, Collins). Sin porcentajes inventados |\n| \"El 82 % de los jóvenes deja la fe por la ciencia\" | Sin cifra, salvo un estudio citado con su fuente |\n| \"Gödel demostró que Dios existe\" | Gödel formalizó una versión del argumento ontológico. No es una prueba aceptada |\n| \"Chesterton dijo que quien no cree en Dios cree en cualquier cosa\" | La frase no aparece en sus obras; es apócrifa |\n| \"Isaías predijo la crucifixión\" | Isaías 53 describe a un siervo **traspasado** que sufre por otros, siglos antes |\n| \"Los once apóstoles murieron mártires, está documentado\" | Estaban **dispuestos a morir**; las tradiciones mejor atestiguadas son las de Pedro, Pablo y Santiago |\n| \"Darwin se convirtió en su lecho de muerte\" | Es una leyenda que su propia familia desmintió |\n| \"Hay 365 'no temáis' en la Biblia, uno por día\" | No es cierto. Basta con decir que la Biblia repite muchas veces \"no temas\" |\n| \"Jesús dijo que todo ayuda a bien\" | Lo escribió **Pablo** *(Romanos 8:28)* |\n\n## Actitudes que cierran puertas\n\n- ❌ **Interrumpir** o hablar más alto.\n- ❌ **\"Tú no puedes opinar porque no lo has vivido.\"** Suena a desprecio.\n- ❌ **Profetizar sobre la vida del otro** (\"Dios me dice que tú…\"). Se percibe como manipulación.\n- ❌ **Sarcasmo**, aunque tengas razón.\n- ❌ **Amenazar con el infierno** para presionar.\n- ❌ **Atacar la religión o la iglesia del otro.** Refuerza su identidad y cierra la conversación.\n- ❌ **Dar una respuesta evasiva** a una pregunta sincera (\"eso no se pregunta\", \"ya lo entenderás\"). Un ateo de uno de los debates contó que, a los 8 años, preguntó \"¿quién creó a Dios?\", le contestaron \"lo entenderás mañana\", y eso lo empujó a buscar respuestas fuera de la fe.",
    "opciones": [],
    "comun": "",
    "desplegables": [],
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Volver al menú] · [Siguiente → F6]"
   },
@@ -2964,6 +3796,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Volver al menú] · [Siguiente → F7]"
   },
@@ -2977,13 +3810,14 @@ window.CONTENIDO = {
      "destino": "F8"
     }
    ],
-   "cuerpo": "No tienes que saberlo todo. Nadie lo sabe.\n\nCuando no sepas qué responder, di algo así:\n> \"Buena pregunta. **No lo sé.** Déjame investigarlo y te cuento. ¿Lo miramos juntos?\"\n\nEsto hace tres cosas: muestra **honestidad**, toma en serio al otro y **abre otra conversación**.\n\nY luego **cumple**: busca la respuesta. El panel \"**Pero ¿y…?**\" de esta web tiene unas 45 objeciones con su respuesta corta.\n\nRecuerda también lo que dijo un creyente en uno de los videos: \"**La fe no quita el miedo.**\" Ser cristiano no es tener todas las respuestas ni no sentir nunca miedo, sino **confiar en Alguien** que sí tiene las respuestas.",
+   "cuerpo": "No tienes que saberlo todo. Nadie lo sabe.\n\nCuando no sepas qué responder, di algo así:\n> \"Buena pregunta. **No lo sé.** Déjame investigarlo y te cuento. ¿Lo miramos juntos?\"\n\nEsto hace tres cosas: muestra **honestidad**, toma en serio al otro y **abre otra conversación**.\n\nY luego **cumple**: busca la respuesta. El panel \"**Pero ¿y…?**\" de esta web tiene más de 60 objeciones con su respuesta corta.\n\nRecuerda también lo que dijo un creyente en uno de los videos: \"**La fe no quita el miedo.**\" Ser cristiano no es tener todas las respuestas ni no sentir nunca miedo, sino **confiar en Alguien** que sí tiene las respuestas.",
    "opciones": [],
    "comun": "",
    "desplegables": [],
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Volver al menú] · [Siguiente → F8]"
   },
@@ -2999,6 +3833,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Volver al menú]"
   },
@@ -3019,6 +3854,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Vamos → J1]"
   },
@@ -3030,6 +3866,10 @@ window.CONTENIDO = {
     {
      "etiqueta": "Continuar",
      "destino": "J2"
+    },
+    {
+     "etiqueta": "Ver qué han encontrado los arqueólogos",
+     "destino": "leer X2"
     }
    ],
    "cuerpo": "Hoy prácticamente ningún historiador serio, sea creyente, agnóstico o ateo, duda de que Jesús existió.\n\nLo mencionan autores **no cristianos** del siglo I y principios del II:\n- **Tácito**, historiador romano: Cristo fue ejecutado por Poncio Pilato en tiempos de Tiberio.\n- **Flavio Josefo**, historiador judío: habla de \"Santiago, el hermano de Jesús, llamado Cristo\".\n- **Plinio el Joven**, gobernador romano: los cristianos \"cantan himnos a Cristo como a un dios\".\n\nIncluso el especialista agnóstico **Bart Ehrman** escribió un libro entero para defender que Jesús existió.\n\nLa pregunta no es *si* existió. Es **quién era**.",
@@ -3038,7 +3878,7 @@ window.CONTENIDO = {
    "desplegables": [
     {
      "titulo": "¿Y no se cambiaron los textos con los siglos?",
-     "cuerpo": "Es una pregunta razonable. Del Nuevo Testamento se conservan **más de 5.000 manuscritos griegos**, muchos más que de cualquier otra obra antigua: de los *Anales* de Tácito, por ejemplo, quedan muy pocas copias medievales. Algunos fragmentos son muy tempranos; el papiro P52, con unas líneas de Juan 18, suele fecharse en el siglo II. Comparar miles de copias permite reconstruir el texto con mucha seguridad. La mayoría de las diferencias son de ortografía o de orden de palabras, y los especialistas coinciden en que ninguna cambia una creencia central."
+     "cuerpo": "Es una pregunta razonable. Del Nuevo Testamento se conservan **más de 5.000 manuscritos griegos**, muchos más que de cualquier otra obra antigua: de los *Anales* de Tácito, por ejemplo, quedan muy pocas copias medievales. Algunos fragmentos son muy tempranos; el papiro P52, con unas líneas de Juan 18, suele fecharse en el siglo II. Comparar miles de copias permite reconstruir el texto con mucha seguridad. La mayoría de las diferencias son de ortografía o de orden de palabras, y los especialistas coinciden en que ninguna cambia una creencia central.\n\n![Fragmento de papiro con letras griegas](img/papiro-p52.jpg) Papiro P52, con unas líneas de Juan 18. Biblioteca John Rylands, Mánchester. [Foto: RylandsImaging, recortada](https://commons.wikimedia.org/wiki/File:JRL19071950.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es)."
     }
    ],
    "fuentes": [
@@ -3046,8 +3886,9 @@ window.CONTENIDO = {
    ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
-   "botones_txt": "[Continuar → J2] · [📚 Fuentes]"
+   "botones_txt": "[Continuar → J2] · [Ver qué han encontrado los arqueólogos → leer X2] · [📚 Fuentes]"
   },
   "J2": {
    "codigo": "J2",
@@ -3068,6 +3909,7 @@ window.CONTENIDO = {
    ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → J3] · [📚 Fuentes]"
   },
@@ -3116,6 +3958,7 @@ window.CONTENIDO = {
    ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "las 5 opciones (cada una lleva a su respuesta y vuelve aquí). Cuando el visitante ha visto al menos una: [Seguir → J4]"
   },
@@ -3136,6 +3979,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Probar otra opción → J3]"
   },
@@ -3158,6 +4002,7 @@ window.CONTENIDO = {
    ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Probar otra opción → J3] · [📚 Fuente]"
   },
@@ -3178,6 +4023,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Probar otra opción → J3]"
   },
@@ -3198,6 +4044,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Probar otra opción → J3]"
   },
@@ -3222,6 +4069,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Probar otra opción → J3] · [Seguir → J4]"
   },
@@ -3233,50 +4081,121 @@ window.CONTENIDO = {
     {
      "etiqueta": "Continuar",
      "destino": "J5"
+    },
+    {
+     "etiqueta": "¿Y los milagros de otras religiones?",
+     "destino": "leer J4b"
     }
    ],
-   "cuerpo": "## Fase 1: los hechos\n\nEstos cuatro hechos los acepta **la mayoría de los historiadores** que estudian el tema, incluidos muchos que no son creyentes:\n\n**🅰 Jesús murió crucificado.** Lo cuentan fuentes cristianas y no cristianas. Un historiador escéptico, J. D. Crossan, dijo que es tan seguro \"como cualquier cosa histórica puede serlo\".\n\n**🅱 La tumba apareció vacía.** Incluso sus enemigos lo daban por hecho: decían que \"los discípulos robaron el cuerpo\". Además, las primeras testigos fueron **mujeres**, cuyo testimonio valía poco en esa cultura. Nadie inventaría ese detalle.\n\n**🅲 Muchos aseguraron haberlo visto vivo.** Individuos y grupos, en distintos lugares. Incluso historiadores críticos admiten que **tuvieron esas experiencias**.\n\n**🅳 Enemigos y escépticos cambiaron de golpe.** Pablo **perseguía** a los cristianos. Santiago, el hermano de Jesús, **no creía** en él. Los dos pasaron a ser líderes cristianos y murieron por esa fe.\n\n## Fase 2: las teorías\n\n**Pregunta final de J4 (texto):**\n> Si Dios existe, ¿por qué no podría resucitar a alguien? Y si Jesús resucitó, **su afirmación de ser Dios queda respaldada por el propio Dios.**\n\n- 1 Corintios 15:3-8; Mateo 28:11-15 (la acusación de robo); Juan 7:5 y Marcos 3:21 (la incredulidad de la familia); Gálatas 1:13-14; Josefo, *Antigüedades* 20.200 (muerte de Santiago, año 62).\n- J. D. Crossan, *Jesús: una biografía revolucionaria* (1994).\n- G. Lüdemann, *What Really Happened to Jesus* (1995), donde un crítico reconoce las experiencias de los discípulos.\n- W. D. Edwards et al., \"On the Physical Death of Jesus Christ\", *JAMA* 255 (1986).\n- Método de los \"hechos mínimos\": G. Habermas y M. Licona, *The Case for the Resurrection of Jesus* (2004).",
+   "cuerpo": "## Fase 1: los hechos\n\nLa gran mayoría de los especialistas, también muchos que no creen, acepta los hechos 🅰, 🅲 y 🅳. El 🅱 es más discutido. **¿Cuáles aceptas tú?**\n\n@@HECHOS@@\n\n\n\n\n## Fase 2: las teorías\n\nPrueba cada explicación con los hechos que aceptas.\n\n@@TEORIAS@@\n> Si Dios existe, ¿por qué no podría resucitar a alguien? Y si Jesús resucitó, **su afirmación de ser Dios queda respaldada por el propio Dios.**",
    "opciones": [],
    "comun": "",
-   "desplegables": [],
-   "fuentes": [
-    "**Fuentes:**"
+   "desplegables": [
+    {
+     "titulo": "¿Y si combino varias teorías?",
+     "cuerpo": "Es la mejor respuesta de un escéptico. Por ejemplo: alguien movió el cuerpo y, aparte, algunos tuvieron visiones. Es posible. Pero necesita varias casualidades independientes, y sigue costando explicar a Pablo. Compárala con la otra opción: una sola causa para todo."
+    }
    ],
-   "variantes": [],
+   "fuentes": [
+    "**Fuentes:**\n- 1 Corintios 15:3-8; Mateo 28:11-15 (la acusación de robo); Juan 7:5 y Marcos 3:21 (la incredulidad de la familia); Gálatas 1:13-14; Josefo, *Antigüedades* 20.200 (muerte de Santiago, año 62).\n- J. D. Crossan, *Jesús: una biografía revolucionaria* (1994).\n- G. Lüdemann, *What Really Happened to Jesus* (1995), donde un crítico reconoce las experiencias de los discípulos.\n- W. D. Edwards et al., \"On the Physical Death of Jesus Christ\", *JAMA* 255 (1986).\n- Recuento del 75 %: G. Habermas, \"Resurrection Research from 1975 to the Present\", *Journal for the Study of the Historical Jesus* 3 (2005). Es un recuento de publicaciones, no una encuesta, y el propio Habermas separa la tumba vacía de los hechos casi unánimes.\n- G. Habermas y M. Licona, *The Case for the Resurrection of Jesus* (2004)."
+   ],
+   "variantes": [
+    {
+     "cond": "Detective, 4 hechos",
+     "texto": "Aceptas los cuatro hechos. Entonces la pregunta ya no es si pasó algo extraordinario, sino **qué explicación mejor tienes**. Si no encuentras ninguna, tómate en serio la última."
+    },
+    {
+     "cond": "Detective, sin la tumba",
+     "texto": "Aceptas todo menos la tumba vacía. Ahí están también varios historiadores. Aun así te queda por explicar por qué **Pablo, un enemigo**, dijo haberlo visto y lo dejó todo."
+    },
+    {
+     "cond": "Detective, algunos hechos",
+     "texto": "Aceptas solo algunos hechos, y es una postura honesta. Pregúntate por qué dudas de los otros: ¿por las fuentes, o porque el final te parece imposible?"
+    },
+    {
+     "cond": "Detective, ningún hecho",
+     "texto": "Ninguno te parece seguro. Entonces tu duda es anterior: qué testimonios antiguos merecen confianza. Aplica el mismo criterio a otros personajes de la época y mira qué queda."
+    }
+   ],
    "casillas": [],
+   "hechos": [
+    {
+     "letra": "🅰",
+     "texto": "**Jesús murió crucificado.** Lo cuentan fuentes cristianas y no cristianas. Un historiador escéptico, J. D. Crossan, dijo que es tan seguro \"como cualquier cosa histórica puede serlo\"."
+    },
+    {
+     "letra": "🅱",
+     "texto": "**La tumba apareció vacía.** En un recuento de publicaciones, hecho por un investigador cristiano, la aceptaba cerca del 75 % de los autores. A favor pesan dos cosas: según Mateo, sus adversarios no la negaban, sino que decían \"robaron el cuerpo\"; y las primeras testigos fueron **mujeres**, cuyo testimonio valía menos en esa cultura."
+    },
+    {
+     "letra": "🅲",
+     "texto": "**Muchos aseguraron haberlo visto vivo.** Individuos y grupos, en distintos lugares. Incluso historiadores críticos admiten que **tuvieron esas experiencias**, aunque las expliquen de otro modo."
+    },
+    {
+     "letra": "🅳",
+     "texto": "**Un enemigo y un escéptico cambiaron de golpe.** Pablo **perseguía** a los cristianos. Santiago, el hermano de Jesús, **no creía** en él. Los dos pasaron a ser líderes cristianos, y las fuentes antiguas cuentan que murieron por ello."
+    }
+   ],
    "teorias": [
     {
      "titulo": "🔍 \"Alucinaciones\"",
      "marcas": "✖ 🅱 y ✖ 🅳",
-     "cuerpo": "Las alucinaciones no vacían tumbas. Tampoco las tienen grupos enteros a la vez, ni el enemigo que no quería ver nada (Pablo)."
+     "cuerpo": "Las alucinaciones no vacían tumbas. Suelen ser individuales, no de grupos enteros, y es raro que las tenga un enemigo que no esperaba ver nada, como Pablo."
     },
     {
      "titulo": "🔍 \"Robaron el cuerpo\"",
      "marcas": "✖ 🅲 y ✖ 🅳",
-     "cuerpo": "Explicaría la tumba vacía, pero no las apariciones. Y nadie da la vida por una mentira que **él mismo** inventó."
+     "cuerpo": "Explicaría la tumba vacía, pero no las apariciones. Y es difícil que alguien dé la vida por una mentira que **él mismo** inventó."
     },
     {
      "titulo": "🔍 \"Fueron a la tumba equivocada\"",
      "marcas": "✖ 🅲 y ✖ 🅳",
-     "cuerpo": "Bastaba con que las autoridades señalaran la tumba correcta y mostraran el cuerpo. No lo hicieron."
+     "cuerpo": "Bastaba con que alguien señalara la tumba correcta. Además, una tumba vacía por error no hace que Pablo diga haber visto a Jesús."
     },
     {
      "titulo": "🔍 \"No murió; se desmayó\"",
-     "marcas": "✖ 🅰 y ✖ 🅲",
-     "cuerpo": "Los soldados romanos eran expertos en matar. Un estudio médico concluyó que la muerte fue segura. Y un hombre medio muerto, tras la tortura, no convence a nadie de que ha vencido a la muerte."
+     "marcas": "✖ 🅰 y ✖ 🅳",
+     "cuerpo": "Los soldados romanos eran expertos en matar, y un estudio médico concluyó que la muerte fue segura. Además, un hombre medio muerto tras la tortura no convence a un enemigo, años después, de que ha vencido a la muerte."
     },
     {
      "titulo": "🔍 \"Es una leyenda posterior\"",
      "marcas": "✖ 🅲 y ✖ 🅳",
-     "cuerpo": "Los testimonios son tempranos (ver J3b) y vinculan las apariciones con personas concretas y conocidas."
+     "cuerpo": "Los testimonios son tempranos, de pocos años después, y nombran a personas concretas y conocidas."
     },
     {
      "titulo": "✅ \"Resucitó de verdad\"",
      "marcas": "🅰 🅱 🅲 🅳",
-     "cuerpo": "Es la única explicación que da cuenta de los cuatro hechos. Solo la descarta quien ya decidió de antemano que los milagros son imposibles."
+     "cuerpo": "Explica los cuatro con una sola causa. Tiene un precio: aceptar que hubo un milagro. Si Dios no existe, es imposible. Pero si existe, o si al menos **podría** existir, ya no es la explicación absurda: es la que mejor encaja."
     }
    ],
-   "botones_txt": "[Continuar → J5] · [📚 Fuentes]"
+   "botones_txt": "[Continuar → J5] · [¿Y los milagros de otras religiones? → leer J4b] · [📚 Fuentes]"
+  },
+  "J4b": {
+   "codigo": "J4b",
+   "titulo": "¿Y los milagros de otras religiones?",
+   "tipo": "texto (solo lectura: se abre desde J4 y desde el panel)",
+   "botones": [],
+   "cuerpo": "Es una de las mejores objeciones. Otras religiones también cuentan milagros y tienen mártires. ¿Por qué tomar en serio justo este?\n\nNo decimos que los demás mientan. Tampoco que un mártir demuestre su fe: **morir por algo demuestra sinceridad, no que sea verdad.**\n\nProponemos hacerles a todos las mismas preguntas, también al nuestro:\n\n1. **¿Cuánto tardó en contarse?** Pablo cita una lista de testigos que suele fecharse a pocos años de los hechos *(1 Corintios 15:3-8)*.\n2. **¿Lo vio uno solo o varios?** Personas y grupos, en momentos distintos.\n3. **¿Convenció a alguien que estaba en contra?** A Pablo, que los perseguía.\n4. **¿Qué ganaron con contarlo?** Cárcel, golpes y, en varios casos, la muerte.\n\nSi encuentras otro milagro que responda bien a las cuatro, investígalo con la misma seriedad.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [
+    {
+     "titulo": "¿No es igual que los mártires de cualquier otra fe?",
+     "cuerpo": "Se parecen en que todos mueren por lo que **creen**. Pero la mayoría, también entre los cristianos, murió por algo que otros le contaron. Los primeros decían haberlo **visto**: podían equivocarse, pero no es fácil que murieran por algo que sabían falso. Y seamos exactos: hay buenas pruebas sobre Pedro, Pablo, Santiago el hermano de Jesús y Santiago el hijo de Zebedeo. De la mayoría de los demás apóstoles solo quedan tradiciones tardías."
+    },
+    {
+     "titulo": "¿Puede Dios actuar fuera del cristianismo?",
+     "cuerpo": "Sí. La Biblia cuenta cómo sanó a un general sirio que adoraba a otro dios *(2 Reyes 5)*. Por eso un hecho asombroso no basta por sí solo: hay que mirar **hacia quién señala**."
+    }
+   ],
+   "fuentes": [
+    "**Fuente:** S. McDowell, *The Fate of the Apostles* (2015), y su resumen [\"Did the Apostles Really Die as Martyrs for Their Faith?\"](https://www.equip.org/articles/apostles-really-die-martyrs-faith)."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "hechos": [],
+   "teorias": [],
+   "botones_txt": "ninguno"
   },
   "J5": {
    "codigo": "J5",
@@ -3292,13 +4211,14 @@ window.CONTENIDO = {
      "destino": "J6"
     }
    ],
-   "cuerpo": "Todas las religiones son, de algún modo, **escaleras**: el ser humano intenta subir hasta Dios con esfuerzo, rituales o méritos.\n\nEl cristianismo dice algo al revés: **Dios bajó.**\n\n> \"En el principio era el Verbo, y el Verbo era con Dios, y el Verbo era Dios… Y aquel Verbo fue hecho carne, y habitó entre nosotros.\" *(Juan 1:1, 14)*\n\nEl que sostiene las galaxias aprendió a caminar, tuvo hambre, lloró ante la tumba de un amigo.\n\nSi quieres saber cómo es Dios, no hace falta imaginarlo. **Mira a Jesús.** \"El que me ha visto a mí, ha visto al Padre\" *(Juan 14:9)*.",
+   "cuerpo": "Todas las religiones son, de algún modo, **escaleras**: el ser humano intenta subir hasta Dios con esfuerzo, rituales o méritos.\n\nEl cristianismo dice algo al revés: **Dios bajó.**\n\n![](dibujo:escaleras)\n\n> \"En el principio era el Verbo, y el Verbo era con Dios, y el Verbo era Dios… Y aquel Verbo fue hecho carne, y habitó entre nosotros.\" *(Juan 1:1, 14)*\n\nEl que sostiene las galaxias aprendió a caminar, tuvo hambre, lloró ante la tumba de un amigo.\n\nSi quieres saber cómo es Dios, no hace falta imaginarlo. **Mira a Jesús.** \"El que me ha visto a mí, ha visto al Padre\" *(Juan 14:9)*.",
    "opciones": [],
    "comun": "",
    "desplegables": [],
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → J5b] / [Continuar → J6]"
   },
@@ -3314,6 +4234,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": []
   },
   "J6": {
@@ -3333,6 +4254,7 @@ window.CONTENIDO = {
     }
    ],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "Sí / No / No estoy seguro → J6b (cualquiera)"
   },
@@ -3355,6 +4277,7 @@ window.CONTENIDO = {
    ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → J6c]"
   },
@@ -3368,7 +4291,7 @@ window.CONTENIDO = {
      "destino": "J7"
     }
    ],
-   "cuerpo": "Imagina que rompo una lámpara muy valiosa en tu casa. Te pido perdón de corazón y me perdonas. Pero **la lámpara sigue rota**. Alguien tiene que pagarla.\n\nEl mal que hacemos deja una deuda real. Dios es amor, pero también es **justo**. No puede hacer como si el mal no importara: eso sería injusto con todas sus víctimas.\n\nEl problema es que esa deuda **no podemos pagarla nosotros**. Ninguna cantidad de buenas acciones borra lo que ya se rompió.\n\nEntonces, ¿no hay salida?\n\n**Sí la hay. Y es lo más asombroso que vas a leer hoy.** →",
+   "cuerpo": "Imagina que rompo una lámpara muy valiosa en tu casa. Te pido perdón de corazón y me perdonas. Pero **la lámpara sigue rota**. Alguien tiene que pagarla.\n\n![](dibujo:lampara)\n\nEl mal que hacemos deja una deuda real. Dios es amor, pero también es **justo**. No puede hacer como si el mal no importara: eso sería injusto con todas sus víctimas.\n\nEl problema es que esa deuda **no podemos pagarla nosotros**. Ninguna cantidad de buenas acciones borra lo que ya se rompió.\n\nEntonces, ¿no hay salida?\n\n**Sí la hay. Y es lo más asombroso que vas a leer hoy.**",
    "opciones": [],
    "comun": "",
    "desplegables": [
@@ -3386,6 +4309,7 @@ window.CONTENIDO = {
    ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → J7]"
   },
@@ -3406,6 +4330,7 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → J8]"
   },
@@ -3419,13 +4344,14 @@ window.CONTENIDO = {
      "destino": "S0"
     }
    ],
-   "cuerpo": "Un hijo le pidió a su padre la herencia en vida, que era casi como decirle \"para mí estás muerto\". Se fue lejos y lo malgastó todo. Acabó cuidando cerdos, con hambre.\n\nUn día decidió volver, con un discurso preparado: \"No merezco ser tu hijo. Trátame como a un empleado.\"\n\nPero el padre **lo vio de lejos**, porque llevaba tiempo mirando el camino. Y **corrió**: un hombre mayor, en aquella cultura, corriendo. Lo abrazó y lo besó **antes** de que terminara su discurso. Le puso el anillo de la familia y organizó una fiesta.\n\n\"Este mi hijo **muerto era, y ha revivido; se había perdido, y es hallado**.\" *(Lucas 15:11-24)*\n\n**Así es Dios contigo.** No importa lo lejos que hayas ido. Está mirando el camino.",
+   "cuerpo": "![](dibujo:camino)\n\nUn hijo le pidió a su padre la herencia en vida, que era casi como decirle \"para mí estás muerto\". Se fue lejos y lo malgastó todo. Acabó cuidando cerdos, con hambre.\n\nUn día decidió volver, con un discurso preparado: \"No merezco ser tu hijo. Trátame como a un empleado.\"\n\nPero el padre **lo vio de lejos**, porque llevaba tiempo mirando el camino. Y **corrió**: un hombre mayor, en aquella cultura, corriendo. Lo abrazó y lo besó **antes** de que terminara su discurso. Le puso el anillo de la familia y organizó una fiesta.\n\n\"Este mi hijo **muerto era, y ha revivido; se había perdido, y es hallado**.\" *(Lucas 15:11-24)*\n\n**Así es Dios contigo.** No importa lo lejos que hayas ido. Está mirando el camino.",
    "opciones": [],
    "comun": "",
    "desplegables": [],
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → S0]"
   },
@@ -3447,18 +4373,39 @@ window.CONTENIDO = {
      "destino": "S3"
     }
    ],
-   "cuerpo": "De verdad. No mucha gente se toma diez minutos para pensar en la pregunta más importante de su vida.\n\nNo vamos a presionarte. Solo queremos saber **dónde estás ahora**, para mostrarte lo que te pueda servir.\n\n¿Con cuál te identificas más?",
+   "cuerpo": "De verdad. No mucha gente se toma este rato para pensar en la pregunta más importante de su vida.\n\n\nNo vamos a presionarte. Solo queremos saber **dónde estás ahora**, para mostrarte lo que te pueda servir.\n\n¿Con cuál te identificas más?",
    "opciones": [],
    "comun": "",
    "desplegables": [],
    "fuentes": [],
    "variantes": [
     {
+     "cond": "Ruta A0, A0b 0",
+     "texto": "Al empezar dijiste que te haría falta **un hecho histórico sólido**. Ya viste los del detective. La pregunta justa es: ¿qué explicación te parece **mejor** que la resurrección? Si no tienes una, vale la pena seguir investigando."
+    },
+    {
+     "cond": "Ruta A0, A0b 1",
+     "texto": "Al empezar dijiste que querías **una buena explicación de por qué existe todo**. Compara las dos: 'simplemente existe', o 'Alguien lo quiso, y vino a decirlo'. ¿Cuál explica más?"
+    },
+    {
+     "cond": "Ruta A0, A0b 2",
+     "texto": "Al empezar dijiste que querías **que Dios se te mostrara**. Una página no puede hacerlo por Él, pero tú puedes pedírselo. El experimento de 7 días, en 'Quiero investigar más', consiste en eso."
+    },
+    {
+     "cond": "Ruta A0, A0b 3",
+     "texto": "Al empezar dijiste que **nada** te haría cambiar de opinión. ¿Sigue siendo así? Si algo se ha movido, aunque sea poco, no lo tapes: míralo de cerca."
+    },
+    {
+     "cond": "Ruta K0",
+     "texto": "Tú ya crees en Jesús. Para ti la pregunta es otra: ¿vas a **descansar solo en Él**, y a hablarle directamente desde hoy?"
+    },
+    {
      "cond": "Ruta B: el botón \"Quiero investigar más\" aparece en primer lugar con una etiqueta",
      "texto": "Recomendado si aún tienes dudas\"."
     }
    ],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Todavía no estoy convencido → S1] · [Quiero investigar más → S2] · [Quiero seguir a Jesús → S3]"
   },
@@ -3483,8 +4430,39 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Ver mis dudas en \"Pero ¿y…?\" → panel] · [Volver al inicio → inicio] · [Cerrar]"
+  },
+  "S1k": {
+   "codigo": "S1k",
+   "titulo": "Está bien. Tómate tu tiempo",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Ver mis dudas en \"Pero ¿y…?\"",
+     "destino": "panel"
+    },
+    {
+     "etiqueta": "Volver al inicio",
+     "destino": "inicio"
+    }
+   ],
+   "cuerpo": "Son cosas que tocan tu vida, tu familia y tu historia. No hay prisa.\n\nTres cosas antes de irte:\n\n1. **Tu duda** probablemente esté en el panel **\"Pero ¿y…?\"**. Échale un vistazo.\n2. **No nos creas a nosotros: compruébalo.** Lee el Evangelio de Juan con una sola pregunta en la cabeza: ¿quién es Jesús?\n3. **Esta puerta no se cierra.** Puedes volver cuando quieras: tu progreso queda guardado en tu navegador.\n\n\nUna última idea: **pregúntale a Dios.** Dile algo así: \"Si Jesús es quien dijo ser, quiero saberlo\". Pocas oraciones son tan honestas.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [
+    {
+     "cond": "Ruta K0",
+     "texto": "En tu caso, lee también **Gálatas** y **Hebreos 7 a 10**, en tu propia Biblia católica. Son cortos, y hablan justo de lo que has visto aquí."
+    }
+   ],
+   "casillas": [],
+   "hechos": [],
+   "teorias": [],
+   "botones_txt": "[Ver mis dudas en \"Pero ¿y…?\" → panel] · [Volver al inicio → inicio]"
   },
   "S2": {
    "codigo": "S2",
@@ -3505,8 +4483,35 @@ window.CONTENIDO = {
    ],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Descargar el plan (imagen para el móvil)] · [Empezar hoy: leer Marcos 1 → enlace a la Biblia en línea] · [Volver al inicio]"
+  },
+  "S2k": {
+   "codigo": "S2k",
+   "titulo": "Siete días a solas con Jesús",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Empezar hoy: leer Juan 1",
+     "destino": "enlace a la Biblia en línea"
+    }
+   ],
+   "cuerpo": "Te proponemos algo sencillo: **7 días**, unos **20 minutos al día**, el **Evangelio de Juan** y tú. Sin nosotros en medio.\n\nAntes de leer, dile a Dios, con estas palabras o con las tuyas:\n\n> **\"Dios, quiero conocerte de verdad, no de oídas. Muéstrame en estas páginas quién es Jesús. Y si me está llamando, ayúdame a responder.\"**\n\n| Día | Lectura | Qué buscar |\n|---|---|---|\n| 1 | Juan 1-3 | ¿Quién es Jesús, según Juan? ¿Qué es nacer de nuevo? |\n| 2 | Juan 4-5 | ¿A quién se acerca? ¿Le pide algo antes de acercarse? |\n| 3 | Juan 6-7 | ¿Qué hay que hacer para agradar a Dios? (6:28-29) |\n| 4 | Juan 8-9 | ¿Qué dice de sí mismo? |\n| 5 | Juan 10-11 | ¿Qué hace el buen pastor por los suyos? |\n| 6 | Juan 12-17 | ¿Qué les promete a los que lo aman? |\n| 7 | Juan 18-21 | La cruz, la tumba vacía y las dudas de Tomás |\n\n\n**Una promesa que puedes poner a prueba:** \"Me buscaréis y me hallaréis, porque me buscaréis de todo vuestro corazón.\" *(Jeremías 29:13)*",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [
+    {
+     "cond": "Ruta K0",
+     "texto": "Úsalo con tu propia Biblia católica. Y cuando termines Juan, sigue con **Hebreos**: cuenta cuántas veces dice que Jesús lo hizo 'una vez' o 'una vez para siempre'."
+    }
+   ],
+   "casillas": [],
+   "hechos": [],
+   "teorias": [],
+   "botones_txt": "[Empezar hoy: leer Juan 1 → enlace a la Biblia en línea]"
   },
   "S3": {
    "codigo": "S3",
@@ -3527,8 +4532,14 @@ window.CONTENIDO = {
    "comun": "",
    "desplegables": [],
    "fuentes": [],
-   "variantes": [],
+   "variantes": [
+    {
+     "cond": "Ruta K0",
+     "texto": "Quizá llevas toda la vida creyendo en Jesús. Entonces, ¿qué cambia? **En qué te apoyas.** Ya no en lo que haces por Él, sino en lo que Él hizo por ti."
+    }
+   ],
    "casillas": [],
+   "hechos": [],
    "teorias": [],
    "botones_txt": "[Continuar → S3b] / [Continuar → S3c]"
   },
@@ -3551,8 +4562,14 @@ window.CONTENIDO = {
    "comun": "",
    "desplegables": [],
    "fuentes": [],
-   "variantes": [],
+   "variantes": [
+    {
+     "cond": "Ruta K0",
+     "texto": "Seguramente ya has orado muchas veces. Puedes añadir algo así, con tus palabras: *Jesús, hoy dejo de apoyarme en mis méritos. Confío solo en lo que hiciste en la cruz. Gracias porque puedo hablarte directamente.*"
+    }
+   ],
    "casillas": [],
+   "hechos": [],
    "teorias": []
   },
   "S3c": {
@@ -3560,13 +4577,19 @@ window.CONTENIDO = {
    "titulo": "Bienvenido a casa",
    "tipo": "texto (3 pantallas)",
    "botones": [],
-   "cuerpo": "Si lo dijiste de verdad, **el Padre ya corrió a abrazarte**. Hay fiesta en el cielo por ti *(Lucas 15:7)*.\n\nNo es el final de nada; es el principio. Cuatro pasos sencillos:\n\n1. **Habla con Dios cada día.** Orar es eso: hablar con Él con sinceridad.\n2. **Lee la Biblia.** Empieza por el **Evangelio de Juan**, un capítulo al día.\n3. **Busca una iglesia cristiana** donde se enseñe la Biblia y se predique a Cristo. Nadie crece solo.\n4. **Cuéntaselo a alguien** de confianza.\n\nY una seguridad para los días de duda: tu salvación no depende de lo fuerte que te sientas, sino de **lo que Jesús ya hizo**. \"Os he escrito… para que **sepáis** que tenéis vida eterna\" *(1 Juan 5:13)*.",
+   "cuerpo": "Si lo dijiste de verdad, **el Padre ya corrió a abrazarte**. Hay fiesta en el cielo por ti *(Lucas 15:7)*.\n\nNo es el final de nada; es el principio. Cuatro pasos sencillos:\n\n1. **Habla con Dios cada día.** Orar es eso: hablar con Él con sinceridad.\n2. **Lee la Biblia.** Empieza por el **Evangelio de Juan**, un capítulo al día.\n3. **Busca una iglesia cristiana** donde se enseñe la Biblia y se predique a Cristo. Nadie crece solo. Si no sabes cuál, en \"**Pero ¿y…?**\" busca \"iglesias\".\n4. **Cuéntaselo a alguien** de confianza.\n\nY una seguridad para los días de duda: tu salvación no depende de lo fuerte que te sientas, sino de **lo que Jesús ya hizo**. \"Os he escrito… para que **sepáis** que tenéis vida eterna\" *(1 Juan 5:13)*.",
    "opciones": [],
    "comun": "",
    "desplegables": [],
    "fuentes": [],
-   "variantes": [],
+   "variantes": [
+    {
+     "cond": "Ruta K0",
+     "texto": "No tienes que pelearte con nadie ni borrar tu historia. Honra a tu familia, habla hoy con Jesús y, cuando puedas, **visita una iglesia donde se enseñe la Biblia**. Ve a escuchar, y compruébalo todo, como los de Berea."
+    }
+   ],
    "casillas": [],
+   "hechos": [],
    "teorias": []
   },
   "SF": {
@@ -3581,13 +4604,63 @@ window.CONTENIDO = {
    "fuentes": [],
    "variantes": [],
    "casillas": [],
+   "hechos": [],
    "teorias": []
+  },
+  "N1": {
+   "codigo": "N1",
+   "titulo": "¿Por qué hay tantas iglesias cristianas?",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Volver al inicio",
+     "destino": "inicio"
+    }
+   ],
+   "cuerpo": "Es una duda muy razonable. Si Jesús es uno, ¿por qué bautistas, pentecostales, metodistas, luteranos…?\n\n**Hay cuatro motivos principales:**\n1. **La historia.** En 1054 se separaron la Iglesia de Oriente (ortodoxa) y la de Occidente (católica). En el siglo XVI, la Reforma pidió volver a la Biblia, y de ahí nacieron las iglesias protestantes o evangélicas.\n2. **Los países y las lenguas.** Cada lugar fue formando sus propias iglesias, sin estar peleadas entre sí.\n3. **Los desacuerdos en temas secundarios:** a qué edad bautizar, cómo organizarse, cómo es el culto.\n4. **El orgullo humano.** A veces, simplemente, nos peleamos. Y eso está mal.\n\nYa pasaba al principio. Unos decían \"yo soy de Pablo\" y otros \"yo de Apolos\", y Pablo respondió: \"**¿Acaso está dividido Cristo?**\" *(1 Corintios 1:12-13)*.\n\n**La mayoría comparte lo central:** hay un solo Dios; Jesús es Dios hecho hombre; murió por nuestros pecados y resucitó.\n\nLas ramas son muchas. **El tronco es Cristo.**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [
+    {
+     "titulo": "¿Es verdad que hay más de 40.000?",
+     "cuerpo": "Es una cifra real, pero engaña. El centro de estudios que la calcula (unas **47.000**) cuenta cada denominación **una vez por cada país** donde está. Una misma iglesia presente en 100 países suma 100. Las grandes familias son muchas menos: ortodoxos, católicos, luteranos, reformados, anglicanos, bautistas, metodistas, pentecostales y algunas más."
+    },
+    {
+     "titulo": "¿En qué se diferencian las más conocidas?",
+     "cuerpo": "- **Bautistas:** bautizan solo a quien ya cree y lo pide. Cada iglesia local se gobierna a sí misma.\n- **Pentecostales:** insisten en la acción del Espíritu Santo hoy: sanidades, lenguas, un culto muy expresivo.\n- **Metodistas:** nacieron con John Wesley; insisten en una vida transformada y en servir a los demás.\n- **Presbiterianos o reformados:** insisten en la grandeza de Dios y los gobierna un grupo de ancianos.\n- **Luteranos:** nacieron con Martín Lutero; insisten en que Dios nos salva por gracia, mediante la fe.\n\nEn casi todas oirás lo mismo sobre **quién es Jesús**."
+    },
+    {
+     "titulo": "¿Y la Iglesia católica?",
+     "cuerpo": "Compartimos mucho: un solo Dios, Jesús verdadero Dios y verdadero hombre, su muerte y su resurrección. Las diferencias son importantes: si la Biblia está por encima de la tradición, si basta con Jesús como mediador o se acude también a María y a los santos, y cómo recibimos la salvación. Si eres católico, en la pantalla de inicio hay un recorrido pensado para ti, **con la Biblia en la mano**."
+    },
+    {
+     "titulo": "¿Y los testigos de Jehová o los mormones?",
+     "cuerpo": "Muchos son personas sinceras y entregadas. Pero aquí la diferencia **no es secundaria**: es sobre quién es Jesús. Los testigos de Jehová enseñan que fue creado por Dios y que no es el Dios todopoderoso. Los mormones no aceptan la Trinidad del credo antiguo y añaden otros libros a la Biblia. La pregunta clave es siempre la misma: \"Y vosotros, **¿quién decís que soy yo?**\" *(Mateo 16:15)*."
+    },
+    {
+     "titulo": "¿Y cómo elijo una iglesia?",
+     "cuerpo": "No busques la perfecta: no existe. Busca una donde:\n- **Jesús** sea el centro, y no el pastor.\n- Se enseñe **la Biblia** y puedas comprobar en ella lo que te dicen *(Hechos 17:11)*.\n- Se note **el amor**: \"En esto conocerán todos que sois mis discípulos, si tuviereis amor los unos con los otros\" *(Juan 13:35)*.\n- Puedas **preguntar** sin que te callen, y marcharte sin amenazas.\n\nDesconfía si te presionan con el dinero, te prometen milagros a cambio de ofrendas o te apartan de tu familia."
+    },
+    {
+     "titulo": "¿Qué piensa Jesús de tanta división?",
+     "cuerpo": "La noche antes de morir pidió por nosotros: \"para que **todos sean uno**… para que el mundo crea que tú me enviaste\" *(Juan 17:21)*. No hemos estado a la altura, y lo lamentamos. Pero que los hijos discutan no significa que **el Padre** no exista."
+    }
+   ],
+   "fuentes": [
+    "**Fuentes:**\n- Cifra de denominaciones: [tabla anual del Center for the Study of Global Christianity](https://omsc.ptsem.edu/the-annual-statistical-table), que estima unas 47.000.\n- [Cisma de Oriente y Occidente](https://en.wikipedia.org/wiki/East%E2%80%93West_Schism) y [Reforma](https://en.wikipedia.org/wiki/Reformation).\n- [Credo de Nicea](https://en.wikipedia.org/wiki/Nicene_Creed): lo aceptan católicos, ortodoxos y gran parte del protestantismo."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "hechos": [],
+   "teorias": [],
+   "botones_txt": "[Volver al inicio → inicio]"
   }
  },
  "orden": [
   "INICIO",
   "INICIO2",
   "A0",
+  "A0b",
   "A1",
   "A2a",
   "A2b",
@@ -3599,6 +4672,7 @@ window.CONTENIDO = {
   "A5b",
   "A7",
   "A8",
+  "A8b",
   "A9",
   "H0",
   "H1",
@@ -3611,6 +4685,21 @@ window.CONTENIDO = {
   "H6b",
   "H7",
   "H8",
+  "L0",
+  "L1",
+  "L2",
+  "L3",
+  "L4",
+  "L5",
+  "L6",
+  "L7",
+  "L8",
+  "X0",
+  "X1",
+  "X2",
+  "X3",
+  "X4",
+  "X5",
   "B1",
   "B1b",
   "B2",
@@ -3673,7 +4762,9 @@ window.CONTENIDO = {
   "K6",
   "K7",
   "K8",
+  "K8b",
   "K9",
+  "K9b",
   "K10",
   "V0",
   "V1",
@@ -3720,6 +4811,7 @@ window.CONTENIDO = {
   "J3d",
   "J3e",
   "J4",
+  "J4b",
   "J5",
   "J5b",
   "J6",
@@ -3729,11 +4821,14 @@ window.CONTENIDO = {
   "J8",
   "S0",
   "S1",
+  "S1k",
   "S2",
+  "S2k",
   "S3",
   "S3b",
   "S3c",
-  "SF"
+  "SF",
+  "N1"
  ],
  "alias": {
   "A6": "A5b",
@@ -3926,7 +5021,8 @@ window.CONTENIDO = {
       "etiquetas": "Horus, Mitra, Zeus, paganos, copia, 25 de diciembre",
       "cuerpo": "Suena convincente en un video, pero no aguanta la revisión de las fuentes antiguas: datos como \"Horus nació de una virgen un 25 de diciembre y tuvo 12 discípulos\" **no aparecen en ellas**. Los especialistas, incluido el agnóstico Bart Ehrman, rechazan esas comparaciones. Además, los evangelios no empiezan \"érase una vez\": hablan de lugares, gobernantes y fechas concretas (\"en tiempos de Poncio Pilato\").",
       "ver": [
-       "J3a"
+       "J3a",
+       "L2"
       ],
       "fuentes": []
      },
@@ -3936,6 +5032,17 @@ window.CONTENIDO = {
       "etiquetas": "milagros, Hume, leyes naturales, resurrección",
       "cuerpo": "Las leyes naturales describen **lo que pasa normalmente** si nadie interviene. No prohíben que alguien intervenga. C. S. Lewis lo explicaba así: si dejo 2 + 2 monedas en un cajón y al día siguiente hay 3, no se rompió la aritmética; alguien metió la mano. **Si Dios existe, los milagros son posibles.** La pregunta es si ocurrieron, y eso se investiga.",
       "ver": [
+       "J4"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P64",
+      "titulo": "\"Otras religiones también tienen milagros y mártires\"",
+      "etiquetas": "milagros, mártires, otras religiones, apóstoles, testigos, resurrección",
+      "cuerpo": "Es verdad, y no decimos que los demás mientan. Un mártir demuestra **sinceridad**, no que su fe sea cierta. Por eso proponemos hacerles a todos las mismas preguntas: ¿cuánto tardó en contarse?, ¿lo vio uno solo o varios?, ¿convenció a algún enemigo?, ¿qué ganaron con contarlo? La resurrección responde bien a las cuatro. Haz la prueba con cualquier otro caso, con la misma seriedad.",
+      "ver": [
+       "J4b",
        "J4"
       ],
       "fuentes": []
@@ -3984,6 +5091,50 @@ window.CONTENIDO = {
       "fuentes": [
        "**Fuente:** Population Reference Bureau, \"How Many People Have Ever Lived on Earth?\" (2022)."
       ]
+     },
+     {
+      "id": "P60",
+      "titulo": "\"La Biblia es un cuento de hadas\"",
+      "etiquetas": "cuento, hadas, mito, leyenda, fábula, ficción, inventado, Papá Noel, Santa Claus, dragones",
+      "cuerpo": "Los cuentos empiezan con \"érase una vez, en un reino lejano\". Lucas sitúa su historia \"en el año decimoquinto del imperio de Tiberio César, siendo gobernador de Judea Poncio Pilato\" *(Lucas 3:1)*. Y hay una piedra del siglo I con el nombre de Pilato. Eso no demuestra los milagros, pero sí que no estás ante un reino imaginario. Sus autores conocían la diferencia: decían no seguir \"**fábulas artificiosas**\" *(2 Pedro 1:16)*.",
+      "ver": [
+       "L2",
+       "L3",
+       "X2"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P61",
+      "titulo": "\"¿Hay algo de la Biblia que se haya comprobado?\"",
+      "etiquetas": "arqueología, pruebas, hallazgos, descubrimientos, evidencia, historia, excavaciones, David, Pilato, Ezequías",
+      "cuerpo": "Sí, bastante. Se han identificado en inscripciones antiguas **53 personas del Antiguo Testamento**. Se puede caminar por un túnel bajo Jerusalén como el que la Biblia atribuye al rey Ezequías. Han aparecido la piedra de Pilato y el estanque de Siloé. Y un rollo de Isaías copiado más de cien años antes de Jesús. La arqueología no puede demostrar un milagro, pero sí confirmar **personas, lugares y sucesos**.",
+      "ver": [
+       "X1",
+       "X2",
+       "X3"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P62",
+      "titulo": "\"¿Es auténtica la Sábana Santa?\"",
+      "etiquetas": "sábana santa, síndone, sudario, Turín, carbono 14, reliquia, manto",
+      "cuerpo": "**No se sabe con certeza.** El carbono 14 la fechó en 1988 entre 1260 y 1390, y los especialistas en ese método mantienen el resultado. Otros investigadores lo critican, y un estudio de 2022 la ve compatible con unos 2.000 años, aunque pide más análisis. Tampoco hay una explicación aceptada por todos de cómo se formó la imagen. Por eso **no la usamos como prueba**: la fe cristiana se apoya en Jesús, no en una tela.",
+      "ver": [
+       "X4"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P63",
+      "titulo": "\"¿De verdad encontraron el arca de Noé?\"",
+      "etiquetas": "arca, Noé, diluvio, Ararat, Turquía, Durupinar, madera, barco",
+      "cuerpo": "**Todavía no se puede decir que sí.** En Turquía hay una formación con forma de barco y un tamaño parecido al del Génesis. En 2026 se sacó madera quemada que, según el grupo que investiga, es de entre el 2410 y el 2193 a. C. Pero faltan otros laboratorios y un estudio revisado, y los geólogos la ven como una formación natural. Es interesante seguirlo; **darlo por demostrado sería engañarte**.",
+      "ver": [
+       "X4"
+      ],
+      "fuentes": []
      }
     ]
    },
@@ -4047,6 +5198,26 @@ window.CONTENIDO = {
       "etiquetas": "iglesia, comunidad, institución",
       "cuerpo": "En parte tienes razón: Jesús abre el acceso **directo** a Dios *(1 Timoteo 2:5)*. Pero Jesús no formó solitarios: formó una **familia**. La Biblia pide \"no dejar de congregarnos\" *(Hebreos 10:25)*. No para cumplir, sino porque nadie crece solo. La iglesia, en el sentido bíblico, no es un edificio ni una institución: es **gente que sigue a Jesús junta**.",
       "ver": [],
+      "fuentes": []
+     },
+     {
+      "id": "P58",
+      "titulo": "\"¿Por qué hay tantas iglesias cristianas diferentes?\"",
+      "etiquetas": "iglesias, denominaciones, evangélicos, protestantes, bautistas, pentecostales, metodistas, luteranos, católicos, ortodoxos, división, sectas, 40.000",
+      "cuerpo": "Por la historia (las separaciones de 1054 y del siglo XVI), porque cada país formó las suyas, por desacuerdos en temas secundarios y, a veces, **por nuestro orgullo**. Es un fallo nuestro: Jesús pidió \"que todos sean uno\" *(Juan 17:21)*. Pero la mayoría comparte **lo central**: un solo Dios, Jesús es Dios hecho hombre, murió por nuestros pecados y resucitó. Cambian las ramas; el tronco es Cristo. No empieces por \"¿qué iglesia?\", sino por \"**¿quién es Jesús?**\".",
+      "ver": [
+       "N1"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P59",
+      "titulo": "\"¿Y cuál es la iglesia verdadera? ¿A cuál voy?\"",
+      "etiquetas": "iglesia verdadera, elegir iglesia, secta, pastor, diezmo, dinero, congregarse, testigos de Jehová, mormones",
+      "cuerpo": "Ninguna iglesia salva: **salva Jesús**. Y ninguna es perfecta. Busca una donde Él sea el centro, se enseñe la Biblia y puedas comprobar en ella lo que te dicen *(Hechos 17:11)*. Donde se note el amor *(Juan 13:35)* y puedas preguntar con libertad. Desconfía si te presionan con el dinero, si el líder no admite preguntas, si te alejan de tu familia o si enseñan que Jesús **no** es Dios.",
+      "ver": [
+       "N1"
+      ],
       "fuentes": []
      }
     ]
@@ -4337,7 +5508,107 @@ window.CONTENIDO = {
       "fuentes": []
      }
     ]
+   },
+   {
+    "titulo": "Preguntas de un católico",
+    "items": [
+     {
+      "id": "P65",
+      "titulo": "\"Mi Iglesia la fundó Cristo sobre Pedro\"",
+      "etiquetas": "Pedro, papa, roca, piedra, Mateo 16, Roma, Iglesia católica, sucesión",
+      "cuerpo": "Pedro tuvo un papel especial, y Cristo prometió edificar su iglesia. La duda es qué es \"esta roca\": ¿Pedro, o lo que acababa de confesar, \"Tú eres el Cristo\"? San Agustín lo explicó de las dos maneras. Pablo lo resume así: \"nadie puede poner otro fundamento que el que está puesto, el cual es **Jesucristo**\" *(1 Corintios 3:11)*. Lo primero no es la institución, sino **si estás unido a Él**.",
+      "ver": [
+       "K8b",
+       "N1"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P66",
+      "titulo": "\"Santiago dice que no basta la fe\"",
+      "etiquetas": "Santiago 2:24, obras, fe sola, méritos, justificación, salvación",
+      "cuerpo": "Lo dice, y es un texto serio. Santiago le habla a quien **dice** que cree y no ayuda al que pasa hambre. Pablo, a quien cree que puede **ganarse** a Dios. No se contradicen: somos salvos \"no por obras\" y \"para buenas obras\" *(Efesios 2:9-10)*. Las obras son el fruto que muestra que la fe está viva, no el precio.",
+      "ver": [
+       "K3"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P67",
+      "titulo": "\"¿Y la eucaristía y la misa?\"",
+      "etiquetas": "eucaristía, misa, comunión, hostia, cuerpo de Cristo, Juan 6, santa cena",
+      "cuerpo": "Es un tema para tratar con respeto; tampoco todos los protestantes piensan igual. La Iglesia católica no enseña que Cristo muera otra vez en la misa, sino que se hace presente el mismo sacrificio. Nosotros vemos que Hebreos insiste en \"**una vez para siempre**\" *(Hebreos 10:10)*, y que Jesús dijo \"haced esto **en memoria** de mí\" *(Lucas 22:19)*.",
+      "ver": [
+       "K4",
+       "K8b"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P68",
+      "titulo": "\"¿Tengo que confesarme con un sacerdote?\"",
+      "etiquetas": "confesión, confesarse, cura, sacerdote, absolución, pecados, Juan 20:23",
+      "cuerpo": "Contarle tu carga a un creyente maduro hace bien *(Santiago 5:16)*. Pero no necesitas esperar a nadie para pedir perdón a Dios: \"Si confesamos nuestros pecados, **él** es fiel y justo para perdonar nuestros pecados, y limpiarnos de toda maldad\" *(1 Juan 1:9)*. Puedes hacerlo ahora, con tus palabras.",
+      "ver": [
+       "K5"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P69",
+      "titulo": "\"¿Existe el purgatorio?\"",
+      "etiquetas": "purgatorio, difuntos, ánimas, indulgencias, Macabeos, misas por los muertos",
+      "cuerpo": "La Iglesia católica lo enseña como una purificación de quien ya está salvado. No lo encontramos en la Biblia: el fuego de 1 Corintios 3 prueba \"**la obra** de cada uno\", no hace pagar pecados. Y Jesús le dijo a un ladrón arrepentido, sin tiempo para reparar nada: \"**hoy** estarás conmigo en el paraíso\" *(Lucas 23:43)*. Lo que nos limpia es lo que Él hizo.",
+      "ver": [
+       "K4"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P70",
+      "titulo": "\"La Iglesia católica nos dio la Biblia\"",
+      "etiquetas": "canon, Biblia, concilio, tradición, libros, deuterocanónicos",
+      "cuerpo": "Les debemos mucho a los cristianos que la copiaron, la guardaron y reunieron sus libros. Pero **reconocer** no es **crear**: las cartas de Pablo ya se leían junto a \"las otras Escrituras\" *(2 Pedro 3:16)* siglos antes de que un concilio hiciera la lista. Y si es Palabra de Dios, todos, también las iglesias, estamos **debajo** de ella.",
+      "ver": [
+       "K8"
+      ],
+      "fuentes": []
+     }
+    ]
    }
   ]
+ },
+ "fotos": {
+  "img/estanque-siloe.jpg": [
+   800,
+   600
+  ],
+  "img/papiro-p52.jpg": [
+   539,
+   820
+  ],
+  "img/piedra-pilato.jpg": [
+   614,
+   820
+  ],
+  "img/rollo-isaias.jpg": [
+   722,
+   820
+  ],
+  "img/tel-dan.jpg": [
+   800,
+   774
+  ],
+  "img/tunel-ezequias.jpg": [
+   615,
+   820
+  ]
+ },
+ "dibujos": {
+  "camino": "<svg viewBox=\"0 0 640 330\" role=\"img\" aria-label=\"Un hijo vuelve cabizbajo por el camino y su padre corre hacia él con los brazos abiertos\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"cielo\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"var(--acento)\" stop-opacity=\".10\"/><stop offset=\"1\" stop-color=\"var(--acento)\" stop-opacity=\".38\"/></linearGradient></defs><rect width=\"640\" height=\"330\" rx=\"16\" fill=\"url(#cielo)\"/><circle cx=\"470\" cy=\"120\" r=\"44\" fill=\"var(--acento)\" opacity=\".55\"/><path d=\"M0 190 C120 150 220 170 330 160 C450 146 540 112 640 130 V314 A16 16 0 0 1 624 330 H16 A16 16 0 0 1 0 314 Z\" fill=\"var(--suave)\" opacity=\".45\"/><path d=\"M0 236 C160 200 320 222 640 186 V314 A16 16 0 0 1 624 330 H16 A16 16 0 0 1 0 314 Z\" fill=\"var(--suave)\" opacity=\".55\"/><path d=\"M0 330 L0 296 C150 282 250 262 340 244 C430 226 500 200 540 136 L562 136 C540 214 470 252 390 274 C300 300 220 314 150 330 Z\" fill=\"var(--acento-suave)\"/><rect x=\"530\" y=\"84\" width=\"72\" height=\"54\" fill=\"var(--texto)\"/><path d=\"M518 88 L566 50 L614 88 Z\" fill=\"var(--texto)\"/><rect x=\"543\" y=\"102\" width=\"17\" height=\"36\" fill=\"var(--acento)\"/><rect x=\"574\" y=\"100\" width=\"15\" height=\"15\" fill=\"var(--acento)\"/><circle cx=\"388\" cy=\"166\" r=\"13\" fill=\"var(--texto)\" /><path d=\"M384 182 C398 180 408 186 410 198 L420 236 L388 240 L380 200 Z\" fill=\"var(--texto)\"/><polyline points=\"388,188 362,186 342,172\" fill=\"none\" stroke=\"var(--texto)\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"396,190 372,202 350,200\" fill=\"none\" stroke=\"var(--texto)\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"396,236 376,250 368,268\" fill=\"none\" stroke=\"var(--texto)\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"410,234 428,250 448,244\" fill=\"none\" stroke=\"var(--texto)\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"171\" cy=\"204\" r=\"13\" fill=\"var(--texto)\" /><polyline points=\"160,226 156,262\" fill=\"none\" stroke=\"var(--texto)\" stroke-width=\"21\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"157,264 168,284 166,306\" fill=\"none\" stroke=\"var(--texto)\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"154,264 146,286 132,302\" fill=\"none\" stroke=\"var(--texto)\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"162,230 168,250 174,264\" fill=\"none\" stroke=\"var(--texto)\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "diales": "<svg viewBox=\"0 0 640 220\" role=\"img\" aria-label=\"Cuatro diales, cada uno con la aguja en la única marca correcta\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"14\" width=\"620\" height=\"192\" rx=\"22\" fill=\"var(--cita)\" stroke=\"var(--suave)\" stroke-width=\"3\"/><circle cx=\"30\" cy=\"34\" r=\"5\" fill=\"var(--suave)\" /><circle cx=\"610\" cy=\"34\" r=\"5\" fill=\"var(--suave)\" /><circle cx=\"30\" cy=\"186\" r=\"5\" fill=\"var(--suave)\" /><circle cx=\"610\" cy=\"186\" r=\"5\" fill=\"var(--suave)\" /><circle cx=\"103\" cy=\"112\" r=\"56\" fill=\"var(--tarjeta)\" stroke=\"var(--suave)\" stroke-width=\"3\"/><polyline points=\"65.8,133.5 59.7,137\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"60.7,119.5 53.8,120.7\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"60.7,104.5 53.8,103.3\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"65.8,90.5 59.7,87\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"75.4,79.1 70.9,73.7\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"88.3,71.6 85.9,65\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"103,69 103,62\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"117.7,71.6 120.1,65\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"130.6,79.1 135.1,73.7\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"140.2,90.5 146.3,87\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"145.3,104.5 152.2,103.3\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"145.3,119.5 152.2,120.7\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"140.2,133.5 146.3,137\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"47.3,78.5 51.8,72 57,66\" fill=\"none\" stroke=\"var(--verde)\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"103,112 70.7,86.8\" fill=\"none\" stroke=\"var(--acento)\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"103\" cy=\"112\" r=\"10\" fill=\"var(--acento)\" /><circle cx=\"248\" cy=\"112\" r=\"56\" fill=\"var(--tarjeta)\" stroke=\"var(--suave)\" stroke-width=\"3\"/><polyline points=\"210.8,133.5 204.7,137\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"205.7,119.5 198.8,120.7\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"205.7,104.5 198.8,103.3\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"210.8,90.5 204.7,87\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"220.4,79.1 215.9,73.7\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"233.3,71.6 230.9,65\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"248,69 248,62\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"262.7,71.6 265.1,65\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"275.6,79.1 280.1,73.7\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"285.2,90.5 291.3,87\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"290.3,104.5 297.2,103.3\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"290.3,119.5 297.2,120.7\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"285.2,133.5 291.3,137\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"267,49.8 274.4,52.6 281.5,56.3\" fill=\"none\" stroke=\"var(--verde)\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"248,112 264.7,74.5\" fill=\"none\" stroke=\"var(--acento)\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"248\" cy=\"112\" r=\"10\" fill=\"var(--acento)\" /><circle cx=\"393\" cy=\"112\" r=\"56\" fill=\"var(--tarjeta)\" stroke=\"var(--suave)\" stroke-width=\"3\"/><polyline points=\"355.8,133.5 349.7,137\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"350.7,119.5 343.8,120.7\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"350.7,104.5 343.8,103.3\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"355.8,90.5 349.7,87\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"365.4,79.1 360.9,73.7\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"378.3,71.6 375.9,65\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"393,69 393,62\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"407.7,71.6 410.1,65\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"420.6,79.1 425.1,73.7\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"430.2,90.5 436.3,87\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"435.3,104.5 442.2,103.3\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"435.3,119.5 442.2,120.7\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"430.2,133.5 436.3,137\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"369.7,51.3 377.3,48.9 385.1,47.5\" fill=\"none\" stroke=\"var(--verde)\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"393,112 383.1,72.2\" fill=\"none\" stroke=\"var(--acento)\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"393\" cy=\"112\" r=\"10\" fill=\"var(--acento)\" /><circle cx=\"538\" cy=\"112\" r=\"56\" fill=\"var(--tarjeta)\" stroke=\"var(--suave)\" stroke-width=\"3\"/><polyline points=\"500.8,133.5 494.7,137\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"495.7,119.5 488.8,120.7\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"495.7,104.5 488.8,103.3\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"500.8,90.5 494.7,87\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"510.4,79.1 505.9,73.7\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"523.3,71.6 520.9,65\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"538,69 538,62\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"552.7,71.6 555.1,65\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"565.6,79.1 570.1,73.7\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"575.2,90.5 581.3,87\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"580.3,104.5 587.2,103.3\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"580.3,119.5 587.2,120.7\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"575.2,133.5 581.3,137\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"593.7,78.5 597.4,85.6 600.2,93\" fill=\"none\" stroke=\"var(--verde)\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"538,112 575.5,95.3\" fill=\"none\" stroke=\"var(--acento)\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"538\" cy=\"112\" r=\"10\" fill=\"var(--acento)\" /></svg>",
+  "escaleras": "<svg viewBox=\"0 0 640 334\" role=\"img\" aria-label=\"Tres personas suben por escaleras que no llegan; otra escalera baja desde la luz hasta el suelo\" xmlns=\"http://www.w3.org/2000/svg\"><defs><radialGradient id=\"luz\" cx=\".5\" cy=\".5\" r=\".5\"><stop offset=\"0\" stop-color=\"var(--acento)\" stop-opacity=\".55\"/><stop offset=\"1\" stop-color=\"var(--acento)\" stop-opacity=\"0\"/></radialGradient></defs><ellipse cx=\"450\" cy=\"0\" rx=\"188\" ry=\"190\" fill=\"url(#luz)\"/><path d=\"M0 330 H640\" fill=\"none\" stroke=\"var(--linea)\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"50,328 50,200\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"90,328 90,200\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"50,314 90,314\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"50,292 90,292\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"50,270 90,270\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"50,248 90,248\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"50,226 90,226\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"150,328 150,150\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"190,328 190,150\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"150,314 190,314\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"150,292 190,292\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"150,270 190,270\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"150,248 190,248\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"150,226 190,226\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"150,204 190,204\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"150,182 190,182\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"150,160 190,160\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"250,328 250,222\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"290,328 290,222\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"250,314 290,314\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"250,292 290,292\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"250,270 290,270\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"250,248 290,248\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"70\" cy=\"188\" r=\"9\" fill=\"var(--texto)\" /><polyline points=\"70,204 70,226\" fill=\"none\" stroke=\"var(--texto)\" stroke-width=\"13\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"68,228 65,247\" fill=\"none\" stroke=\"var(--texto)\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"72,228 76,247\" fill=\"none\" stroke=\"var(--texto)\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"66,203 57,184\" fill=\"none\" stroke=\"var(--texto)\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"74,203 83,184\" fill=\"none\" stroke=\"var(--texto)\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"170\" cy=\"144\" r=\"9\" fill=\"var(--texto)\" /><polyline points=\"170,160 170,182\" fill=\"none\" stroke=\"var(--texto)\" stroke-width=\"13\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"168,184 165,203\" fill=\"none\" stroke=\"var(--texto)\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"172,184 176,203\" fill=\"none\" stroke=\"var(--texto)\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"166,159 157,140\" fill=\"none\" stroke=\"var(--texto)\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"174,159 183,140\" fill=\"none\" stroke=\"var(--texto)\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"270\" cy=\"210\" r=\"9\" fill=\"var(--texto)\" /><polyline points=\"270,226 270,248\" fill=\"none\" stroke=\"var(--texto)\" stroke-width=\"13\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"268,250 265,269\" fill=\"none\" stroke=\"var(--texto)\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"272,250 276,269\" fill=\"none\" stroke=\"var(--texto)\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"266,225 257,206\" fill=\"none\" stroke=\"var(--texto)\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"274,225 283,206\" fill=\"none\" stroke=\"var(--texto)\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"419,328 419,0\" fill=\"none\" stroke=\"var(--acento)\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"481,328 481,0\" fill=\"none\" stroke=\"var(--acento)\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"419,314 481,314\" fill=\"none\" stroke=\"var(--acento)\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"419,288 481,288\" fill=\"none\" stroke=\"var(--acento)\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"419,262 481,262\" fill=\"none\" stroke=\"var(--acento)\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"419,236 481,236\" fill=\"none\" stroke=\"var(--acento)\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"419,210 481,210\" fill=\"none\" stroke=\"var(--acento)\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"419,184 481,184\" fill=\"none\" stroke=\"var(--acento)\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"419,158 481,158\" fill=\"none\" stroke=\"var(--acento)\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"419,132 481,132\" fill=\"none\" stroke=\"var(--acento)\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"419,106 481,106\" fill=\"none\" stroke=\"var(--acento)\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"419,80 481,80\" fill=\"none\" stroke=\"var(--acento)\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"419,54 481,54\" fill=\"none\" stroke=\"var(--acento)\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"419,28 481,28\" fill=\"none\" stroke=\"var(--acento)\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"540\" cy=\"266\" r=\"9\" fill=\"var(--texto)\" /><polyline points=\"540,283 540,304\" fill=\"none\" stroke=\"var(--texto)\" stroke-width=\"13\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"538,306 535,326\" fill=\"none\" stroke=\"var(--texto)\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"542,306 546,326\" fill=\"none\" stroke=\"var(--texto)\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"536,283 520,268\" fill=\"none\" stroke=\"var(--texto)\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"544,283 550,302\" fill=\"none\" stroke=\"var(--texto)\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+  "lampara": "<svg viewBox=\"0 0 640 236\" role=\"img\" aria-label=\"Una lámpara de mesa partida en dos, con los pedazos alrededor\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M50 226 H590\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M150 222 H226 C228 212 222 208 216 206 C246 186 252 158 244 134 L228 150 L214 126 L198 148 L182 122 L168 146 L134 132 C124 158 132 186 160 206 C154 208 148 212 150 222 Z\" fill=\"var(--acento)\"/><path d=\"M156 152 C152 168 158 182 168 192\" fill=\"none\" stroke=\"var(--acento-suave)\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(392 148) rotate(68)\"><path d=\"M-34 -116 H34 L72 -8 H-72 Z\" fill=\"var(--acento-suave)\" stroke=\"var(--acento)\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"0,-8 0,22\" fill=\"none\" stroke=\"var(--suave)\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-14 20 H14 C18 34 34 42 44 56 L28 50 L16 68 L2 50 L-14 70 L-26 52 L-42 60 C-34 42 -18 34 -14 20 Z\" fill=\"var(--acento)\"/></g><path d=\"M256 222 l12 -24 l16 24 z\" fill=\"var(--acento)\"/><path d=\"M108 222 l10 -15 l12 15 z\" fill=\"var(--acento)\"/><path d=\"M76 222 l7 -9 l8 9 z\" fill=\"var(--acento)\"/><path d=\"M516 222 l9 -13 l12 13 z\" fill=\"var(--acento)\"/></svg>",
+  "rama": "<svg viewBox=\"0 0 640 304\" role=\"img\" aria-label=\"Un hombre sentado en una rama la sierra entre él y el tronco\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M0 300 H640\" fill=\"none\" stroke=\"var(--linea)\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M500 300 C512 250 512 190 506 120 L560 120 C560 190 566 250 586 300 Z\" fill=\"var(--suave)\"/><path d=\"M520 176 C430 160 320 160 150 170 C320 176 430 184 516 206 Z\" fill=\"var(--suave)\"/><circle cx=\"476\" cy=\"84\" r=\"46\" fill=\"var(--verde)\" /><circle cx=\"532\" cy=\"62\" r=\"56\" fill=\"var(--verde)\" /><circle cx=\"584\" cy=\"88\" r=\"48\" fill=\"var(--verde)\" /><circle cx=\"532\" cy=\"104\" r=\"46\" fill=\"var(--verde)\" /><ellipse cx=\"160\" cy=\"162\" rx=\"15\" ry=\"7\" transform=\"rotate(-28 160 166)\" fill=\"var(--verde)\"/><ellipse cx=\"188\" cy=\"156\" rx=\"15\" ry=\"7\" transform=\"rotate(-28 188 160)\" fill=\"var(--verde)\"/><circle cx=\"262\" cy=\"64\" r=\"17\" fill=\"var(--texto)\" /><polyline points=\"258,94 254,150\" fill=\"none\" stroke=\"var(--texto)\" stroke-width=\"25\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"254,154 292,158 290,204\" fill=\"none\" stroke=\"var(--texto)\" stroke-width=\"14\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"250,154 278,160 272,206\" fill=\"none\" stroke=\"var(--texto)\" stroke-width=\"14\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"261,98 296,122 334,118\" fill=\"none\" stroke=\"var(--texto)\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M328 108 h16 v22 h-16 z\" fill=\"var(--acento)\"/><path d=\"M330 128 L342 128 L350 222 L338 222 Z\" fill=\"var(--texto)\"/><polyline points=\"350,222 343,212 351,206 343,198 350,192\" fill=\"none\" stroke=\"var(--texto)\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"360\" cy=\"206\" r=\"3\" fill=\"var(--acento)\" /><circle cx=\"368\" cy=\"224\" r=\"3\" fill=\"var(--acento)\" /><circle cx=\"356\" cy=\"240\" r=\"3\" fill=\"var(--acento)\" /><circle cx=\"372\" cy=\"252\" r=\"3\" fill=\"var(--acento)\" /></svg>"
  }
 };
