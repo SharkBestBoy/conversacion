@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Una conversación honesta sobre Dios y sobre Jesús</title>
+  <meta name="claude:search" content="Web interactiva en español que acompaña a ateos, agnósticos y personas de otras creencias en una conversación sobre la existencia de Dios y la persona de Jesús. El visitante elige desde dónde parte y avanza por pantallas con preguntas, razones, una balanza interactiva y un panel de objeciones con buscador. Diseño cálido y sobrio, pensado para el móvil, al estilo de un recorrido guiado o una apologética interactiva.">
+  <meta name="description" content="Preguntas, razones y una invitación sin presión: ¿existe Dios? ¿Quién es Jesús?">
+  <link rel="stylesheet" href="estilos.css?v=5">
+</head>
+<body>
+  <header class="barra">
+    <button class="barra-btn" id="btn-atras" aria-label="Volver a la pantalla anterior">←</button>
+    <button class="marca" id="btn-inicio" aria-label="Ir al inicio">Una conversación honesta</button>
+    <button class="barra-btn pero" id="btn-panel" aria-haspopup="dialog">Pero ¿y…?</button>
+  </header>
+  <div class="progreso" aria-hidden="true"><div class="progreso-barra" id="progreso"></div></div>
+
+  <main id="app" tabindex="-1" aria-live="polite"></main>
+
+  <footer class="pie">
+    Sin registro ni datos personales: tus respuestas se quedan en tu navegador.
+    <button class="enlace" id="btn-reiniciar">Empezar de nuevo</button>
+  </footer>
+
+  <div class="capa" id="panel" role="dialog" aria-modal="true" aria-labelledby="panel-titulo" hidden>
+    <div class="capa-caja">
+      <div class="capa-cabecera">
+        <h2 id="panel-titulo">Pero ¿y…?</h2>
+        <button class="barra-btn" data-cerrar aria-label="Cerrar">✕</button>
+      </div>
+      <input type="search" id="panel-buscar" placeholder="Busca tu pregunta: infierno, Darwin, karma…" aria-label="Buscar una objeción">
+      <div id="panel-lista"></div>
+      <p class="panel-pie" id="panel-pie"></p>
+    </div>
+  </div>
+
+  <div class="capa" id="lectura" role="dialog" aria-modal="true" hidden>
+    <div class="capa-caja">
+      <div class="capa-cabecera">
+        <span class="capa-etiqueta">Para leer más</span>
+        <button class="barra-btn" data-cerrar aria-label="Cerrar">✕</button>
+      </div>
+      <div id="lectura-cuerpo"></div>
+    </div>
+  </div>
+
+  <script src="contenido.js?v=5"></script>
+  <script src="app.js?v=5"></script>
+</body>
+</html>

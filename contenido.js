@@ -1,0 +1,3558 @@
+// Generado por construir.py a partir de la carpeta guion/. No lo edites a mano:
+// edita el guion y vuelve a ejecutar  python -I construir.py
+window.CONTENIDO = {
+ "pantallas": {
+  "INICIO": {
+   "codigo": "INICIO",
+   "titulo": "Una conversación honesta sobre Dios y sobre Jesús",
+   "tipo": "selector",
+   "botones": [],
+   "cuerpo": "Bienvenido. Esta página no es un sermón. Es una conversación: te haremos preguntas, te mostraremos razones y **tú decides**.\n\n- No te pediremos tu nombre ni tu correo.\n- Tus respuestas se quedan en tu navegador; no se envían a nadie.\n- Puedes salir cuando quieras, y volver donde lo dejaste.\n- En cualquier momento puedes pulsar **\"Pero ¿y…?\"** para ver la respuesta a tu objeción favorita.\n\n**Para empezar, ¿desde dónde partes?**",
+   "opciones": [
+    {
+     "etiqueta": "**No creo en Dios**",
+     "destino": "INICIO2",
+     "respuesta": null
+    },
+    {
+     "etiqueta": "**No sé si Dios existe**",
+     "destino": "B1",
+     "respuesta": null
+    },
+    {
+     "etiqueta": "**Creo en Dios, pero no en las religiones**",
+     "destino": "R0",
+     "respuesta": null
+    },
+    {
+     "etiqueta": "**Creo en una energía, en el universo o en algo superior**, pero no en un Dios personal",
+     "destino": "E0",
+     "respuesta": null
+    },
+    {
+     "etiqueta": "**Tengo otra religión**",
+     "destino": "D0",
+     "respuesta": null
+    },
+    {
+     "etiqueta": "**Soy católico / creo en los santos y la Virgen**",
+     "destino": "K0",
+     "respuesta": null
+    },
+    {
+     "etiqueta": "**Ya soy cristiano**: quiero herramientas para compartir mi fe",
+     "destino": "F0",
+     "respuesta": null
+    }
+   ],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "cada opción lleva a su ruta"
+  },
+  "INICIO2": {
+   "codigo": "INICIO2",
+   "titulo": "Gracias por tu sinceridad",
+   "tipo": "selector",
+   "botones": [],
+   "cuerpo": "Hay muchas formas de no creer. Para mostrarte lo que te pueda servir, una sola pregunta más:\n\n**¿Qué pesa más para ti?**",
+   "opciones": [
+    {
+     "etiqueta": "**La falta de evidencia**",
+     "destino": "A0",
+     "respuesta": null
+    },
+    {
+     "etiqueta": "**El sufrimiento del mundo, o lo que he visto en la religión**",
+     "destino": "H0",
+     "respuesta": null
+    }
+   ],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "cada opción lleva a su ruta"
+  },
+  "A0": {
+   "codigo": "A0",
+   "titulo": "Valoras la evidencia. Nosotros también",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Vale, veamos",
+     "destino": "A1"
+    }
+   ],
+   "cuerpo": "Si no crees en Dios porque no ves pruebas, esta página no va a pedirte que \"simplemente tengas fe\".\n\nAl contrario. El cristianismo, a diferencia de casi todas las religiones, se juega **todo** a un hecho histórico que se puede investigar. Pablo lo escribió sin rodeos:\n\n> \"Si Cristo no resucitó, vana es entonces nuestra predicación, vana es también vuestra fe.\" *(1 Corintios 15:14)*\n\nEs decir: **si alguien demuestra que Jesús no resucitó, el cristianismo cae.** Pocas creencias se exponen así.\n\nTe proponemos un trato justo. Mira los argumentos con el mismo rigor que aplicarías a cualquier teoría. Si alguno falla, dínoslo: cada pantalla tiene un botón **\"Pero ¿y…?\"**.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [
+    "**Fuente:** en el debate Dawkins–Lennox (Birmingham, Alabama, 2007) ambos coinciden en que el cristianismo hace afirmaciones históricas comprobables."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Vale, veamos → A1] · [📚 Fuente]"
+  },
+  "A1": {
+   "codigo": "A1",
+   "titulo": "La pregunta más vieja de la filosofía",
+   "tipo": "selector",
+   "botones": [],
+   "cuerpo": "El filósofo y matemático Gottfried Leibniz la formuló así:\n\n> **\"¿Por qué existe algo, en lugar de nada?\"**\n\nNo se pregunta *cómo* funciona el universo, sino **por qué existe**. ¿Qué responderías tú?",
+   "opciones": [
+    {
+     "etiqueta": "**\"No hay razón: simplemente existe.\"**",
+     "destino": null,
+     "respuesta": "Es una postura posible. Pero fíjate: en ciencia nunca aceptamos 'simplemente pasó' para nada más. ¿Por qué aceptarlo justo para lo más grande de todo?"
+    },
+    {
+     "etiqueta": "**\"La ciencia lo explicará algún día.\"**",
+     "destino": null,
+     "respuesta": "La ciencia explica cómo unas cosas salen de otras. Pero esta pregunta es por qué hay 'cosas' en absoluto, incluidas las leyes de la física. Lo vemos a continuación."
+    },
+    {
+     "etiqueta": "**\"Porque hay algo eterno que no necesita causa.\"**",
+     "destino": null,
+     "respuesta": "Interesante: es lo que sostienen también los creyentes. La pregunta es qué es eso eterno. ¿Materia? ¿Leyes? ¿Una mente?"
+    }
+   ],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [
+    "**Fuente:** G. W. Leibniz, *Principios de la naturaleza y de la gracia* (1714), § 7."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "las 3 opciones → respuesta → A2 · [📚 Fuente]"
+  },
+  "A2a": {
+   "codigo": "A2a",
+   "titulo": "Lo que empieza a existir tiene una causa",
+   "tipo": "acuerdo",
+   "botones": [],
+   "cuerpo": "Fíjate en la palabra: **empieza**. No decimos \"todo tiene causa\". Decimos que **lo que empieza a existir** tiene una causa.\n\nAsí funciona la ciencia entera: si algo aparece, buscamos qué lo produjo. Nadie acepta que un coche, un cráter o un virus surjan \"de la nada, sin más\".\n\n> **¿De acuerdo?**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [
+    {
+     "titulo": "Lo que diría un escéptico:",
+     "cuerpo": "Aparecen **en el vacío cuántico**, que no es la \"nada\": es un campo con energía, regido por leyes físicas. Que no sepamos predecir *cuándo* aparece una partícula no significa que surja de nada."
+    }
+   ],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "Sí / No / No estoy seguro → A2b"
+  },
+  "A2b": {
+   "codigo": "A2b",
+   "titulo": "El universo empezó a existir",
+   "tipo": "acuerdo",
+   "botones": [],
+   "cuerpo": "Hasta el siglo XX, muchos científicos y filósofos daban por hecho que el universo era eterno. Hoy la cosmología habla de un **principio**: el Big Bang, hace unos 13.800 millones de años. El primero que lo propuso fue Georges Lemaître, físico… y sacerdote.\n\nAdemás, en 2003 tres cosmólogos (Borde, Guth y Vilenkin) probaron un teorema: cualquier universo que, en promedio, se haya ido **expandiendo** **no puede extenderse infinitamente hacia el pasado**: tuvo un comienzo. Vilenkin lo resumió así: los cosmólogos \"ya no pueden esconderse\" tras la idea de un universo eterno.\n\n> **¿De acuerdo en que el universo empezó a existir?**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [
+    {
+     "titulo": "Lo que diría un escéptico:",
+     "cuerpo": "El teorema se aplica también a esos modelos si se expanden en promedio. Los modelos que lo esquivan son especulativos y tienen problemas propios. Lo honesto: **la evidencia disponible apunta a un principio.**"
+    }
+   ],
+   "fuentes": [
+    "**Fuentes:** A. Borde, A. Guth y A. Vilenkin, \"Inflationary Spacetimes Are Incomplete in Past Directions\", *Physical Review Letters* 90 (2003). A. Vilenkin, *Many Worlds in One* (2006), p. 176. G. Lemaître, \"The Beginning of the World from the Point of View of Quantum Theory\", *Nature* 127 (1931). Edad del universo: Planck Collaboration (2018)."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "Sí / No / No estoy seguro → A2c · [📚 Fuentes]"
+  },
+  "A2c": {
+   "codigo": "A2c",
+   "titulo": "Entonces, el universo tiene una causa",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "A3"
+    }
+   ],
+   "cuerpo": "Si aceptas los dos pasos, la conclusión es lógica: **el universo tiene una causa.**\n\n¿Cómo tiene que ser? Pensemos como detectives:\n- **Fuera del espacio y la materia**, porque los creó: **inmaterial**.\n- **Fuera del tiempo**, porque también lo creó: **sin principio**.\n- **Enormemente poderosa.**\n- **Capaz de elegir.** Una causa eterna e impersonal produciría su efecto desde siempre. Si el universo **empezó**, algo **decidió** que empezara. Eso es propio de una **persona**, no de una máquina.\n\nNo es todo lo que la Biblia dice de Dios. Pero es un retrato que **encaja sorprendentemente bien**.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [
+    {
+     "titulo": "Lo que diría un escéptico:",
+     "cuerpo": "Nadie: según el paso 1, solo necesita causa **lo que empieza a existir**, y Dios, por definición, no empezó. No es una trampa: el ateo también cree que algo es eterno (la materia, las leyes). La pregunta no es *si* hay algo eterno, sino **qué es**: ¿materia ciega o una mente?"
+    }
+   ],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → A3]"
+  },
+  "A3": {
+   "codigo": "A3",
+   "titulo": "Un universo con los números justos",
+   "tipo": "selector (4 explicaciones; el visitante puede ver todas)",
+   "botones": [
+    {
+     "etiqueta": "Seguir",
+     "destino": "A4"
+    }
+   ],
+   "cuerpo": "Las leyes de la física contienen constantes: la intensidad de la gravedad, la masa del electrón, la constante cosmológica… Los físicos han descubierto que muchas de ellas están en un margen **estrechísimo**. Si cambiaran un poco, no habría estrellas estables, ni química compleja, ni vida de ningún tipo.\n\nEsto **no lo discute nadie** en física: lo que se discute es **cómo explicarlo**.\n\n**¿Cuál es la mejor explicación?**",
+   "opciones": [
+    {
+     "etiqueta": "**Necesidad física:** \"no podían ser de otra forma\".",
+     "destino": null,
+     "respuesta": "Ninguna teoría conocida exige esos valores. Por ahora, parecen libres. E incluso si una teoría futura los fijara, la pregunta solo se desplaza: ¿por qué esa teoría y no otra?"
+    },
+    {
+     "etiqueta": "**Azar:** \"tuvimos suerte\".",
+     "destino": null,
+     "respuesta": "El físico Roger Penrose (Nobel de Física 2020) calculó la probabilidad de que el universo empezara con el orden que tuvo: 1 entre 10 elevado a 10¹²³. Es solo una de las condiciones. Apelar a la suerte con esas cifras ya no es ciencia."
+    },
+    {
+     "etiqueta": "**Multiverso:** \"hay infinitos universos y nos tocó uno bueno\".",
+     "destino": null,
+     "respuesta": "Es una hipótesis seria, pero (1) no hay ninguna evidencia observacional de esos otros universos, (2) el mecanismo que los generaría también necesitaría leyes ajustadas, y (3) explicar un universo postulando infinitos invisibles va contra la navaja de Ockham."
+    },
+    {
+     "etiqueta": "**Diseño:** \"una mente eligió esos valores\".",
+     "destino": null,
+     "respuesta": "Es la explicación que usaríamos en cualquier otro caso: si encuentras un panel de diales todos puestos en la posición exacta, concluyes que alguien los ajustó. El astrónomo Fred Hoyle, que no era creyente, dijo que parecía que 'un superintelecto ha manipulado la física'."
+    }
+   ],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [
+    "**Fuentes:** L. Barnes y G. Lewis, *A Fortunate Universe* (Cambridge, 2016), una revisión rigurosa del ajuste fino. R. Penrose, *La nueva mente del emperador* (1989), cap. 7. F. Hoyle, *Engineering and Science* (noviembre de 1981)."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "cada opción → su respuesta → vuelve aquí · [Seguir → A4] · [📚 Fuentes]"
+  },
+  "A4": {
+   "codigo": "A4",
+   "titulo": "El argumento que más sorprende a los científicos",
+   "tipo": "texto, acuerdo y animación (\"la rama\")",
+   "botones": [],
+   "cuerpo": "Este argumento no va contra la ciencia: va **a favor** de ella.\n\nPara hacer ciencia necesitas dos cosas: que el universo siga un **orden racional** y que tu mente sea **capaz de captarlo**.\n\nAhora supón que tu cerebro es **solo** el producto de un proceso ciego, que selecciona lo que ayuda a **sobrevivir**, no lo que es **verdad**. ¿Por qué ibas a fiarte de las conclusiones de ese cerebro, incluida la conclusión de que es solo eso?\n\nEl propio Darwin lo intuyó: le asaltaba \"la horrible duda\" de si las convicciones de una mente que viene de la de los animales \"tienen algún valor\".\n\n> **¿Estás de acuerdo en que la ciencia necesita confiar en que nuestra razón capta la verdad?**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [
+    "**Fuentes:** C. Darwin, carta a William Graham, 3 de julio de 1881. C. S. Lewis, *Milagros* (1947), cap. 3. J. Lennox, en el debate con R. Dawkins (2007), y *¿Ha enterrado la ciencia a Dios?*"
+   ],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "Sí / No / No estoy seguro → A4b · [📚 Fuentes]"
+  },
+  "A4b": {
+   "codigo": "A4b",
+   "titulo": "Cortar la rama",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "A5"
+    }
+   ],
+   "cuerpo": "John Lennox, matemático de Oxford, lo compara con **serrar la rama en la que estás sentado**: usar la razón para concluir que la razón no es fiable.\n\nEl cristianismo ofrece una explicación sencilla de por qué funciona la ciencia: **la misma Mente** que hizo el universo hizo nuestra mente. Por eso el cosmos es **comprensible**. Por eso las matemáticas, que inventamos en una pizarra, describen galaxias. El físico Eugene Wigner (Nobel de Física 1963) lo llamó \"la irrazonable eficacia de las matemáticas\".\n\nNo por casualidad, la ciencia moderna nació en manos de hombres como Kepler, Newton o Maxwell, que esperaban encontrar leyes porque creían en un **Legislador**.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [
+    {
+     "titulo": "Lo que diría un escéptico:",
+     "cuerpo": "A veces sí, para cosas prácticas como dónde hay un león. Pero la física cuántica o la filosofía no ayudaron a sobrevivir a nadie en la sabana. Y si la selección solo garantiza que **sobrevivas**, no que **aciertes**, la duda de Darwin sigue en pie."
+    }
+   ],
+   "fuentes": [
+    "**Fuente:** E. Wigner, \"The Unreasonable Effectiveness of Mathematics in the Natural Sciences\", *Communications on Pure and Applied Mathematics* 13 (1960)."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → A5]"
+  },
+  "A5": {
+   "codigo": "A5",
+   "titulo": "Primero, algo obvio",
+   "tipo": "acuerdo",
+   "botones": [],
+   "cuerpo": "**Un ateo puede ser una persona buena, honesta y generosa.** Muchos lo son, y más que muchos creyentes. Esto no va de quién se porta mejor.\n\nVa de otra cosa: de **en qué se apoya** el bien.\n\n> **¿Estás de acuerdo en que torturar a un niño por diversión está mal, siempre, en cualquier cultura, aunque una mayoría votara lo contrario?**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "Sí / No / No estoy seguro → A5b"
+  },
+  "A5b": {
+   "codigo": "A5b",
+   "titulo": "¿De dónde sale ese \"siempre\"?",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "A6 (opcional) / A7"
+    }
+   ],
+   "cuerpo": "Si respondiste que sí, acabas de afirmar algo muy fuerte: que hay un bien y un mal **reales**, que no dependen de la opinión, la cultura ni la evolución.\n\nPero en un universo sin Dios, ¿de dónde sale ese \"deber\"? Richard Dawkins fue coherente: en ese universo no hay \"ni mal ni bien, nada más que ciega y despiadada indiferencia\".\n\nEn su debate con John Lennox, este le hizo ver el problema. Si es así, **¿con qué criterio llamamos \"malo\" a nada?** Una piedra que cae y mata a alguien no es \"malvada\".\n\nQuizá tu conciencia, que se indigna ante la injusticia, sea una pista: **existe una ley moral porque existe un Legislador.**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [
+    {
+     "titulo": "Lo que diría un escéptico:",
+     "cuerpo": "Eso puede explicar por qué **sentimos** ciertas cosas, pero no por qué **deben** obligarnos. Si la evolución nos hubiera hecho como a ciertas especies que matan a las crías ajenas, ¿eso sería \"bueno\"? Un sentimiento útil no es lo mismo que una verdad moral."
+    },
+    {
+     "titulo": "Lo que diría un escéptico:",
+     "cuerpo": "Ninguna de las dos: el bien no está **por encima** de Dios ni es **un capricho** suyo. Es **su propia naturaleza**. Dios manda el bien porque Él **es** bueno."
+    },
+    {
+     "titulo": "Las cosas que das por supuestas",
+     "cuerpo": "Toda discusión, incluida esta, usa tres herramientas que no se pueden probar en un laboratorio:\n1. **La lógica**: algo no puede ser y no ser a la vez. No es una opinión; vale en todo lugar y tiempo.\n2. **La regularidad de la naturaleza**: suponemos que el futuro se parecerá al pasado. Sin eso no hay experimentos.\n3. **La moral**: está mal mentir sobre los resultados de un experimento.\n\nSon **universales, inmateriales y obligatorias**. ¿Encajan mejor en un mundo de materia ciega o en uno creado por una Mente racional, fiel y buena?\n\n**Con honestidad:** hay filósofos ateos con respuestas a esto, y el debate sigue. Pero si alguna vez has pensado que el ateísmo es \"la opción por defecto, sin supuestos\", quizá no lo sea."
+    }
+   ],
+   "fuentes": [
+    "**Fuente:** R. Dawkins, *El río del Edén* (1995), cap. 4. Debate Dawkins–Lennox (2007). Ver también W. L. Craig frente a C. Hitchens (Biola, 2009).",
+    "Fuente: el \"argumento trascendental\", popularizado por G. Bahnsen en su debate con G. Stein, UC Irvine, 1985. Aquí se presenta sin la agresividad de aquel debate."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → A6 (opcional) / A7] · [📚 Fuente]"
+  },
+  "A7": {
+   "codigo": "A7",
+   "titulo": "Tu propia escalera",
+   "tipo": "interactivo (resumen dinámico)",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "A8"
+    }
+   ],
+   "cuerpo": "Esto es lo que **tú** has respondido:\n- ✔/✖/? Lo que empieza a existir tiene causa.\n- ✔/✖/? El universo empezó a existir.\n- (opción) La mejor explicación del ajuste fino.\n- ✔/✖/? La ciencia necesita confiar en la razón.\n- ✔/✖/? Hay un mal objetivo.\n\nNingún argumento por separado es una demostración. Pero en ciencia, cuando **varias líneas de evidencia independientes** apuntan al mismo sitio, eso cuenta. Aquí apuntan a una causa del universo **inmaterial, eterna, poderosa, personal, racional y buena**.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [
+    {
+     "cond": "Con 3 \"Sí\" o más",
+     "texto": "Si aceptas estas premisas, la conclusión de que existe una Mente detrás del universo es, al menos, **razonable**. No es un salto de fe: es seguir la evidencia."
+    },
+    {
+     "cond": "Con menos de 3",
+     "texto": "Gracias por pensar cada paso en serio. Si quieres, cada objeción tiene su respuesta en 'Pero ¿y…?'. Pero antes queremos hacerte una pregunta distinta."
+    }
+   ],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → A8]"
+  },
+  "A8": {
+   "codigo": "A8",
+   "titulo": "Un experimento mental",
+   "tipo": "selector privado (\"tu respuesta no se guarda ni se envía\")",
+   "botones": [],
+   "cuerpo": "Supón, solo por un momento, que todo lo anterior fuera cierto: existe un Dios personal que creó el universo y te conoce.\n\n> **¿Te gustaría que fuera verdad? ¿Por qué sí o por qué no?**\n\nNo es una pregunta trampa. Hasta los filósofos más rigurosos admiten que **los deseos influyen** en lo que estamos dispuestos a creer, en un sentido o en otro. El filósofo ateo Thomas Nagel lo reconoció con valentía: \"Quiero que el ateísmo sea verdad… No quiero que haya un Dios.\"",
+   "opciones": [
+    {
+     "etiqueta": "**\"Sí, me gustaría.\"**",
+     "destino": null,
+     "respuesta": "Entonces sigue investigando sin miedo. Lo que viene es la pieza más importante: la evidencia histórica."
+    },
+    {
+     "etiqueta": "**\"No, preferiría que no.\"**",
+     "destino": null,
+     "respuesta": "Gracias por la sinceridad: pocos lo admiten. Quizá vale la pena preguntarse por qué. Muchas veces rechazamos una caricatura de Dios. Mira ahora al Dios real, el que se dejó ver en Jesús."
+    },
+    {
+     "etiqueta": "**\"Me da igual; solo me importa si es verdad.\"**",
+     "destino": null,
+     "respuesta": "Es la mejor actitud posible. Vamos a los hechos."
+    }
+   ],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [
+    "**Fuente:** T. Nagel, *The Last Word* (Oxford, 1997), cap. 7."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "las 3 opciones → respuesta → A9 · [📚 Fuente]"
+  },
+  "A9": {
+   "codigo": "A9",
+   "titulo": "De \"un Dios\" a \"este Dios\"",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Investigar a Jesús",
+     "destino": "J0"
+    }
+   ],
+   "cuerpo": "Hasta aquí, los argumentos apuntan a **alguna** Mente creadora. Pero eso no dice si ese Dios ha hablado ni cómo es.\n\nHay una manera de averiguarlo que te va a gustar, porque no es filosofía: es **historia**. Se puede investigar con los mismos métodos con que estudiamos a Julio César.\n\nUn judío del siglo I afirmó ser Dios y anunció que la prueba sería **su propia resurrección**. Si eso ocurrió, la pregunta queda resuelta. Si no ocurrió, el cristianismo es falso, y lo dice la propia Biblia.\n\n**Vamos a ponerlo a prueba.**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Investigar a Jesús → J0]"
+  },
+  "H0": {
+   "codigo": "H0",
+   "titulo": "Antes de nada, gracias por estar aquí",
+   "tipo": "selector privado (\"no se guarda ni se envía; solo sirve para adaptar lo que lees\")",
+   "botones": [],
+   "cuerpo": "Muchas personas no creen en Dios porque algo **les dolió**. Si es tu caso, no vamos a discutir contigo. Queremos entenderte.\n\n**¿Qué pesó más en tu caso?** Elige la que más se acerque.",
+   "opciones": [
+    {
+     "etiqueta": "**Una pérdida o un sufrimiento** (mío o de alguien que quiero)",
+     "destino": null,
+     "respuesta": null
+    },
+    {
+     "etiqueta": "**Lo que vi en la religión**: hipocresía, control, abusos",
+     "destino": null,
+     "respuesta": null
+    },
+    {
+     "etiqueta": "**La imagen de un Dios castigador** que me inculcaron",
+     "destino": null,
+     "respuesta": null
+    },
+    {
+     "etiqueta": "**Prefiero no decirlo**",
+     "destino": null,
+     "respuesta": null
+    }
+   ],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "las 4 opciones → H1"
+  },
+  "H1": {
+   "codigo": "H1",
+   "titulo": "No te vamos a dar un sermón",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "H2"
+    }
+   ],
+   "cuerpo": "Esta página no busca ganar una discusión. Solo te propone **mirar otra vez**, esta vez sin la caricatura, al Dios del que te alejaste.\n\nY si en algún momento quieres cerrarla, **no pasa nada**.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [
+    {
+     "cond": "Pérdida o sufrimiento",
+     "texto": "Lo que pasaste duele, y quizá aún duele. No hay frase que lo arregle. Si pudiéramos, primero te daríamos **un abrazo**."
+    },
+    {
+     "cond": "Lo que vi en la religión",
+     "texto": "Si alguien usó el nombre de Dios para controlarte, humillarte o hacerte daño, **tu indignación es justa**. Lo que te hicieron estuvo mal."
+    },
+    {
+     "cond": "Un Dios castigador",
+     "texto": "Crecer con miedo a un Dios que vigila para castigar deja huella. **Es normal que quisieras alejarte de ese Dios.**"
+    },
+    {
+     "cond": "Prefiero no decirlo",
+     "texto": "Sea lo que sea lo que te alejó, lo respetamos. No hace falta que lo cuentes."
+    }
+   ],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → H2]"
+  },
+  "H2": {
+   "codigo": "H2",
+   "titulo": "¿Cuál de estos dioses rechazas?",
+   "tipo": "interactivo (casillas que se pueden marcar)",
+   "botones": [
+    {
+     "etiqueta": "Ya está",
+     "destino": "H2b"
+    }
+   ],
+   "cuerpo": "Marca todos los que quieras:",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [
+    "Un **juez cruel** que espera que falles para castigarte",
+    "Un **policía cósmico** que vigila cada paso",
+    "Un **abuelo indiferente**, lejos de todo, que no hace nada",
+    "Un Dios que **exige perfección** y nunca está satisfecho",
+    "Un Dios que **está del lado de los poderosos** y de los hipócritas",
+    "Una **institución** que pide dinero y obediencia",
+    "Un Dios que **se lleva a la gente que quieres** \"porque lo necesitaba en el cielo\""
+   ],
+   "teorias": [],
+   "botones_txt": "[Ya está → H2b]"
+  },
+  "H2b": {
+   "codigo": "H2b",
+   "titulo": "Nosotros tampoco creemos en ese dios",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "H3 o H4, según H0"
+    }
+   ],
+   "cuerpo": "Lo que marcaste es una **caricatura**. Y muchas veces la gente se aleja de Dios por culpa de una caricatura.\n\nAhora mira cómo describe la Biblia a Dios, y sobre todo cómo se mostró en Jesús:\n- No un juez que espera tu caída, sino un **Padre que sale corriendo** a abrazar al hijo que vuelve *(Lucas 15:20)*.\n- No un abuelo lejano, sino alguien que **lloró** ante la tumba de su amigo *(Juan 11:35)*.\n- No el Dios de los poderosos, sino el que dijo: \"Venid a mí todos los que estáis **trabajados y cargados**, y yo os haré descansar\" *(Mateo 11:28)*.\n\n**¿Y si el Dios que rechazas no es el Dios que existe?**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → H3 o H4, según H0]"
+  },
+  "H3": {
+   "codigo": "H3",
+   "titulo": "Jesús también estaba indignado",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "H4 o H5, según el orden"
+    }
+   ],
+   "cuerpo": "¿Sabes con quién fue **más duro** Jesús? No con los \"pecadores\": comía con ellos. Fue durísimo con los **líderes religiosos** que usaban a Dios para controlar a la gente:\n\n> \"Atan cargas pesadas y difíciles de llevar, y las ponen sobre los hombros de los hombres; pero ellos ni con su dedo quieren moverlas.\" *(Mateo 23:4)*\n\nY sobre quien hace daño a los pequeños dijo: \"mejor le fuera que se le colgase al cuello una piedra de molino\" *(Mateo 18:6)*.\n\nQuien hiere en nombre de Cristo **desobedece a Cristo**. No te pedimos que defiendas a quienes te hicieron daño. Te pedimos que **no juzgues a Jesús por ellos**: él estaría de tu lado.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [
+    {
+     "titulo": "\"La religión ha causado la mayoría de las guerras.\"",
+     "cuerpo": "Es una idea muy extendida, pero los datos no la sostienen. La *Encyclopedia of Wars* recoge 1.763 guerras, y en su índice solo unas 120 figuran como religiosas: **menos del 7 %**. Y el siglo XX mostró que los regímenes que **eliminaron a Dios** (Stalin, Mao, Pol Pot) causaron millones de muertos. El problema es el corazón humano, con religión o sin ella."
+    }
+   ],
+   "fuentes": [
+    "**Fuentes:** C. Phillips y A. Axelrod, *Encyclopedia of Wars* (2004), 3 vols.; recuento de su índice por el historiador A. Holt (2018): 121 entradas, un 6,9 %."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → H4 o H5, según el orden] · [📚 Fuentes]"
+  },
+  "H4": {
+   "codigo": "H4",
+   "titulo": "La pregunta más difícil",
+   "tipo": "texto (4 tarjetas que se pasan con el dedo)",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "H4e"
+    }
+   ],
+   "cuerpo": "\"Si Dios es bueno y todopoderoso, ¿por qué permite tanto sufrimiento?\" Es la objeción más seria contra la fe, y **no tenemos todas las respuestas**. Si las tuviéramos, seríamos Dios. Pero hay cuatro cosas que vale la pena pensar.\n\n**1 · Dios no mira desde el balcón.**\nEl cristianismo no habla de un Dios que observa el dolor desde lejos. Habla de un Dios que **entró** en él: nació pobre, fue traicionado, torturado y ejecutado. Dios no sufre *como* nosotros, desde la debilidad, sino **con** nosotros, por amor. Cuando gritas \"¿dónde estabas?\", la cruz responde: **aquí, sufriendo contigo.**\n\n**2 · Tu indignación es una pista.**\nPara indignarte ante el mal necesitas saber que **las cosas deberían ser de otra manera**. Pero en un universo sin Dios no hay \"debería\": solo hay lo que pasa. Tu protesta presupone un bien real. Y si el mal fuera prueba de que Dios no existe, **¿de qué sería prueba todo el bien que también existe?**\n\n**3 · El amor necesita libertad.**\nDios podría haber hecho robots que nunca hicieran daño. Pero los robots tampoco pueden **amar**. Al darnos libertad real, Dios aceptó que pudiéramos usarla para el mal. Gran parte del sufrimiento del mundo nace de ahí: de decisiones humanas.\n\n**4 · La historia no termina aquí.**\nDios promete **justicia**: ningún verdugo se saldrá con la suya. Y promete algo más: \"Enjugará Dios toda lágrima de los ojos de ellos; y ya no habrá muerte, ni habrá más llanto, ni clamor, ni dolor\" *(Apocalipsis 21:4)*.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [
+    {
+     "titulo": "\"Le pedí a Dios que lo salvara, y murió.\"",
+     "cuerpo": "No vamos a darte una explicación fácil: no la hay. Solo dos cosas. Un buen padre a veces dice \"no\", y el hijo, desde donde está, no puede ver por qué. Como el pez en la pecera, que no ve lo que hay fuera del agua. Y Jesús mismo, la noche antes de morir, pidió \"pase de mí esta copa\", y **la respuesta fue no** *(Mateo 26:39)*. Dios sabe lo que es que no te concedan lo que pides."
+    },
+    {
+     "titulo": "\"¿Y el sufrimiento que nadie causa? Terremotos, enfermedades de niños.\"",
+     "cuerpo": "Aquí la honestidad pide decir que **es lo más difícil**. La Biblia dice que toda la creación quedó dañada y \"gime\" esperando ser restaurada *(Romanos 8:22)*. No lo explica todo. Pero sí dice que Dios no lo quiere así para siempre, y que vino a empezar la restauración."
+    },
+    {
+     "titulo": "\"Si Dios existiera, me habría ayudado cuando lo necesitaba.\"",
+     "cuerpo": "Quizá lo hizo de formas que aún no ves. O quizá todavía te está buscando. Hay algo que no ha cambiado: **sigue esperándote**."
+    }
+   ],
+   "fuentes": [
+    "**Fuentes:** W. L. Craig en su debate con C. Hitchens (Biola, 2009); C. S. Lewis, *El problema del dolor* (1940)."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → H4e] · [📚 Fuentes]"
+  },
+  "H5": {
+   "codigo": "H5",
+   "titulo": "Una cosa es lo que sentimos y otra lo que es verdad",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "H6"
+    },
+    {
+     "etiqueta": "Ver los argumentos con calma",
+     "destino": "abre A2-A7 de la ruta A1 en una capa y vuelve aquí"
+    }
+   ],
+   "cuerpo": "Estar enfadado con Dios es muy humano. Muchos personajes de la Biblia lo estuvieron: Job, Jeremías, los salmistas. Dios no se ofende por tu sinceridad.\n\nPero el dolor, por sí solo, no decide si Dios existe. Y hay razones serias para pensar que sí:\n- **El universo empezó**, y algo tuvo que causarlo.\n- Sus leyes están **ajustadas** con una precisión asombrosa para que pudiera haber vida.\n- Y tú sabes que hay cosas que **están mal de verdad**, siempre: eso apunta a un bien que está por encima de nosotros.\n\nSi quieres verlas con calma, pulsa el botón de abajo. Si no, sigamos: lo más importante viene después.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → H6] · [Ver los argumentos con calma → abre A2-A7 de la ruta A1 en una capa y vuelve aquí]"
+  },
+  "H6": {
+   "codigo": "H6",
+   "titulo": "Una pregunta solo para ti",
+   "tipo": "selector privado (\"tu respuesta no se guarda ni se envía\")",
+   "botones": [],
+   "cuerpo": "Un psicólogo, Paul Vitz, observó algo curioso: muchas personas se imaginan a Dios **como fue su propio padre**. Si fue duro, Dios es duro. Si estuvo ausente, Dios está ausente. Si se fue, Dios también se va.\n\nNo es una regla, y no vale para todos. Pero quizá valga la pena preguntárselo:\n\n> **¿Tu imagen de Dios se parece en algo a tu padre?**",
+   "opciones": [
+    {
+     "etiqueta": "**\"Sí, bastante.\"**",
+     "destino": null,
+     "respuesta": "Gracias por mirarlo. Entonces quizá no estás rechazando a Dios, sino una herida que lleva su nombre. Lo que viene ahora es para ti."
+    },
+    {
+     "etiqueta": "**\"No, no tiene nada que ver.\"**",
+     "destino": null,
+     "respuesta": "Está bien. Sigamos: lo que viene vale igual."
+    },
+    {
+     "etiqueta": "**\"No quiero pensar en eso.\"**",
+     "destino": null,
+     "respuesta": "Lo respetamos. Solo una frase: el Padre del que habla Jesús no es como ningún padre que te haya fallado."
+    }
+   ],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [
+    "**Fuente:** P. Vitz, *Faith of the Fatherless: The Psychology of Atheism* (1999)."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "las 3 opciones → respuesta → H6b · [📚 Fuente]"
+  },
+  "H6b": {
+   "codigo": "H6b",
+   "titulo": "Lo que le pasó a un hombre enfadado con Dios",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "H7"
+    }
+   ],
+   "cuerpo": "Un hombre nos contó esta historia. Su madre enfermó. Él rezó **día tras día** por ella. Ella murió.\n\nDurante años estuvo **enfadado con Dios**. Hasta que una noche, en el peor momento de su vida, sin ganas de seguir, sintió algo que no sabe explicar: **un abrazo**. Esa noche durmió como un niño. Dice que desde entonces **ya no tiene miedo**.\n\nNo te pedimos que te pase lo mismo. Solo que sepas esto: **Dios siempre vuelve.** Llama una y otra vez, a través de personas, de libros, de una página como esta. Como el padre de la parábola, que miraba el camino cada día.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → H7]"
+  },
+  "H7": {
+   "codigo": "H7",
+   "titulo": "¿De dónde salió la idea de un Dios tirano?",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "H8"
+    }
+   ],
+   "cuerpo": "La primera mentira de la Biblia fue justo esa. La serpiente le dijo a la mujer: \"**¿Conque Dios os ha dicho: No comáis de todo árbol del huerto?**\" *(Génesis 3:1)*. Insinuaba que Dios les prohibía todo, cuando en realidad les había dado **todos** los árboles menos uno *(Génesis 2:16-17)*.\n\nDesde el principio, el enemigo pinta a Dios como alguien que **te quiere quitar algo**. Y cuando caemos, cambia de táctica: \"**ya no tienes perdón**\".\n\nLas dos cosas son mentira. Dios no es un tirano, y **no hay nada que no pueda perdonar** si vuelves a Él *(1 Juan 1:9)*. Contra la voz que acusa: \"abogado tenemos para con el Padre, a Jesucristo el justo\" *(1 Juan 2:1)*.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → H8]"
+  },
+  "H8": {
+   "codigo": "H8",
+   "titulo": "El Dios que se dejó herir",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Conocer a ese Dios",
+     "destino": "J0"
+    }
+   ],
+   "cuerpo": "Llevas un rato oyendo hablar de un Dios distinto del que te alejó: uno que llora, que corre a abrazar, que se pone del lado de los heridos y no de los que hieren.\n\nEse Dios tiene un nombre y un rostro. Un hombre de Nazaret que fue **traicionado por sus amigos**, condenado por **los líderes religiosos** de su tiempo y torturado hasta la muerte. Sabe lo que es que te fallen. Sabe lo que es que te hiera la religión.\n\nY afirmó algo increíble: que **era Dios hecho hombre**, y que lo demostraría venciendo a la muerte.\n\n**¿Vemos si es verdad?**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Conocer a ese Dios → J0]"
+  },
+  "B1": {
+   "codigo": "B1",
+   "titulo": "No saber es honesto",
+   "tipo": "texto y selector",
+   "botones": [],
+   "cuerpo": "Decir \"no sé\" es mucho más honesto que fingir certezas. Muchas personas brillantes han estado justo donde estás tú.\n\nPero hay dos formas de no saber.\n\nUna es la del **explorador**: no ha llegado todavía, pero sigue caminando.\n\nLa otra es la del barco atrapado en el **Mar de los Sargazos**. Allí los veleros antiguos se quedaban parados durante semanas, porque no soplaba el viento. No se hundían, pero tampoco llegaban a ningún sitio.\n\n**¿Con cuál te identificas más?**",
+   "opciones": [
+    {
+     "etiqueta": "\"He buscado bastante, pero no encuentro respuestas.\"",
+     "destino": null,
+     "respuesta": null
+    },
+    {
+     "etiqueta": "\"La verdad, nunca me he puesto a buscar en serio.\"",
+     "destino": null,
+     "respuesta": null
+    },
+    {
+     "etiqueta": "\"Me da un poco igual.\"",
+     "destino": null,
+     "respuesta": null
+    }
+   ],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "las 3 respuestas → B1b"
+  },
+  "B1b": {
+   "codigo": "B1b",
+   "titulo": "Gracias por tu respuesta",
+   "tipo": "respuesta del selector",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "B2"
+    }
+   ],
+   "cuerpo": "",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [
+    {
+     "cond": "He buscado bastante",
+     "texto": "Entonces sabes que esta pregunta merece la pena. Te proponemos mirar algunas pistas, quizá desde un ángulo nuevo."
+    },
+    {
+     "cond": "Nunca he buscado en serio",
+     "texto": "Gracias por la sinceridad. Les pasa a la mayoría: la vida va deprisa. Hoy puede ser un buen día para empezar."
+    },
+    {
+     "cond": "Me da un poco igual",
+     "texto": "Lo entendemos. Pero acompáñanos un minuto más: quizá descubras que esta pregunta tiene más que ver contigo de lo que parece."
+    }
+   ],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → B2]"
+  },
+  "B2": {
+   "codigo": "B2",
+   "titulo": "¿La pregunta más importante de tu vida?",
+   "tipo": "texto y acuerdo",
+   "botones": [],
+   "cuerpo": "Piénsalo un momento:\n- **Si Dios no existe**, nada cambia: sigues con tu vida.\n- **Si Dios existe y se ha dado a conocer**, cambia **todo**: de dónde vienes, para qué vives, qué pasa cuando mueres.\n\nUna pregunta así merece al menos **diez minutos**.\n\nY una pista para empezar. A veces se dice: \"No se puede saber si Dios existe.\" Pero piensa: **si Dios existe, ¿no sería Él quien decide si se le puede conocer?**\n\n> **¿Estás de acuerdo en que, si Dios existe, podría darse a conocer si quisiera?**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "Sí / No / No estoy seguro → B3"
+  },
+  "B3a": {
+   "codigo": "B3a",
+   "titulo": "Algo no sale de la nada",
+   "tipo": "acuerdo",
+   "botones": [],
+   "cuerpo": "Tu café no apareció de la nada. Tampoco tu teléfono ni tú.\n\n> **¿Estás de acuerdo en que todo lo que EMPIEZA a existir tiene una causa?**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [
+    {
+     "cond": "Si dice \"No\" o \"No sé\"",
+     "texto": "Es lo que suponemos cada día. Si algo pudiera surgir sin causa, ¿por qué no surgen caballos de la nada en tu salón? La ciencia entera se basa en buscar causas."
+    }
+   ],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "Sí / No / No estoy seguro → B3b"
+  },
+  "B3b": {
+   "codigo": "B3b",
+   "titulo": "El universo tuvo un principio",
+   "tipo": "acuerdo",
+   "botones": [],
+   "cuerpo": "Durante siglos muchos pensaron que el universo era eterno. Hoy la cosmología dice otra cosa: el universo, con su espacio, su tiempo y su materia, **empezó** hace unos 13.800 millones de años. Es lo que llamamos el Big Bang.\n\nIncluso los modelos que imaginan algo \"antes\" se topan con lo mismo. El cosmólogo Alexander Vilenkin, uno de los autores de un teorema famoso sobre este punto, escribió que los científicos \"ya no pueden esconderse\" tras la idea de un universo eterno.\n\n> **¿Estás de acuerdo en que el universo empezó a existir?**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [
+    "**Fuente:** A. Borde, A. Guth y A. Vilenkin, *Physical Review Letters* 90 (2003). A. Vilenkin, *Many Worlds in One* (2006). Edad del universo: misión Planck (2018), unos 13.800 millones de años."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "Sí / No / No estoy seguro → B3c · [📚 Fuente]"
+  },
+  "B3c": {
+   "codigo": "B3c",
+   "titulo": "Entonces…",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "B3d"
+    }
+   ],
+   "cuerpo": "Si todo lo que empieza tiene una causa, y el universo empezó, **el universo tiene una causa**.\n\n¿Y cómo tiene que ser esa causa?\n- Creó el **espacio**: está fuera del espacio, es **inmaterial**.\n- Creó el **tiempo**: está fuera del tiempo, es **eterno**.\n- Creó **todo**: es inmensamente **poderosa**.\n- Y **decidió** crear, cuando podía no hacerlo. Eso es propio de alguien que **elige**, de una persona, no de una máquina.\n\nInmaterial, eterno, poderoso, personal… Tiene un nombre muy antiguo.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [
+    {
+     "cond": "Si en B3a o B3b respondió \"No\", el texto empieza así",
+     "texto": "Aunque no estés del todo convencido de algún paso, mira adónde lleva el razonamiento si es correcto…"
+    }
+   ],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → B3d]"
+  },
+  "B3d": {
+   "codigo": "B3d",
+   "titulo": "Un universo hecho a medida",
+   "tipo": "selector",
+   "botones": [],
+   "cuerpo": "Las leyes de la física tienen números: la fuerza de la gravedad, la carga del electrón… Los físicos han descubierto que muchos de esos números están **ajustados con una precisión asombrosa**. Si cambiaran un poco, no habría estrellas, ni química, ni vida.\n\nEl astrónomo Fred Hoyle, que no era creyente, dijo que parecía que \"un superintelecto ha manipulado la física\".\n\n**¿Cuál te parece la mejor explicación?**",
+   "opciones": [
+    {
+     "etiqueta": "**Necesidad:** no podía ser de otra forma.",
+     "destino": null,
+     "respuesta": "Nada en la física exige esos valores. Podrían haber sido otros."
+    },
+    {
+     "etiqueta": "**Azar:** tuvimos una suerte increíble.",
+     "destino": null,
+     "respuesta": "Según Roger Penrose (Nobel de Física), la probabilidad de que el universo **empezara** tan ordenado como empezó es de 1 entre 10 elevado a 10¹²³: un número con más ceros que átomos hay en el universo. Y eso es solo una de las condiciones. Algunos proponen infinitos universos (el multiverso), pero no hay evidencia de que existan."
+    },
+    {
+     "etiqueta": "**Diseño:** alguien lo ajustó.",
+     "destino": null,
+     "respuesta": "Es lo que intuyó Hoyle. Y lo que hace, por ejemplo, un ingeniero: elegir valores con un propósito."
+    }
+   ],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [
+    "**Fuente:** F. Hoyle, *Engineering and Science* (noviembre de 1981). R. Penrose, *La nueva mente del emperador* (1989), cap. 7. Sobre el ajuste fino en general: L. Barnes y G. Lewis, *A Fortunate Universe* (2016)."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "las 3 opciones → respuesta → B3e · [📚 Fuente]"
+  },
+  "B3e": {
+   "codigo": "B3e",
+   "titulo": "Algunas cosas están mal. Siempre",
+   "tipo": "acuerdo",
+   "botones": [],
+   "cuerpo": "> **¿Estás de acuerdo en que torturar a un niño por diversión está mal, siempre, en cualquier cultura y época, aunque una mayoría votara lo contrario?**\n\nCasi todos decimos que sí. Pero entonces ese \"mal\" **no es una opinión**: es algo real, que está por encima de nosotros.\n\nSi somos solo materia en movimiento, ¿de dónde sale? Richard Dawkins, el ateo más famoso de nuestro tiempo, fue coherente: en un universo sin Dios no hay \"ni mal ni bien, nada más que ciega y despiadada indiferencia\".\n\nSi tu conciencia te dice que el mal existe de verdad, quizá te está señalando algo **más alto** que nosotros.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [
+    "**Fuente:** R. Dawkins, *El río del Edén* (1995), cap. 4."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "Sí / No / No estoy seguro → B3f"
+  },
+  "B3f": {
+   "codigo": "B3f",
+   "titulo": "Mira tu propia escalera",
+   "tipo": "interactivo (resumen dinámico)",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "B4"
+    }
+   ],
+   "cuerpo": "Esto es lo que **tú** has respondido:\n- ✔/✖/? Si Dios existe, podría darse a conocer.\n- ✔/✖/? Lo que empieza a existir tiene causa.\n- ✔/✖/? El universo empezó.\n- (opción elegida) La mejor explicación del ajuste fino.\n- ✔/✖/? El mal existe de verdad.\n\n**No es una demostración matemática.** En la vida casi nada lo es. Pero cuando varias pistas independientes apuntan en la misma dirección, un buen detective lo toma en serio.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [
+    {
+     "cond": "Si respondió \"Sí\" en 3 o más",
+     "texto": "Has aceptado más de lo que muchos agnósticos creen posible. Quizá tu 'no sé' esté más cerca de un 'sí' de lo que pensabas."
+    },
+    {
+     "cond": "Si respondió \"Sí\" en menos de 3",
+     "texto": "Gracias por ser honesto con cada paso. Sigue con nosotros: lo que viene no es un argumento, es una pregunta personal."
+    }
+   ],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → B4]"
+  },
+  "B4a": {
+   "codigo": "B4a",
+   "titulo": "Dios susurra. No grita",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "B4b"
+    }
+   ],
+   "cuerpo": "Si Dios existe, ¿por qué no aparece en el cielo y acaba con las dudas?\n\nPiensa en esto. A un padre le encanta que su hijo entre en su despacho y le diga \"papá, te quiero\" **sin que nadie se lo pida**. Si lo obligara, ese \"te quiero\" no valdría nada.\n\nDios no busca súbditos aplastados por la evidencia. Busca **hijos que lo amen libremente**. Por eso deja pistas, no órdenes.\n\nPascal lo dijo así: hay \"suficiente luz para los que solo desean ver, y suficiente oscuridad para los de disposición contraria\".\n\nLa pregunta, entonces, no es solo **si hay luz**. Es **si quieres ver**.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [
+    "**Fuente:** B. Pascal, *Pensamientos*, n.º 149 (ed. Lafuma)."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → B4b] · [📚 Fuente]"
+  },
+  "B4b": {
+   "codigo": "B4b",
+   "titulo": "¿Por qué siempre queremos más?",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "B4c"
+    }
+   ],
+   "cuerpo": "Tienes sed, y existe el agua. Tienes hambre, y existe la comida. Te sientes solo, y existe la amistad.\n\nPero hay otra hambre: de **sentido**, de un amor que no se acabe, de algo que la muerte no pueda quitar. Y nada de este mundo la llena del todo: ni el éxito, ni el placer, ni siquiera las personas que más queremos.\n\n¿Sería la **única** sed sin agua?\n\nC. S. Lewis lo pensó así: si encuentro en mí un deseo que nada de este mundo puede satisfacer, la explicación más probable es que **fui hecho para otro mundo**.\n\nAgustín, hace 1.600 años: \"Nos hiciste, Señor, para ti, y nuestro corazón está inquieto hasta que descanse en ti.\"",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [
+    "**Fuente:** C. S. Lewis, *Mero cristianismo*, libro III, cap. 10. Agustín de Hipona, *Confesiones* I, 1."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → B4c] · [📚 Fuente]"
+  },
+  "B4c": {
+   "codigo": "B4c",
+   "titulo": "Una pregunta solo para ti",
+   "tipo": "selector privado (\"tu respuesta no se guarda ni se envía\")",
+   "botones": [],
+   "cuerpo": "Muchas veces lo que nos frena **no es la cabeza**, sino el corazón. Le pasa a cualquiera, creyente o no.\n\nEl filósofo ateo Thomas Nagel fue valiente al admitirlo: \"No quiero que haya un Dios.\"\n\nAsí que te hacemos una pregunta, sin juzgarte:\n\n> **¿Hay alguna razón, además de las intelectuales, por la que preferirías que Dios no existiera?**",
+   "opciones": [
+    {
+     "etiqueta": "**\"Quizá sí.\"**",
+     "destino": null,
+     "respuesta": "Gracias por tu sinceridad. Es el primer paso de cualquier búsqueda verdadera. Lo que vas a ver ahora habla justo de eso: de un Dios que no viene a quitarte la vida, sino a dártela."
+    },
+    {
+     "etiqueta": "**\"Creo que no.\"**",
+     "destino": null,
+     "respuesta": "Entonces nada te impide seguir la evidencia hasta donde lleve. Vamos al punto decisivo."
+    },
+    {
+     "etiqueta": "**\"Prefiero no pensarlo.\"**",
+     "destino": null,
+     "respuesta": "Está bien. Solo guárdate la pregunta. A veces vuelve en el momento justo."
+    }
+   ],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [
+    "**Fuente:** T. Nagel, *The Last Word* (1997), cap. 7."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "las 3 opciones → respuesta → B5"
+  },
+  "B5": {
+   "codigo": "B5",
+   "titulo": "Hasta aquí: un Creador. Pero ¿cuál?",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Investigar a Jesús",
+     "destino": "J0"
+    }
+   ],
+   "cuerpo": "Las pistas apuntan a un Creador eterno, poderoso, personal, que nos dio conciencia del bien y una sed que nada llena.\n\nPero eso deja la pregunta abierta: **¿ese Dios se ha dado a conocer?** ¿Tiene nombre? ¿Le importa tu vida?\n\nHay un camino para saberlo que no depende de la filosofía, sino de la **historia**.\n\nUn hombre del siglo I afirmó ser Dios y dijo que lo demostraría **volviendo de la muerte**. Si lo hizo, la pregunta queda respondida: **Dios existe, y tiene rostro.**\n\nVamos a investigarlo.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Investigar a Jesús → J0]"
+  },
+  "R0": {
+   "codigo": "R0",
+   "titulo": "Tienes fe. Y tienes razón en desconfiar",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "R1"
+    }
+   ],
+   "cuerpo": "Crees en Dios. Quizá le hablas a veces, le das gracias o le pides ayuda. **Eso es valioso**, y no vamos a quitártelo.\n\nTambién desconfías de las religiones. Y entendemos por qué: has visto dinero, control, reglas sin sentido, gente que va al templo y luego vive como si nada.\n\n¿Sabes quién también desconfiaba de todo eso? **Jesús.** Sus críticas más duras no fueron para los que no creían, sino para los **líderes religiosos** de su tiempo *(Mateo 23)*.\n\nAsí que quizá tú y Jesús tengan más en común de lo que crees.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → R1]"
+  },
+  "R1": {
+   "codigo": "R1",
+   "titulo": "Si Dios quisiera darse a conocer…",
+   "tipo": "selector",
+   "botones": [],
+   "cuerpo": "Si Dios existe y te ama, es lógico pensar que **querría que lo conocieras**. Pero ¿cómo lo haría?\n\n**¿Cómo crees que se daría a conocer Dios?**",
+   "opciones": [
+    {
+     "etiqueta": "Con **señales en la naturaleza**",
+     "destino": null,
+     "respuesta": null
+    },
+    {
+     "etiqueta": "**Hablando en mi interior**, en la conciencia",
+     "destino": null,
+     "respuesta": null
+    },
+    {
+     "etiqueta": "**Viniendo en persona**",
+     "destino": null,
+     "respuesta": null
+    },
+    {
+     "etiqueta": "**No lo sé**",
+     "destino": null,
+     "respuesta": null
+    }
+   ],
+   "comun": "*\"La Biblia dice que Dios ha hecho **las tres cosas**:*\n- *Habla por la **creación**: 'las cosas invisibles de él… se hacen claramente visibles desde la creación del mundo' (Romanos 1:20).*\n- *Habla por la **conciencia**: 'la obra de la ley escrita en sus corazones' (Romanos 2:15).*\n- *Y, sobre todo, **vino en persona**: 'Dios, habiendo hablado muchas veces y de muchas maneras… en estos postreros días nos ha hablado **por el Hijo**' (Hebreos 1:1-2).*\n\n*Si Dios vino en persona, no basta con 'creer en Dios' en general. Hace falta **conocer a esa Persona**.\"*",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "las 4 opciones → respuesta común → R2 · [Leer en contexto]"
+  },
+  "R2": {
+   "codigo": "R2",
+   "titulo": "La pregunta que casi todos respondemos igual",
+   "tipo": "acuerdo y texto",
+   "botones": [],
+   "cuerpo": "> **¿Crees que Dios acepta a la gente que es buena persona?**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "Sí / No / No estoy seguro → R2b"
+  },
+  "R2b": {
+   "codigo": "R2b",
+   "titulo": "¿Bueno comparado con quién?",
+   "tipo": "texto (3 tarjetas)",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "R3"
+    }
+   ],
+   "cuerpo": "**Tarjeta 1 · ¿Comparado con quién?**\nSi nos comparamos con otros, casi siempre salimos bien: \"no soy como ese\". Pero ¿y si la medida no es el vecino, sino **Dios**?\n\n**Tarjeta 2 · La medida de Jesús**\nLe preguntaron cuál era el mandamiento más importante. Respondió: \"**Amarás al Señor tu Dios con todo tu corazón**, y con toda tu alma, y con toda tu mente… y **a tu prójimo como a ti mismo**\" *(Mateo 22:37-39)*.\nPregunta honesta, solo para ti: **¿has amado así, siempre, con todo?**\nNadie lo ha hecho. Por eso la Biblia dice: \"**todos** pecaron, y están destituidos de la gloria de Dios\" *(Romanos 3:23)*.\n\n**Tarjeta 3 · La buena noticia**\nSi la entrada al cielo dependiera de ser \"bastante bueno\", nadie sabría si llega. Pero el cielo **no se gana: se recibe**. \"Por gracia sois salvos… no por obras\" *(Efesios 2:8-9)*.\nY eso es una buena noticia para **todos**: para el que se cree bueno y para el que sabe que no lo es.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [
+    {
+     "titulo": "\"Entonces, ¿un asesino arrepentido se salva y una buena persona no? Es injusto.\"",
+     "cuerpo": "Jesús contó una historia sobre esto. Cuando el hijo pródigo volvió, su **hermano mayor**, el \"bueno\", el que siempre había cumplido, se enfadó y no quiso entrar en la fiesta. El padre salió a buscarlo también a él *(Lucas 15:25-32)*. La historia termina sin decir si entró. **La puerta está abierta para los dos.** El único que se queda fuera es el que no quiere entrar."
+    }
+   ],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → R3] · [Leer en contexto]"
+  },
+  "R3": {
+   "codigo": "R3",
+   "titulo": "Con respeto, comparemos",
+   "tipo": "interactivo (tabla con tarjetas que se voltean)",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "R4"
+    }
+   ],
+   "cuerpo": "Se suele decir que \"todas las religiones son caminos hacia el mismo Dios\". Es una idea amable. Pero hagamos una prueba sencilla: **¿qué dice cada una sobre Jesús?**\n\n| Tradición | ¿Quién es Jesús? | ¿Murió en la cruz? |\n|---|---|---|\n| **Judaísmo** | Para muchos judíos, un maestro judío del siglo I; no el Mesías | Sí, como hecho histórico |\n| **Islam** | Un gran profeta, e incluso el Mesías; pero no Dios | **No**, según la lectura mayoritaria del Corán (4:157) |\n| **Budismo e hinduismo** | No tiene un lugar oficial; algunos lo admiran como sabio o maestro espiritual | No es una cuestión central |\n| **Cristianismo** | **Dios hecho hombre** | **Sí, y resucitó** |\n\nJesús no puede ser **a la vez** Dios y no Dios. No puede haber muerto y no haber muerto. **Las religiones pueden estar todas equivocadas, pero no pueden tener razón todas a la vez.**\n\nRespetar a todos **no obliga** a pensar que todos dicen lo mismo. Al contrario: respetar a alguien es **tomarse en serio lo que dice**.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [
+    {
+     "titulo": "\"Es como los ciegos y el elefante: cada religión toca una parte.\"",
+     "cuerpo": "Es una parábola bonita. Pero fíjate: para contarla, **alguien tiene que ver el elefante entero**. Quien la cuenta afirma tener la visión completa que niega a los demás. El cristianismo dice algo parecido, pero con otro protagonista: **el que ve todo vino a contárnoslo**. Esta respuesta es del teólogo Lesslie Newbigin, que vivió casi 40 años en la India."
+    },
+    {
+     "titulo": "\"Si hubieras nacido en la India, serías hindú.\"",
+     "cuerpo": "Quizá. Pero de dónde viene una creencia no decide si es **verdad**. Y vale igual para todos: si hubieras nacido en otro lugar, tampoco pensarías lo que piensas hoy. La pregunta importante no es **dónde** naciste, sino **qué es verdad**."
+    }
+   ],
+   "fuentes": [
+    "**Fuentes:** Corán, suras 3:45 (Jesús, \"el Mesías\"), 4:157 (\"no le mataron ni le crucificaron, sino que les pareció así\") y 4:171 (\"no es sino el mensajero de Dios\"). Judaísmo: J. Klausner, *Jesús de Nazaret* (1925), un estudio judío clásico que lo ve como maestro judío y no como Mesías. Hinduismo y budismo: no tienen una doctrina común sobre Jesús; maestros como Vivekananda o Gandhi lo admiraron como maestro espiritual.",
+    "**Fuente del elefante:** L. Newbigin, *The Gospel in a Pluralist Society* (1989), cap. 1."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → R4] · [📚 Fuentes]"
+  },
+  "R4": {
+   "codigo": "R4",
+   "titulo": "Todas suben. Una baja",
+   "tipo": "interactivo (animación)",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "R5"
+    }
+   ],
+   "cuerpo": "Casi todas las religiones son, en el fondo, **escaleras**: oraciones, rituales, sacrificios, buenas obras, méritos… El ser humano intentando **subir** hasta Dios.\n\nY en esas escaleras hay mucho de admirable: esfuerzo, disciplina, deseo de bien.\n\nPero el cristianismo dice algo completamente distinto. **No hay escalera que llegue.** Por eso **Dios bajó**.\n\n> \"Y aquel Verbo fue hecho carne, y **habitó entre nosotros**.\" *(Juan 1:14)*\n\nNo es el ser humano buscando a Dios. Es **Dios buscando al ser humano**.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → R5]"
+  },
+  "R5": {
+   "codigo": "R5",
+   "titulo": "Ningún otro fundador dijo esto",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "R6"
+    }
+   ],
+   "cuerpo": "Buda enseñó un camino para alcanzar la iluminación. Mahoma se presentó como mensajero de Dios. Los profetas decían: \"Así dice el Señor.\"\n\nJesús dijo:\n> \"**Yo soy** el camino, y la verdad, y la vida; nadie viene al Padre, sino por mí.\" *(Juan 14:6)*\n\nNo dijo \"yo **conozco** el camino\". Dijo \"yo **soy** el camino\". Por eso el cristianismo, en el fondo, no es una religión: es **una relación con una Persona**.\n\nUna afirmación así es demasiado grande para creerla sin más. Por eso Jesús la respaldó con una prueba que se puede investigar: **anunció que resucitaría**. Si lo hizo, es quien dijo ser. Si no, el cristianismo es falso *(1 Corintios 15:14)*.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → R6]"
+  },
+  "R6": {
+   "codigo": "R6",
+   "titulo": "Una relación, no un sistema",
+   "tipo": "selector privado (\"tu respuesta no se guarda ni se envía\")",
+   "botones": [],
+   "cuerpo": "Jesús les dijo a sus discípulos: \"Ya no os llamaré **siervos**… os he llamado **amigos**\" *(Juan 15:15)*.\n\nUn Dios \"en general\" es fácil de tener: no molesta, no habla, no pide nada. Pero tampoco **abraza**, ni **perdona** con nombre propio, ni camina contigo.\n\n> **¿Cómo es tu relación con Dios hoy?**",
+   "opciones": [
+    {
+     "etiqueta": "**\"Le hablo a veces, pero no sé si me escucha.\"**",
+     "destino": null,
+     "respuesta": "Lo que viene es para ti: Dios no solo escucha, sino que habló primero, y tiene rostro."
+    },
+    {
+     "etiqueta": "**\"Creo en Él, pero no lo conozco de verdad.\"**",
+     "destino": null,
+     "respuesta": "Es muy honesto. Conocer a Dios es posible, porque se dejó conocer en Jesús. Vamos a verlo."
+    },
+    {
+     "etiqueta": "**\"Me gustaría creer más, pero no puedo.\"**",
+     "destino": null,
+     "respuesta": "Creer es un verbo: se practica. Al final te propondremos un experimento sencillo para buscarlo. 'Me buscaréis y me hallaréis' (Jeremías 29:13)."
+    }
+   ],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "las 3 opciones → respuesta → R7"
+  },
+  "R7": {
+   "codigo": "R7",
+   "titulo": "El Dios en el que crees tiene nombre",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Conocer a Jesús",
+     "destino": "J0"
+    }
+   ],
+   "cuerpo": "Ya crees en Dios. Ahora te proponemos dar un paso más: **conocerlo**.\n\nSegún el cristianismo, el Dios que creó el universo y que te habla en la conciencia **se hizo hombre**, vivió entre nosotros y se dejó ver, tocar y escuchar. Tiene nombre: **Jesús**.\n\n¿Es verdad? No tienes que creerlo a ciegas. Vamos a mirar la evidencia.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Conocer a Jesús → J0]"
+  },
+  "E0": {
+   "codigo": "E0",
+   "titulo": "Tienes razón: hay algo más",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "E1"
+    }
+   ],
+   "cuerpo": "Hay algo más que materia. Lo intuyes cuando miras un cielo estrellado, cuando meditas o cuando sientes que todo está conectado.\n\nEn eso **estamos de acuerdo**. Y no es poco: mucha gente hoy cree que solo existen átomos y azar. Tú no.\n\nQuizá te alejaste de la religión porque te presentaron a Dios como **un señor mayor con barba, sentado en una nube, con cara de enfadado**. Nosotros tampoco creemos en ese Dios.\n\nTe proponemos algo: **seguir tu intuición un poco más lejos**, a ver adónde lleva.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → E1]"
+  },
+  "E1": {
+   "codigo": "E1",
+   "titulo": "Cuéntanos cómo lo ves",
+   "tipo": "selector (se guarda para E4)",
+   "botones": [],
+   "cuerpo": "Cuando dices que crees en \"algo superior\", ¿a qué te refieres sobre todo?",
+   "opciones": [
+    {
+     "etiqueta": "**Una energía o fuerza** que lo une y lo mueve todo",
+     "destino": null,
+     "respuesta": null
+    },
+    {
+     "etiqueta": "**El universo mismo** es lo divino: todo es uno",
+     "destino": null,
+     "respuesta": null
+    },
+    {
+     "etiqueta": "**El karma y la reencarnación**: lo que das vuelve, y el alma vuelve a nacer",
+     "destino": null,
+     "respuesta": null
+    },
+    {
+     "etiqueta": "**No lo sé bien**: siento que hay algo, pero no sabría definirlo",
+     "destino": null,
+     "respuesta": null
+    }
+   ],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "las 4 opciones → E2"
+  },
+  "E2": {
+   "codigo": "E2",
+   "titulo": "Una pregunta que quizá nunca te hicieron",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "E3a"
+    }
+   ],
+   "cuerpo": "Esa energía, ese universo, ese \"algo\"…\n\n> **¿Sabe que existes?**\n> **¿Puede amarte?**\n> **¿Podría perdonarte?**\n\nSi la respuesta es no, quizá lo que buscas es **algo más** que una energía.\n\nEinstein, por ejemplo, admiraba el orden del cosmos y decía creer en el \"Dios de Spinoza\", uno que se manifiesta en la armonía del universo pero **no se ocupa** de los seres humanos. Es una idea hermosa… y fría.\n\n¿Te basta con un Dios que **no se ocupa de ti**?",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [
+    "**Fuente:** A. Einstein, telegrama al rabino H. Goldstein (24 de abril de 1929), recogido en *The New York Times* (25 de abril de 1929)."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → E3a] · [📚 Fuente]"
+  },
+  "E3a": {
+   "codigo": "E3a",
+   "titulo": "Lo que dice la física de la \"energía\"",
+   "tipo": "acuerdo",
+   "botones": [],
+   "cuerpo": "En física, la energía es algo muy concreto: una magnitud que se **mide** (en julios) y que forma parte del universo, igual que el espacio, el tiempo y la materia.\n\nY el universo **empezó**: hace unos 13.800 millones de años, con el Big Bang. Según la cosmología actual, la energía de la física forma parte de lo que empezó entonces.\n\nAsí que la energía que estudia la ciencia **no puede ser la causa** del universo: forma parte de lo causado.\n\nLo que tú intuyes debe de ser algo **anterior**: eterno, no material, origen de todo. Pero eso, fíjate, es exactamente lo que la Biblia llama **Dios**.\n\n> **¿De acuerdo en que el origen de todo tiene que estar \"fuera\" del universo?**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "Sí / No / No estoy seguro → E3b"
+  },
+  "E3b": {
+   "codigo": "E3b",
+   "titulo": "¿Azar o decisión?",
+   "tipo": "acuerdo",
+   "botones": [],
+   "cuerpo": "Las leyes del universo tienen unos números exactos (la fuerza de la gravedad, la carga del electrón…). Si fueran un poco distintos, no habría estrellas, ni planetas, ni vida. Ni tú.\n\nAnte algo así solo caben dos opciones: **azar o deliberación**.\n\nUna fuerza impersonal **no decide** nada: no elige valores, no tiene propósitos, no **quiere** que existas. Elegir, proponerse algo y crear con intención es propio de una **mente**.\n\n> **¿De acuerdo en que un universo tan \"a medida\" apunta a alguien que elige, más que a una fuerza ciega?**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "Sí / No / No estoy seguro → E3c"
+  },
+  "E3c": {
+   "codigo": "E3c",
+   "titulo": "Lo menos no produce lo más",
+   "tipo": "acuerdo",
+   "botones": [],
+   "cuerpo": "Tú **piensas**. Tú **amas**. Tú **eliges**. Sabes que existes.\n\n¿Puede algo que no piensa, no ama y no sabe nada ser el origen de alguien que sí?\n\nSi la fuente de todo fuera una energía impersonal, **tú serías superior a tu origen**. Más lógico es pensar que la fuente tiene, al menos, lo que tú tienes: **conciencia, voluntad, capacidad de amar**. Es decir, que es **una Persona**.\n\n> **¿De acuerdo en que el origen de las personas no puede ser \"menos\" que una persona?**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [
+    {
+     "cond": "Aclaración en letra pequeña",
+     "texto": "Persona\" no significa \"un ser humano grande\". Significa alguien que **conoce, quiere y ama**. Llamar persona a Dios es decir de Él lo más alto que conocemos, no lo más bajo."
+    }
+   ],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "Sí / No / No estoy seguro → E4"
+  },
+  "E4a": {
+   "codigo": "E4a",
+   "titulo": "¿Algo o Alguien?",
+   "tipo": "",
+   "botones": [],
+   "cuerpo": "Lo hemos visto paso a paso: la fuente de todo es **eterna**, está **fuera del universo**, **elige** y es **capaz de crear personas**.\n\nEso ya no es una \"energía\": es **Alguien**.\n\nCuriosamente, cuando Moisés le preguntó su nombre, Dios respondió: \"**Yo soy el que soy**\" *(Éxodo 3:14)*. No \"yo soy una fuerza\", sino **el que es**, el que existe por sí mismo y da el ser a todo lo demás. Lo que tú intuyes tiene voz y dice \"yo\".",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": []
+  },
+  "E4b": {
+   "codigo": "E4b",
+   "titulo": "¿Puede el universo ser Dios?",
+   "tipo": "",
+   "botones": [],
+   "cuerpo": "Es una idea antigua y bella: todo es uno, y ese \"todo\" es lo divino. Pero tiene dos problemas serios:\n\n1. **El universo empezó.** Lo que empieza no es eterno, y lo que no es eterno no puede ser el origen de todo.\n2. **Si todo es Dios, el mal también lo es.** El verdugo y la víctima serían lo mismo, y no habría diferencia entre el bien y el mal. Tu conciencia dice que **sí** la hay.\n\nLa Biblia propone algo distinto: Dios no **es** el universo; lo **creó**, lo sostiene y está presente en él, como el artista en su obra, **sin confundirse** con ella.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": []
+  },
+  "E4c": {
+   "codigo": "E4c",
+   "titulo": "Karma, gracia y una sola vida",
+   "tipo": "",
+   "botones": [],
+   "cuerpo": "**El karma** es una ley de justicia: lo que haces, vuelve. Tiene algo de verdad: nuestros actos tienen consecuencias. Pero el karma **nunca perdona**. Lo pagas todo tú, quizá vida tras vida. Y una pregunta: si es una ley moral perfecta, ¿**quién** lleva la cuenta?\n\n**La gracia** dice algo inaudito: Dios mismo **pagó** lo que tú debías. No hay que escalar vida tras vida: **Dios bajó**.\n\n**Sobre la reencarnación**, cuatro preguntas honestas:\n1. Si el cuerpo es solo una cárcel del alma, ¿por qué amamos tanto los rostros y los abrazos? El cristianismo **dignifica el cuerpo**: promete resucitarlo, no desecharlo.\n2. Si no recuerdas tus vidas anteriores, ¿cómo vas a aprender de ellas?\n3. Si cada vida paga la anterior, ¿qué pagaba **la primera**?\n4. La Biblia dice: \"está establecido para los hombres que mueran **una sola vez**\" *(Hebreos 9:27)*. **Esta vida importa.** No es un ensayo.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [
+    {
+     "cond": "Se divide en dos tarjetas",
+     "texto": "Karma y gracia\" y \"Cuatro preguntas sobre la reencarnación\"."
+    }
+   ],
+   "casillas": [],
+   "teorias": []
+  },
+  "E4d": {
+   "codigo": "E4d",
+   "titulo": "Está bien no saberlo todavía",
+   "tipo": "",
+   "botones": [],
+   "cuerpo": "Sentir que \"hay algo\" es el comienzo de una búsqueda, no el final.\n\nLo que has visto hasta aquí apunta en una dirección: ese \"algo\" es **eterno**, está **fuera del universo**, **eligió** crear y tiene, al menos, lo que tú tienes: conciencia y capacidad de amar.\n\nEso tiene un nombre muy antiguo. Y, según el cristianismo, también tiene **rostro**.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": []
+  },
+  "E5a": {
+   "codigo": "E5a",
+   "titulo": "Lo que de verdad buscas",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "E5b"
+    }
+   ],
+   "cuerpo": "Piensa en el momento más duro de tu vida. En una sala de hospital, o de madrugada, sin poder dormir.\n\n\"Todo está conectado\" no **abraza**. Una energía no **te conoce por tu nombre**. Una vibración no **te perdona**.\n\nLo que el corazón busca de verdad es **ser conocido y amado**. Y eso solo puede darlo **Alguien**.\n\nLa Biblia dice que \"**Dios es amor**\" *(1 Juan 4:8)*. No dice \"Dios tiene amor\", sino que **es** amor. Y el amor necesita a alguien a quien amar. Por eso los cristianos creen en un Dios que es, desde siempre, **relación**: Padre, Hijo y Espíritu Santo. Antes de que existiera nada, ya había amor.\n\nY a ti te dice: \"**Te puse nombre, mío eres tú**\" *(Isaías 43:1)*.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → E5b]"
+  },
+  "E5b": {
+   "codigo": "E5b",
+   "titulo": "Tu búsqueda es real",
+   "tipo": "selector privado (\"tu respuesta no se guarda ni se envía\")",
+   "botones": [],
+   "cuerpo": "Tu búsqueda espiritual no es una tontería. Es **una sed verdadera**, y la sed existe porque existe el agua.\n\nLo que te proponemos es que **lo que buscas existe, y tiene nombre y rostro**.\n\nUna pregunta sincera:\n\n> **¿Buscas una técnica para sentirte bien, o a Alguien que te conozca por tu nombre?**",
+   "opciones": [
+    {
+     "etiqueta": "**\"Una técnica, la verdad.\"**",
+     "destino": null,
+     "respuesta": "Es honesto. Pero las técnicas funcionan mientras funcionan. Lo que viene no es una técnica: es una Persona que no te deja cuando la técnica falla."
+    },
+    {
+     "etiqueta": "**\"A Alguien.\"**",
+     "destino": null,
+     "respuesta": "Entonces estás a un paso. Mira quién es."
+    }
+   ],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "las 2 opciones → respuesta → E6"
+  },
+  "E6": {
+   "codigo": "E6",
+   "titulo": "La fuerza que sostiene el universo tiene rostro",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Conocer su rostro",
+     "destino": "J0"
+    }
+   ],
+   "cuerpo": "El Nuevo Testamento dice algo asombroso de un hombre de Nazaret:\n\n> \"En él fueron creadas todas las cosas, las que hay en los cielos y las que hay en la tierra, visibles e invisibles… todo fue creado por medio de él y para él. Y él es antes de todas las cosas, y **todas las cosas en él subsisten**.\" *(Colosenses 1:16-17)*\n\nLo que tú llamas la energía que sostiene el cosmos, la Biblia dice que es **una Persona**. Una Persona que **se hizo hombre**, caminó por Galilea, comió con pescadores y **dio la vida por ti**.\n\n¿Te parece demasiado? Es lógico. Por eso vamos a mirar las pruebas.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Conocer su rostro → J0]"
+  },
+  "D0": {
+   "codigo": "D0",
+   "titulo": "Gracias por venir con tu fe",
+   "tipo": "selector",
+   "botones": [
+    {
+     "etiqueta": "Islam",
+     "destino": "I1"
+    },
+    {
+     "etiqueta": "Judaísmo",
+     "destino": "T1"
+    },
+    {
+     "etiqueta": "Religión oriental o espiritual",
+     "destino": "O1"
+    },
+    {
+     "etiqueta": "Otra",
+     "destino": "R3"
+    }
+   ],
+   "cuerpo": "Vienes con una fe propia, y quizá con una tradición que tu familia ha vivido durante generaciones. **La respetamos.**\n\nNo queremos discutir por discutir. Queremos compartir contigo lo que **los cristianos creemos sobre Jesús** y por qué. Y te invitamos a mirarlo con la misma honestidad con que miras tu propia fe.\n\n**¿Cuál es tu tradición?**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Islam → I1] · [Judaísmo → T1] · [Religión oriental o espiritual → O1] · [Otra → R3]"
+  },
+  "I1": {
+   "codigo": "I1",
+   "titulo": "Mucho más de lo que parece",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "I2"
+    }
+   ],
+   "cuerpo": "Musulmanes y cristianos creemos en **un solo Dios**, creador de todo, justo y misericordioso. Jesús mismo lo recitaba: \"Oye, Israel; el Señor nuestro Dios, **el Señor uno es**\" *(Marcos 12:29)*.\n\nY el Corán dice de Jesús (Isa) cosas que muchos no conocen:\n- Nació de una **virgen**, María (Maryam).\n- Es llamado **al-Masih**, el **Mesías**.\n- Es llamado **\"Palabra de Dios\"** y \"espíritu procedente de Él\".\n- Hizo milagros, \"con permiso de Dios\": sanó a ciegos y leprosos y resucitó muertos.\n\nNingún otro profeta recibe en el Corán títulos así. **¿Por qué Jesús es tan especial?** Esa es la pregunta que queremos explorar contigo.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [
+    "**Fuentes:** Corán 3:45-49; 4:171; 19:16-22."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → I2] · [📚 Fuentes]"
+  },
+  "I2": {
+   "codigo": "I2",
+   "titulo": "\"Que la gente del Evangelio juzgue por él\"",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "I3"
+    }
+   ],
+   "cuerpo": "El Corán habla con respeto del **Evangelio** (*Injil*) como revelación de Dios. Incluso dice: \"Que la gente del Evangelio juzgue según lo que Dios ha revelado en él\" (5:47). Y en otro lugar: \"Si dudas de lo que te hemos revelado, pregunta a quienes leían la Escritura antes de ti\" (10:94).\n\nA veces se dice que el Evangelio fue cambiado después. Pero tenemos un **Nuevo Testamento completo del siglo IV**, el Códice Sinaítico; otro casi completo de la misma época, el Códice Vaticano; y papiros aún más antiguos. Todos son **siglos anteriores** a Mahoma. Y en lo esencial dicen lo mismo que nuestras Biblias de hoy.\n\nSi el Evangelio que el Corán respetaba es el mismo que tenemos, **vale la pena leer lo que dice de Jesús**.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [
+    "**Fuentes:** Corán 5:46-47; 10:94. Códice Sinaítico (British Library, c. 330-360 d. C.); Códice Vaticano (Biblioteca Vaticana, c. 300-325 d. C.); papiro P75 (Evangelios de Lucas y Juan, siglo III según la mayoría de especialistas; su fecha exacta se discute)."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → I3] · [📚 Fuentes]"
+  },
+  "I3": {
+   "codigo": "I3",
+   "titulo": "El hecho mejor atestiguado de la vida de Jesús",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "I4"
+    }
+   ],
+   "cuerpo": "El Corán dice: \"no le mataron ni le crucificaron, sino que les pareció así\" (4:157).\n\nPero hay un dato importante: la crucifixión de Jesús es **el hecho mejor atestiguado** de toda su vida. No solo lo cuentan los cuatro evangelios y las cartas de Pablo, escritas pocas décadas después. También lo cuentan historiadores **no cristianos**: el romano **Tácito** y el judío **Flavio Josefo**. Hoy lo aceptan prácticamente **todos los historiadores**, incluidos los no creyentes.\n\nEl Corán se escribió unos **600 años** después de esos hechos. Cuando una fuente tan tardía contradice a todas las fuentes cercanas, el historiador suele quedarse con las cercanas.\n\n¿Y por qué es tan importante la cruz? Porque, para los cristianos, **ahí está el corazón del amor de Dios**.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [
+    "**Fuentes:** Tácito, *Anales* 15.44; Josefo, *Antigüedades judías* 18.63-64 (en el núcleo que la mayoría de especialistas considera auténtico); 1 Corintios 15:3-4."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → I4] · [📚 Fuentes]"
+  },
+  "I4": {
+   "codigo": "I4",
+   "titulo": "Más que un profeta",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "I5"
+    }
+   ],
+   "cuerpo": "Los profetas decían: \"Así dice el Señor.\" Jesús hablaba de otra manera:\n- **Perdonaba pecados** en su propio nombre. Los que lo oyeron protestaron: \"¿Quién puede perdonar pecados, sino solo Dios?\" *(Marcos 2:7)*.\n- Dijo: \"Antes que Abraham fuese, **yo soy**\" *(Juan 8:58)*, usando el nombre con el que Dios se presentó a Moisés.\n- **Aceptó la adoración** de Tomás: \"¡Señor mío, y Dios mío!\" *(Juan 20:28)*.\n\nUn profeta verdadero **nunca** aceptaría que lo adoraran. Si Jesús era profeta, y el Corán dice que lo era, **¿por qué aceptó lo que solo a Dios corresponde?**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → I5] · [Leer en contexto]"
+  },
+  "I5": {
+   "codigo": "I5",
+   "titulo": "Lo que los cristianos NO creemos",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "I6"
+    }
+   ],
+   "cuerpo": "Hay malentendidos que conviene aclarar, porque **nosotros también los rechazamos**:\n- **No creemos en tres dioses.** Creemos en **un solo Dios**.\n- **No creemos que María sea parte de Dios.** El Corán critica esa idea (5:116), y con razón: ningún cristiano la enseña.\n- **\"Hijo de Dios\" no significa que Dios tuviera un hijo de forma física.** Eso sería una blasfemia también para nosotros.\n\nLo que creemos es que el único Dios es, desde siempre, **Padre, Hijo (su Palabra) y Espíritu**. El Corán llama a Jesús \"**Palabra de Dios**\". Y la Palabra de Dios, ¿no es eterna como Dios mismo? El Evangelio dice: \"En el principio era el Verbo (la Palabra)… y el Verbo era Dios… Y aquel Verbo **fue hecho carne**\" *(Juan 1:1, 14)*.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [
+    "**Fuente:** Corán 5:116; 4:171; 112."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → I6] · [📚 Fuente]"
+  },
+  "I6": {
+   "codigo": "I6",
+   "titulo": "Una pregunta del corazón",
+   "tipo": "selector privado (\"tu respuesta no se guarda ni se envía\")",
+   "botones": [],
+   "cuerpo": "El Corán habla de una **balanza** el Día del Juicio: aquel cuyas buenas obras pesen más será salvo (7:8-9; 101:6-9). También habla mucho de la **misericordia** de Dios, y aun así es una pregunta que muchos creyentes sinceros se hacen:\n\n> **¿Sabes con seguridad hacia dónde se inclinará tu balanza?**",
+   "opciones": [
+    {
+     "etiqueta": "**\"Espero que sí, si Dios quiere.\"**",
+     "destino": null,
+     "respuesta": null
+    },
+    {
+     "etiqueta": "**\"Nadie puede saberlo.\"**",
+     "destino": null,
+     "respuesta": null
+    },
+    {
+     "etiqueta": "**\"Me preocupa.\"**",
+     "destino": null,
+     "respuesta": null
+    }
+   ],
+   "comun": "Es una pregunta seria y honesta. El Evangelio da una respuesta sorprendente: **Dios mismo puso su peso en la balanza**. No porque las obras no importen, sino porque ninguno de nosotros llega por sí mismo. Te lo mostramos.",
+   "desplegables": [],
+   "fuentes": [
+    "**Fuente:** Corán 7:8-9; 101:6-9."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "las 3 opciones → respuesta → J0 · [📚 Fuente]"
+  },
+  "T1": {
+   "codigo": "T1",
+   "titulo": "Todo empezó con ustedes",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "T2"
+    }
+   ],
+   "cuerpo": "Los cristianos debemos a Israel **casi todo**: el Dios único, las Escrituras, los profetas, la esperanza del Mesías. Jesús era judío. Sus discípulos eran judíos. Él mismo dijo: \"**La salvación viene de los judíos**\" *(Juan 4:22)*.\n\nY hay algo que debemos decir con vergüenza: a lo largo de la historia, muchos que se llamaban cristianos **persiguieron y despreciaron** a los judíos. Eso fue un pecado grave y una traición a Jesús. **Lo lamentamos.**\n\nNo venimos a quitarte nada. Venimos a hacerte una pregunta que los primeros seguidores de Jesús, todos ellos judíos, se hicieron: **¿y si el Mesías ya vino?**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → T2]"
+  },
+  "T2": {
+   "codigo": "T2",
+   "titulo": "Isaías 53",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "T3"
+    }
+   ],
+   "cuerpo": "Lee despacio estas palabras, escritas siglos antes de Jesús:\n\n> \"Despreciado y desechado entre los hombres, varón de dolores… Mas él herido fue **por nuestras rebeliones**, molido **por nuestros pecados**… y por su llaga fuimos nosotros curados… **Como cordero fue llevado al matadero**… aunque **nunca hizo maldad**.\" *(Isaías 53:3-9)*\n\nMuchos maestros judíos leen al siervo como **Israel**, el pueblo que sufre. Es una lectura seria. Pero el texto dice que el siervo sufre \"**por la rebelión de mi pueblo**\" (53:8): parece alguien **distinto** del pueblo, que sufre **por** él. Y es **inocente**, \"nunca hizo maldad\".\n\nDe hecho, un antiguo targum (la traducción aramea tradicional de los profetas) identifica al siervo con **el Mesías**, aunque interpreta su sufrimiento de otra manera.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [
+    "**Fuentes:** Isaías 52:13-53:12. Targum de Jonatán sobre Isaías 52:13 (\"He aquí que mi siervo, el Mesías, prosperará\")."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → T3] · [📚 Fuentes]"
+  },
+  "T3": {
+   "codigo": "T3",
+   "titulo": "Daniel y el Templo",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "T4"
+    }
+   ],
+   "cuerpo": "Daniel recibió una profecía sobre el tiempo del Mesías:\n\n> \"Después de las sesenta y dos semanas **se quitará la vida al Mesías**, mas no por sí; y el pueblo de un príncipe que ha de venir **destruirá la ciudad y el santuario**.\" *(Daniel 9:26)*\n\nLa palabra hebrea, *mashíaj*, significa \"ungido\", y muchos intérpretes judíos la aplican a otra persona, como un sumo sacerdote. Pero fíjate en el orden: primero **muere el ungido**, y después **se destruyen la ciudad y el Templo**.\n\nEl segundo Templo fue destruido por Roma en el año **70**. Si la profecía es cierta, **el Mesías tenía que venir y morir antes del año 70**.\n\n¿Quién, en esa época, cumple lo que dicen Isaías 53 y Daniel 9?",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → T4] · [Leer en contexto]"
+  },
+  "T4": {
+   "codigo": "T4",
+   "titulo": "La figura que viene en las nubes",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "T5"
+    }
+   ],
+   "cuerpo": "Daniel vio a \"uno como un **hijo de hombre**, que venía con las nubes del cielo… Y le fue dado dominio, gloria y reino, para que **todos los pueblos, naciones y lenguas le sirvieran**; su dominio es **dominio eterno**\" *(Daniel 7:13-14)*.\n\n¿Un ser humano con dominio eterno, servido por todas las naciones?\n\nAnte el Sanedrín, cuando el sumo sacerdote le preguntó si era el Mesías, Jesús respondió: \"**Yo soy**; y veréis al Hijo del Hombre sentado a la diestra del poder de Dios, y **viniendo en las nubes del cielo**\" *(Marcos 14:62)*. Combinó Daniel 7 con el Salmo 110:1. Por eso lo condenaron por blasfemia.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → T5] · [Leer en contexto]"
+  },
+  "T5": {
+   "codigo": "T5",
+   "titulo": "Los primeros cristianos eran judíos",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "T6"
+    }
+   ],
+   "cuerpo": "Pedro, Juan, Santiago, Mateo, Pablo… **todos los apóstoles** eran judíos. También las primeras comunidades de Jerusalén, miles de personas.\n\nPablo era un fariseo brillante que **perseguía** a los seguidores de Jesús. Algo le hizo cambiar por completo. Él dijo que fue **encontrarse con Jesús resucitado**.\n\nPara ellos, creer en Jesús **no era dejar de ser judíos**. Era reconocer que el Dios de Abraham, Isaac y Jacob había cumplido su promesa.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → T6] · [Leer en contexto]"
+  },
+  "T6": {
+   "codigo": "T6",
+   "titulo": "La Pascua cumplida",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Investigar a Jesús",
+     "destino": "J0"
+    }
+   ],
+   "cuerpo": "Cada año, en Pascua, Israel recuerda el **cordero** cuya sangre protegió al pueblo en Egipto.\n\nJesús murió **precisamente en Pascua**. Y Juan el Bautista, un profeta judío, lo presentó así: \"He aquí **el Cordero de Dios**, que quita el pecado del mundo\" *(Juan 1:29)*.\n\nQuizá el sistema de sacrificios, que terminó con la destrucción del Templo en el año 70, apuntaba a **un último sacrificio** que lo cumpliría todo.\n\nTe invitamos a mirar la evidencia de que ese Mesías **resucitó**.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Investigar a Jesús → J0]"
+  },
+  "O1": {
+   "codigo": "O1",
+   "titulo": "Una búsqueda que respetamos",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "O2"
+    }
+   ],
+   "cuerpo": "Tu tradición tiene una sabiduría antigua y profunda: la búsqueda de lo eterno, la compasión, el desapego del egoísmo, la meditación, la conciencia de que **este mundo no lo es todo**.\n\nEn muchas de esas cosas, los cristianos estamos de acuerdo.\n\nY tu tradición se hace una pregunta que también es la nuestra: **¿por qué sufrimos, y cómo podemos ser liberados?**\n\nQueremos compartir contigo la respuesta de Jesús. Es distinta, y quizá te sorprenda.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → O2]"
+  },
+  "O2": {
+   "codigo": "O2",
+   "titulo": "Lo último, ¿es impersonal?",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "O3"
+    }
+   ],
+   "cuerpo": "Varias tradiciones orientales piensan que la realidad última es **impersonal**: el Brahman de algunas escuelas hindúes, o la vacuidad y el nirvana budistas. Otras, como la devoción a Krishna o a Shiva, sí adoran a un Dios personal; si es tu caso, esta pantalla te sonará familiar.\n\nPero piensa en lo más valioso que conoces: **amar** y **ser amado**. Si lo último es impersonal, el amor es solo algo pasajero, una ilusión que al final se disuelve.\n\nEl cristianismo dice lo contrario: **lo último es amor**, porque Dios es **personal**. Es más: es Padre, Hijo y Espíritu, una relación eterna de amor. Por eso el amor no es una ilusión: **es lo más real que existe**.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → O3]"
+  },
+  "O3": {
+   "codigo": "O3",
+   "titulo": "Escaleras y un Dios que baja",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "O4"
+    }
+   ],
+   "cuerpo": "El karma enseña que cada acción tiene su consecuencia. En muchas escuelas, la liberación se alcanza sobre todo **con el propio esfuerzo**, quizá a lo largo de muchas vidas. (Algunas corrientes, como la devoción a Krishna o el budismo de la Tierra Pura, también hablan de gracia.)\n\nJesús pone la gracia en el centro: Dios no espera a que subas la escalera. **Él baja.** Y paga, en una cruz, lo que tú no puedes pagar.\n\n> \"Por gracia sois salvos por medio de la fe; y esto no de vosotros, pues es **don de Dios**.\" *(Efesios 2:8)*",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → O4]"
+  },
+  "O4": {
+   "codigo": "O4",
+   "titulo": "No vino a mostrar un camino. Dijo ser el camino",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "O5"
+    }
+   ],
+   "cuerpo": "Buda no afirmó ser Dios; enseñó un **camino** para liberarse del sufrimiento. Muchos hindúes ven a Jesús como un gran maestro, o como uno de los muchos avatares que descienden \"de era en era\".\n\nEn la Bhagavad Gita, Krishna dice que desciende de era en era \"para proteger a los buenos y **destruir a los malvados**\" (4:7-8).\n\nJesús dijo algo muy distinto: \"el Hijo del Hombre vino a buscar y a **salvar lo que se había perdido**\" *(Lucas 19:10)*. No vino a destruir a los malvados, sino a **morir por ellos**. Y no vino \"de era en era\": vino **una vez**, en un lugar y un tiempo concretos de la historia, y dijo: \"**Yo soy** el camino, y la verdad, y la vida\" *(Juan 14:6)*.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [
+    "**Fuente:** *Bhagavad Gita* 4:7-8."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → O5] · [📚 Fuente]"
+  },
+  "O5": {
+   "codigo": "O5",
+   "titulo": "Un Dios que entra en el sufrimiento",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Investigar a Jesús",
+     "destino": "J0"
+    }
+   ],
+   "cuerpo": "Muchas tradiciones orientales buscan liberarse del sufrimiento **saliendo** de él: con el desapego o, en el budismo, con la extinción del deseo.\n\nJesús hizo algo inesperado: **entró** en el sufrimiento. Dios mismo, hecho hombre, cargó con el dolor y el mal del mundo en una cruz. Y al tercer día **resucitó**, mostrando que el sufrimiento y la muerte no tienen la última palabra.\n\nLa promesa cristiana no es que el deseo se apague, sino que **se cumpla**: \"Enjugará Dios toda lágrima de los ojos de ellos; y ya no habrá muerte\" *(Apocalipsis 21:4)*.\n\n¿Ocurrió de verdad? Vamos a investigarlo.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Investigar a Jesús → J0]"
+  },
+  "K0": {
+   "codigo": "K0",
+   "titulo": "Compartimos lo más importante",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "K1"
+    }
+   ],
+   "cuerpo": "Crees que Jesús es **Dios hecho hombre**. Que murió en la cruz por nuestros pecados. Que **resucitó** al tercer día. Que Dios es Padre, Hijo y Espíritu Santo.\n\n**Eso es el corazón de la fe cristiana, y lo compartimos contigo.**\n\nEsta página no viene a atacar lo que amas. Viene a proponerte algo sencillo: **mirar juntos lo que dice la Biblia**, que es Palabra de Dios para ti y para nosotros, sobre algunas preguntas que quizá nunca te hicieron.\n\nNo te pedimos que nos creas. Te pedimos que **lo compruebes**.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → K1]"
+  },
+  "K1": {
+   "codigo": "K1",
+   "titulo": "Una pregunta sincera",
+   "tipo": "selector privado (\"tu respuesta no se guarda ni se envía\")",
+   "botones": [],
+   "cuerpo": "> **Si murieras hoy, ¿sabes con seguridad que estarías con Dios?**",
+   "opciones": [
+    {
+     "etiqueta": "**\"Sí, estoy seguro.\"**",
+     "destino": null,
+     "respuesta": "¡Qué bien! Mira si tu seguridad se apoya en lo mismo que dice la Biblia."
+    },
+    {
+     "etiqueta": "**\"Espero que sí, si he hecho suficiente.\"**",
+     "destino": null,
+     "respuesta": "Es la respuesta más común. Pero ¿cuánto es 'suficiente'? ¿Quién lo sabe? Vamos a ver qué dice Dios."
+    },
+    {
+     "etiqueta": "**\"No lo sé. Nadie puede saberlo.\"**",
+     "destino": null,
+     "respuesta": "Muchos lo piensan. Pero la Biblia dice algo sorprendente sobre esto. Te lo mostramos."
+    },
+    {
+     "etiqueta": "**\"Me da miedo pensarlo.\"**",
+     "destino": null,
+     "respuesta": "Gracias por tu sinceridad. Dios no quiere que vivas con ese miedo. Sigue leyendo."
+    }
+   ],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "las 4 opciones → respuesta → K2"
+  },
+  "K2": {
+   "codigo": "K2",
+   "titulo": "Las reglas del juego",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Empezar",
+     "destino": "K3"
+    }
+   ],
+   "cuerpo": "A partir de aquí, cada idea va acompañada de **un versículo completo** de la Biblia y un botón **\"Leer en contexto\"** que te lleva al capítulo entero.\n\n¿Por qué? Porque no queremos que creas lo que **nosotros** decimos. Queremos que veas lo que dice **Dios**.\n\nHay un ejemplo en la Biblia. Cuando el apóstol Pablo predicó en la ciudad de Berea, los que lo escuchaban **no se lo creyeron sin más**: \"recibieron la palabra con toda solicitud, **escudriñando cada día las Escrituras para ver si estas cosas eran así**\" *(Hechos 17:11)*. Y la Biblia los llama \"**más nobles**\" por hacerlo.\n\n**Sé como los de Berea.** Incluso con esta página.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Empezar → K3]"
+  },
+  "K3": {
+   "codigo": "K3",
+   "titulo": "Un regalo no se gana",
+   "tipo": "texto (escalera de versículos) y desplegable",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "K4"
+    }
+   ],
+   "cuerpo": "¿Cómo nos salvamos? Lee despacio:\n\n> \"Porque por gracia sois salvos por medio de la fe; y esto no de vosotros, pues es **don de Dios**; **no por obras**, para que nadie se gloríe.\" *(Efesios 2:8-9)*\n\n> \"Nos salvó, **no por obras de justicia que nosotros hubiéramos hecho**, sino por su misericordia.\" *(Tito 3:5)*\n\n> \"Siendo justificados **gratuitamente** por su gracia, mediante la redención que es en Cristo Jesús.\" *(Romanos 3:24)*\n\n**Gracia** significa **regalo inmerecido**. Si la salvación dependiera de lo que hago, nunca sabría si he hecho lo suficiente. Pero si es un regalo, solo puedo hacer una cosa: **recibirlo**.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [
+    {
+     "titulo": "\"Entonces, ¿las buenas obras no importan?\"",
+     "cuerpo": "¡Claro que importan! Pero son el **fruto**, no la **raíz**. El versículo siguiente lo dice: \"somos hechura suya, creados en Cristo Jesús **para buenas obras**\" *(Efesios 2:10)*. No hacemos el bien **para** que Dios nos salve, sino **porque** ya nos salvó. Como un hijo que ayuda en casa porque es hijo, no para que lo adopten."
+    }
+   ],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → K4] · [Leer en contexto] en cada versículo"
+  },
+  "K4": {
+   "codigo": "K4",
+   "titulo": "Pagado del todo",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "K5"
+    }
+   ],
+   "cuerpo": "En la cruz, antes de morir, Jesús dijo una sola palabra en griego: ***tetélestai***, \"**Consumado es**\" *(Juan 19:30)*. Significa **terminado, cumplido del todo**: no queda nada por hacer.\n\nLa carta a los Hebreos insiste en que ese sacrificio fue **único y suficiente**:\n\n> \"Somos santificados mediante la ofrenda del cuerpo de Jesucristo hecha **una vez para siempre**.\" *(Hebreos 10:10)*\n> \"Con **una sola ofrenda** hizo **perfectos para siempre** a los santificados.\" *(Hebreos 10:14)*\n\nPor eso Pablo pudo escribir: \"**Ninguna condenación hay** para los que están en Cristo Jesús\" *(Romanos 8:1)*. Y Jesús pudo decirle al ladrón arrepentido: \"**Hoy** estarás conmigo en el paraíso\" *(Lucas 23:43)*.\n\nUna pregunta para pensar: **si la deuda quedó pagada del todo, ¿qué queda por pagar?**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → K5] · [Leer en contexto]"
+  },
+  "K5": {
+   "codigo": "K5",
+   "titulo": "No necesitas intermediarios",
+   "tipo": "texto y desplegable",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "K6"
+    }
+   ],
+   "cuerpo": "> \"Hay **un solo Dios**, y **un solo mediador** entre Dios y los hombres, **Jesucristo hombre**.\" *(1 Timoteo 2:5)*\n\nJesús no es un juez lejano al que hay que acercarse a través de otros. Él mismo te invita:\n\n> \"Acerquémonos, pues, **confiadamente** al trono de la gracia, para alcanzar misericordia y hallar gracia para el oportuno socorro.\" *(Hebreos 4:16)*\n\nY si alguna vez te sientes acusado, ya tienes quien te defienda: \"**abogado tenemos para con el Padre, a Jesucristo el justo**\" *(1 Juan 2:1)*.\n\nJesús, que dio la vida por ti, **es la persona más dispuesta del universo a escucharte**. Puedes hablarle hoy, con tus palabras, **directamente**.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [
+    {
+     "titulo": "\"Pero yo solo le pido a la Virgen o a un santo que interceda, como le pido a un amigo que rece por mí.\"",
+     "cuerpo": "Es una distinción que vale la pena tomar en serio. Pedir a otros **creyentes vivos** que oren por nosotros es bíblico: \"orad unos por otros\" *(Santiago 5:16)*. Pero en la Biblia **no hay ningún ejemplo ni ninguna instrucción** de orar a un creyente que ya murió. Y, sobre todo, ¿por qué ir a otro, si **Jesús mismo** te abre la puerta y te dice \"venid a mí\" *(Mateo 11:28)*?"
+    }
+   ],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → K6] · [Leer en contexto]"
+  },
+  "K6": {
+   "codigo": "K6",
+   "titulo": "Lo que María nos pide",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "K7"
+    }
+   ],
+   "cuerpo": "Los cristianos evangélicos también **honran a María**. Fue elegida por Dios, creyó cuando nadie habría creído y estuvo al pie de la cruz. Ella misma dijo: \"Me dirán **bienaventurada** todas las generaciones\" *(Lucas 1:48)*. Y es verdad.\n\nPero fíjate en lo que María dice y hace en los evangelios:\n- Llama a Dios \"**mi Salvador**\" *(Lucas 1:47)*: ella también necesitaba ser salvada.\n- Sus últimas palabras en los evangelios son: \"**Haced todo lo que os dijere**\", señalando a Jesús *(Juan 2:5)*.\n\nY cuando una mujer quiso alabar a la madre de Jesús, él respondió: \"**Antes** bienaventurados los que oyen la palabra de Dios, y la guardan\" *(Lucas 11:27-28)*.\n\nLa mejor manera de honrar a María es **hacer lo que ella pidió**: mirar a su Hijo.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → K7] · [Leer en contexto]"
+  },
+  "K7": {
+   "codigo": "K7",
+   "titulo": "¿Quiénes son los santos?",
+   "tipo": "texto y desplegable",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "K8"
+    }
+   ],
+   "cuerpo": "En la Biblia, \"santos\" no es un título reservado a unos pocos canonizados. Es el nombre de **todos los creyentes**. Pablo escribe \"a todos los que estáis en Roma, amados de Dios, **llamados a ser santos**\" *(Romanos 1:7)*, y a la iglesia de Corinto, con todos sus problemas, la llama \"**santificados en Cristo Jesús**\" *(1 Corintios 1:2)*.\n\nSi crees en Cristo, **tú también eres santo**: apartado para Dios, no por tus méritos, sino por los de Jesús.\n\nY los mejores creyentes de la Biblia **rechazaron** cualquier honor religioso:\n- Cuando Cornelio se postró ante Pedro, este lo levantó: \"Levántate, pues **yo mismo también soy hombre**\" *(Hechos 10:25-26)*.\n- Cuando Juan se postró ante un ángel, el ángel le dijo: \"Mira, **no lo hagas**; yo soy consiervo tuyo… **Adora a Dios**\" *(Apocalipsis 19:10)*.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [
+    {
+     "titulo": "\"Nosotros no adoramos a los santos: los veneramos.\"",
+     "cuerpo": "Es cierto que la doctrina católica distingue entre adorar y venerar, y queremos ser justos con eso. Pero fíjate: Pedro y el ángel no rechazaron una \"adoración\" en sentido estricto. Rechazaron **un gesto de honor religioso** hacia ellos. Si ellos no lo aceptaron, quizá valga la pena preguntarse si **ellos** lo querrían hoy."
+    }
+   ],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → K8] · [Leer en contexto]"
+  },
+  "K8": {
+   "codigo": "K8",
+   "titulo": "¿Con qué medimos todo?",
+   "tipo": "texto y desplegables",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "K9"
+    }
+   ],
+   "cuerpo": "> \"Toda la Escritura es inspirada por Dios, y útil para enseñar, para redargüir, para corregir, para instruir en justicia, a fin de que el hombre de Dios sea perfecto, **enteramente preparado** para toda buena obra.\" *(2 Timoteo 3:16-17)*\n\nLa Biblia es la **única** fuente que todos los cristianos reconocemos como Palabra de Dios. Por eso es la brújula para medir cualquier enseñanza, también la nuestra.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [
+    {
+     "titulo": "\"Pero la Biblia hay que leerla con la Tradición de la Iglesia.\"",
+     "cuerpo": "Leer con humildad, aprendiendo de los que nos precedieron, es sabio. Pero Jesús puso un límite claro: cuando una tradición religiosa contradecía la Palabra de Dios, la corrigió. \"Invalidando la palabra de Dios **con vuestra tradición**\" *(Marcos 7:13)*. La pregunta no es si hay tradición, sino **quién tiene la última palabra**."
+    },
+    {
+     "titulo": "Las imágenes",
+     "cuerpo": "\"No te harás imagen, ni ninguna semejanza de lo que esté arriba en el cielo… **No te inclinarás a ellas, ni las honrarás**.\" *(Éxodo 20:4-5)*\nTe dejamos el texto. Léelo en contexto y saca tus propias conclusiones."
+    }
+   ],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → K9] · [Leer en contexto]"
+  },
+  "K9": {
+   "codigo": "K9",
+   "titulo": "Dios quiere que lo sepas",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "K10"
+    }
+   ],
+   "cuerpo": "¿Recuerdas la pregunta del principio? Mira lo que escribió el apóstol Juan:\n\n> \"Estas cosas os he escrito a vosotros que creéis en el nombre del Hijo de Dios, **para que sepáis que tenéis vida eterna**.\" *(1 Juan 5:13)*\n\nNo \"para que **esperéis**\". **Para que sepáis.**\n\nY Jesús: \"El que oye mi palabra, y cree al que me envió, **tiene** vida eterna\" *(Juan 5:24)*. No dice \"tendrá\": dice \"**tiene**\".\n\nNo es orgullo estar seguro. **El orgullo sería pensar que tus obras pueden añadir algo a lo que Jesús ya hizo.** La seguridad no está en ti, sino en Él.\n\n**Puedes cambiar el miedo por descanso.** \"Venid a mí todos los que estáis trabajados y cargados, y yo os haré **descansar**\" *(Mateo 11:28)*.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → K10] · [Leer en contexto]"
+  },
+  "K10": {
+   "codigo": "K10",
+   "titulo": "Volvamos a lo esencial",
+   "tipo": "selector",
+   "botones": [
+    {
+     "etiqueta": "Sí, ya lo creo: ir a \"Dios hecho hombre\"",
+     "destino": "J5"
+    },
+    {
+     "etiqueta": "Quiero repasar las pruebas igualmente",
+     "destino": "J0"
+    }
+   ],
+   "cuerpo": "Tú ya crees que Jesús es Dios y que resucitó. No necesitas que te convenzamos de eso.\n\nLo que te proponemos ahora es mirar **la cruz** con ojos nuevos: no como un sacrificio que hay que completar con nuestros esfuerzos, sino como **un regalo terminado**. Y mirar a Jesús no como alguien a quien hay que acercarse con miedo y a través de otros, sino como el **Padre que corre** a abrazarte.\n\n**¿Por dónde quieres seguir?**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Sí, ya lo creo: ir a \"Dios hecho hombre\" → J5] · [Quiero repasar las pruebas igualmente → J0]"
+  },
+  "F0": {
+   "codigo": "F0",
+   "titulo": "Gracias por querer compartir lo más valioso que tienes",
+   "tipo": "texto y menú",
+   "botones": [
+    {
+     "etiqueta": "Recorrer las rutas como visitante",
+     "destino": "inicio"
+    }
+   ],
+   "cuerpo": "Hablar de Jesús a alguien que no cree da miedo: a no saber qué decir, a discutir, a perder una amistad. Es normal.\n\nLa Biblia no te pide ganar debates. Te pide esto:\n\n> \"Estad siempre preparados para presentar defensa… ante todo el que os demande razón de la esperanza que hay en vosotros; **con mansedumbre y reverencia**.\" *(1 Pedro 3:15)*\n\nPreparación **y** mansedumbre. Este espacio quiere ayudarte con las dos.\n\n**Elige por dónde empezar:**\n1. Seis principios para conversar\n2. Primero, entender: ¿desde dónde parte?\n3. Preguntas que abren puertas\n4. Los argumentos en una frase\n5. Lo que nunca debes decir\n6. Cómo hablar de pecado, diablo e infierno\n7. Cuando no sabes la respuesta\n8. Cómo compartir esta página",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "los 8 módulos (F1-F8) · [Recorrer las rutas como visitante → inicio]"
+  },
+  "F1": {
+   "codigo": "F1",
+   "titulo": "Seis principios para conversar",
+   "tipo": "6 tarjetas",
+   "botones": [
+    {
+     "etiqueta": "Siguiente módulo",
+     "destino": "F2"
+    }
+   ],
+   "cuerpo": "**1 · Relación antes que enlace.**\nUn enlace enviado a un desconocido es spam. Enviado a un amigo, después de una buena conversación, es un regalo. Esta página **complementa** la conversación; no la sustituye.\n\n**2 · Escucha más de lo que hablas.**\n\"Todo hombre sea **pronto para oír, tardo para hablar**, tardo para airarse\" *(Santiago 1:19)*. En los videos que estudiamos, la conversación se rompía casi siempre por lo mismo: **interrumpir y no escuchar**.\n\n**3 · Pregunta antes de afirmar.**\nUna buena pregunta hace pensar más que diez argumentos. Y la conclusión que alguien saca **por sí mismo** la defiende como suya.\n\n**4 · Concede lo que es verdad.**\n\"Tienes razón: muchos cristianos han sido hipócritas.\" \"Sí, el sufrimiento es una pregunta muy difícil.\" Conceder **no** debilita tu posición: te hace **creíble**.\n\n**5 · Gana a la persona, no la discusión.**\nPuedes ganar un debate y perder un amigo. \"El siervo del Señor no debe ser contencioso, sino **amable para con todos**\" *(2 Timoteo 2:24)*. Separa siempre a la persona de la idea: **tu amigo no es tu enemigo**.\n\n**6 · Ora y confía.**\nNo eres tú quien convierte a nadie. \"Yo planté, Apolos regó; pero **el crecimiento lo ha dado Dios**\" *(1 Corintios 3:6)*. Tu tarea es sembrar con amor. El resultado es de Dios.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Volver al menú] · [Siguiente módulo → F2]"
+  },
+  "F2": {
+   "codigo": "F2",
+   "titulo": "Antes de responder, pregunta por qué",
+   "tipo": "tabla interactiva (cada perfil enlaza a su ruta)",
+   "botones": [
+    {
+     "etiqueta": "Siguiente",
+     "destino": "F3"
+    }
+   ],
+   "cuerpo": "La pregunta más útil no es \"¿crees en Dios?\", sino \"**¿por qué no crees?**\" o \"**¿qué te alejó?**\". Muchas veces la respuesta no es un argumento, sino **una historia**.\n\n| Si tu amigo dice… | Probablemente es… | Lo que necesita primero | Ruta |\n|---|---|---|---|\n| \"No hay evidencia\" | Ateo racionalista | Rigor, respeto y buenas razones | A1 |\n| \"Si Dios existe, ¿por qué permitió…?\" o \"La Iglesia me hizo daño\" | Ateo herido | **Ser escuchado.** Compasión antes que argumentos | A2 |\n| \"No sé, no se puede saber\" | Agnóstico | Un motivo para buscar | B |\n| \"Creo en Dios, pero no en las religiones\" | Dios sin religión | Ver que Jesús no es una religión, sino una Persona | C |\n| \"Creo en la energía, en el universo\" | Espiritual sin Dios personal | Pasar de \"algo\" a \"Alguien\" | C2 |\n| \"Soy musulmán / judío / budista…\" | Otra religión | Respeto profundo y la pregunta sobre Jesús | D |\n| \"Soy católico\" | Católico | Lo que compartimos, y la Biblia en la mano | E |\n\n**Un consejo:** si alguien está **enfadado** con Dios, no está siendo \"irracional\": quizá esté **herido**. No le respondas con un silogismo. Pregúntale qué pasó.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Volver al menú] · [Siguiente → F3]"
+  },
+  "F3": {
+   "codigo": "F3",
+   "titulo": "Diez preguntas para conversar",
+   "tipo": "lista de tarjetas copiables",
+   "botones": [
+    {
+     "etiqueta": "Siguiente",
+     "destino": "F4"
+    }
+   ],
+   "cuerpo": "Úsalas con curiosidad sincera, no como trampas.\n\n1. \"¿Qué entiendes tú por 'Dios'?\" *(A menudo rechazan una caricatura.)*\n2. \"¿Siempre pensaste así, o algo te hizo cambiar?\"\n3. \"¿Qué tendría que pasar para que consideraras que Dios existe?\"\n4. \"¿Podrías estar equivocado? Yo también podría.\" *(Humildad compartida.)*\n5. \"¿Por qué crees que existe algo en lugar de nada?\"\n6. \"¿Hay cosas que están mal siempre, en cualquier cultura? ¿De dónde sale ese 'mal'?\"\n7. \"¿Has leído alguna vez un evangelio entero? ¿Qué te pareció Jesús?\"\n8. \"Si Jesús hubiera resucitado de verdad, ¿cambiaría algo para ti?\"\n9. \"Si descubrieras que Dios existe, ¿te alegraría o te preocuparía?\" *(Solo si hay confianza.)*\n10. \"¿Quieres que lo investiguemos juntos? Te propongo leer Marcos, un capítulo al día.\"",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Volver al menú] · [Siguiente → F4]"
+  },
+  "F4": {
+   "codigo": "F4",
+   "titulo": "Tu chuleta",
+   "tipo": "tarjetas con enlace a la pantalla completa de cada ruta",
+   "botones": [
+    {
+     "etiqueta": "Siguiente",
+     "destino": "F5"
+    }
+   ],
+   "cuerpo": "| Argumento | En una frase | Dónde está completo |\n|---|---|---|\n| **Origen del universo** | Lo que empieza a existir tiene causa; el universo empezó; su causa está fuera del espacio y el tiempo | A2 (ruta A1), B3 |\n| **Ajuste fino** | Las constantes del universo están ajustadas para la vida: necesidad, azar o diseño | A3, B3d |\n| **La razón** | Si la mente es solo un producto ciego, ¿por qué fiarse de ella? | A4 |\n| **La moral** | Si hay un mal objetivo, hay un bien por encima de nosotros. **Primero concede: un ateo puede ser buena persona** | A5, B3e |\n| **El deseo** | Tenemos una sed que nada en este mundo llena | B4b |\n| **Jesús existió** | Tácito, Josefo y Plinio, y el consenso de los historiadores | J1 |\n| **Quién era** | Mito, leyenda, mentiroso, loco o Señor | J3 |\n| **La resurrección** | Cuatro hechos que solo explica una teoría | J4 |\n| **La cruz** | El juez que baja del estrado y paga tu multa | J7 |\n| **La gracia** | Todas las religiones suben escaleras; en Cristo, Dios baja | J5, R4 |\n\n**Importante:** ningún argumento \"demuestra\" a Dios como un teorema. Di \"apunta a\", \"es la mejor explicación\". Exagerar te quita credibilidad.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Volver al menú] · [Siguiente → F5]"
+  },
+  "F5": {
+   "codigo": "F5",
+   "titulo": "Datos que circulan… y son falsos o dudosos",
+   "tipo": "dos listas",
+   "botones": [
+    {
+     "etiqueta": "Siguiente",
+     "destino": "F6"
+    }
+   ],
+   "cuerpo": "Un solo dato falso basta para que un escéptico descarte **todo** lo demás. Evita estos:\n\n| ❌ No digas | ✅ Di mejor |\n|---|---|\n| \"Más de 5.000 testigos vieron a Jesús resucitado\" | **Más de 500**, a la vez *(1 Corintios 15:6)* |\n| \"El 95 % de los premios Nobel son creyentes\" | Muchos científicos han sido y son creyentes (Newton, Maxwell, Lemaître, Collins). Sin porcentajes inventados |\n| \"El 82 % de los jóvenes deja la fe por la ciencia\" | Sin cifra, salvo un estudio citado con su fuente |\n| \"Gödel demostró que Dios existe\" | Gödel formalizó una versión del argumento ontológico. No es una prueba aceptada |\n| \"Chesterton dijo que quien no cree en Dios cree en cualquier cosa\" | La frase no aparece en sus obras; es apócrifa |\n| \"Isaías predijo la crucifixión\" | Isaías 53 describe a un siervo **traspasado** que sufre por otros, siglos antes |\n| \"Los once apóstoles murieron mártires, está documentado\" | Estaban **dispuestos a morir**; las tradiciones mejor atestiguadas son las de Pedro, Pablo y Santiago |\n| \"Darwin se convirtió en su lecho de muerte\" | Es una leyenda que su propia familia desmintió |\n| \"Hay 365 'no temáis' en la Biblia, uno por día\" | No es cierto. Basta con decir que la Biblia repite muchas veces \"no temas\" |\n| \"Jesús dijo que todo ayuda a bien\" | Lo escribió **Pablo** *(Romanos 8:28)* |\n\n## Actitudes que cierran puertas\n\n- ❌ **Interrumpir** o hablar más alto.\n- ❌ **\"Tú no puedes opinar porque no lo has vivido.\"** Suena a desprecio.\n- ❌ **Profetizar sobre la vida del otro** (\"Dios me dice que tú…\"). Se percibe como manipulación.\n- ❌ **Sarcasmo**, aunque tengas razón.\n- ❌ **Amenazar con el infierno** para presionar.\n- ❌ **Atacar la religión o la iglesia del otro.** Refuerza su identidad y cierra la conversación.\n- ❌ **Dar una respuesta evasiva** a una pregunta sincera (\"eso no se pregunta\", \"ya lo entenderás\"). Un ateo de uno de los debates contó que, a los 8 años, preguntó \"¿quién creó a Dios?\", le contestaron \"lo entenderás mañana\", y eso lo empujó a buscar respuestas fuera de la fe.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Volver al menú] · [Siguiente → F6]"
+  },
+  "F6": {
+   "codigo": "F6",
+   "titulo": "Sin asustar, sin esconder",
+   "tipo": "5 tarjetas",
+   "botones": [
+    {
+     "etiqueta": "Siguiente",
+     "destino": "F7"
+    }
+   ],
+   "cuerpo": "Son temas que Jesús no evitó. Tú tampoco debes evitarlos. Pero hay que tratarlos **como él**.\n\n**1 · La mala noticia, solo para dar la buena.**\nNunca hables del pecado o del infierno **sin hablar en seguida de la cruz**.\n\n**2 · Sin morbo.**\nEl infierno no es una película de terror. Es \"una eternidad sin Dios: sin amor, sin bondad, sin belleza\", y Dios **respeta** a quien la elige.\n\n**3 · El diablo es real, pero está derrotado.**\nNi lo niegues ni le tengas miedo. Es una **criatura**, no un \"dios del mal\", y **perdió en la cruz** *(Colosenses 2:15)*.\n\n**4 · Di \"nosotros\", no \"tú\".**\n\"Todos hemos fallado. Yo también.\" Así hablas desde el mismo suelo que el otro, no desde arriba.\n\n**5 · Nunca culpa sin salida.**\nJunto a la palabra \"pecado\" va siempre la palabra \"**perdón**\". \"No tengo perdón\" es una mentira, y conviene decirlo.\n\n**Prueba de control:** si la persona termina la conversación con **miedo pero sin esperanza**, algo salió mal.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Volver al menú] · [Siguiente → F7]"
+  },
+  "F7": {
+   "codigo": "F7",
+   "titulo": "\"No lo sé\" también es una buena respuesta",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Siguiente",
+     "destino": "F8"
+    }
+   ],
+   "cuerpo": "No tienes que saberlo todo. Nadie lo sabe.\n\nCuando no sepas qué responder, di algo así:\n> \"Buena pregunta. **No lo sé.** Déjame investigarlo y te cuento. ¿Lo miramos juntos?\"\n\nEsto hace tres cosas: muestra **honestidad**, toma en serio al otro y **abre otra conversación**.\n\nY luego **cumple**: busca la respuesta. El panel \"**Pero ¿y…?**\" de esta web tiene unas 45 objeciones con su respuesta corta.\n\nRecuerda también lo que dijo un creyente en uno de los videos: \"**La fe no quita el miedo.**\" Ser cristiano no es tener todas las respuestas ni no sentir nunca miedo, sino **confiar en Alguien** que sí tiene las respuestas.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Volver al menú] · [Siguiente → F8]"
+  },
+  "F8": {
+   "codigo": "F8",
+   "titulo": "El mejor momento para enviar el enlace",
+   "tipo": "texto, con un mensaje copiable y un botón [Copiar el enlace]",
+   "botones": [],
+   "cuerpo": "**Después** de una conversación, no **en lugar** de ella. Cuando tu amigo haya planteado una pregunta o una duda real.\n\n**Un mensaje que puedes adaptar:**\n> \"Oye, me quedé pensando en lo que hablamos. Encontré una página que plantea estas preguntas con respeto, sin presionar. Tarda unos 15 minutos. No tienes que estar de acuerdo, pero me encantaría saber qué te parece. [enlace]\"\n\n**Después:**\n- **Pregúntale** qué le pareció, sin interrogarlo.\n- Si eligió \"**quiero investigar**\", ofrécete a leer Marcos o Juan con él.\n- Si eligió \"**aún no**\", respétalo. Sigue siendo su amigo, **igual que antes**.\n- Si eligió \"**quiero seguir a Jesús**\", acompáñalo: oren juntos, invítalo a tu iglesia y lean la Biblia juntos.\n- Y, en todos los casos, **sigue orando por él**.\n\n> \"Sea vuestra palabra siempre **con gracia**, sazonada con sal, para que sepáis cómo debéis responder a cada uno.\" *(Colosenses 4:6)*\n\n**Te deseamos el cielo. A ti y a los tuyos.** 🕊",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Volver al menú]"
+  },
+  "J0": {
+   "codigo": "J0",
+   "titulo": "La pregunta que lo cambia todo",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Vamos",
+     "destino": "J1"
+    }
+   ],
+   "cuerpo": "Hasta ahora hemos hablado de si existe *algo* o *alguien* detrás del universo.\n\nPero hay una pregunta más concreta, y es la que más ha dividido la historia: **¿quién fue Jesús de Nazaret?**\n\nNo te pedimos que creas nada. Te pedimos que mires los datos como lo haría un buen detective. Y que al final decidas tú.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Vamos → J1]"
+  },
+  "J1": {
+   "codigo": "J1",
+   "titulo": "Primero, lo básico",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "J2"
+    }
+   ],
+   "cuerpo": "Hoy prácticamente ningún historiador serio, sea creyente, agnóstico o ateo, duda de que Jesús existió.\n\nLo mencionan autores **no cristianos** del siglo I y principios del II:\n- **Tácito**, historiador romano: Cristo fue ejecutado por Poncio Pilato en tiempos de Tiberio.\n- **Flavio Josefo**, historiador judío: habla de \"Santiago, el hermano de Jesús, llamado Cristo\".\n- **Plinio el Joven**, gobernador romano: los cristianos \"cantan himnos a Cristo como a un dios\".\n\nIncluso el especialista agnóstico **Bart Ehrman** escribió un libro entero para defender que Jesús existió.\n\nLa pregunta no es *si* existió. Es **quién era**.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [
+    {
+     "titulo": "¿Y no se cambiaron los textos con los siglos?",
+     "cuerpo": "Es una pregunta razonable. Del Nuevo Testamento se conservan **más de 5.000 manuscritos griegos**, muchos más que de cualquier otra obra antigua: de los *Anales* de Tácito, por ejemplo, quedan muy pocas copias medievales. Algunos fragmentos son muy tempranos; el papiro P52, con unas líneas de Juan 18, suele fecharse en el siglo II. Comparar miles de copias permite reconstruir el texto con mucha seguridad. La mayoría de las diferencias son de ortografía o de orden de palabras, y los especialistas coinciden en que ninguna cambia una creencia central."
+    }
+   ],
+   "fuentes": [
+    "**Fuentes:** Tácito, *Anales* 15.44 (c. 116 d. C.). Josefo, *Antigüedades judías* 20.200 (c. 93 d. C.); el otro pasaje, 18.63-64, tiene añadidos cristianos posteriores, por eso aquí solo se cita el de Santiago. Plinio el Joven, *Cartas* 10.96 (c. 112 d. C.). B. Ehrman, *Did Jesus Exist?* (2012). Manuscritos: catálogo oficial del Instituto de Investigación Textual del Nuevo Testamento (INTF, Münster), *Kurzgefasste Liste*; B. Metzger y B. Ehrman, *The Text of the New Testament* (4.ª ed., 2005)."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → J2] · [📚 Fuentes]"
+  },
+  "J2": {
+   "codigo": "J2",
+   "titulo": "No dijo \"yo os enseño el camino\". Dijo \"yo soy el camino\"",
+   "tipo": "texto (4 tarjetas que se voltean)",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "J3"
+    }
+   ],
+   "cuerpo": "Buda dijo: \"busca la iluminación\". Mahoma dijo: \"soy el profeta\". Moisés dijo: \"esto dice el Señor\".\n\nJesús dijo cosas que **nadie más** se atrevió a decir:\n\n🃏 **Perdonó pecados en nombre propio.** Los que lo oyeron protestaron: \"¿Quién puede perdonar pecados, sino solo Dios?\" *(Marcos 2:7)*\n\n🃏 **Usó el nombre de Dios para sí mismo:** \"Antes que Abraham fuese, **yo soy**.\" Quisieron apedrearlo. *(Juan 8:58)*\n\n🃏 **Ante el tribunal** se identificó con la figura divina de Daniel 7, la que viene \"en las nubes del cielo\". Lo condenaron por blasfemia. *(Marcos 14:61-64)*\n\n🃏 **Aceptó adoración.** Tomás le dijo: \"¡Señor mío, y Dios mío!\" Y Jesús no lo corrigió. *(Juan 20:28)*",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [
+    "**Fuentes:** Marcos es, según la mayoría de especialistas, el evangelio más antiguo (c. 65-70 d. C.), y ya presenta estas afirmaciones. Daniel 7:13-14."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → J3] · [📚 Fuentes]"
+  },
+  "J3": {
+   "codigo": "J3",
+   "titulo": "Alguien que dice esas cosas solo puede ser una de estas cinco",
+   "tipo": "selector",
+   "botones": [
+    {
+     "etiqueta": "Seguir",
+     "destino": "J4"
+    }
+   ],
+   "cuerpo": "C. S. Lewis, profesor en Oxford y ateo durante años, planteó un dilema que sigue en pie. Si Jesús dijo ser Dios, solo caben unas pocas opciones.\n\n**¿Cuál te parece más razonable?** Pulsa una. Puedes probar todas.",
+   "opciones": [
+    {
+     "etiqueta": "**Un mito:** nunca existió así",
+     "destino": "J3a",
+     "respuesta": null
+    },
+    {
+     "etiqueta": "**Una leyenda:** existió, pero sus seguidores exageraron después",
+     "destino": "J3b",
+     "respuesta": null
+    },
+    {
+     "etiqueta": "**Un mentiroso:** sabía que no era Dios",
+     "destino": "J3c",
+     "respuesta": null
+    },
+    {
+     "etiqueta": "**Un loco:** creía sinceramente ser Dios, pero no lo era",
+     "destino": "J3d",
+     "respuesta": null
+    },
+    {
+     "etiqueta": "**El Señor:** era quien decía ser",
+     "destino": "J3e",
+     "respuesta": null
+    }
+   ],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [
+    "**Fuente:** C. S. Lewis, *Mero cristianismo* (1952), libro II, cap. 3. Las opciones \"mito\" y \"leyenda\" se añadieron después para responder a objeciones modernas."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "las 5 opciones (cada una lleva a su respuesta y vuelve aquí). Cuando el visitante ha visto al menos una: [Seguir → J4]"
+  },
+  "J3a": {
+   "codigo": "J3a",
+   "titulo": "Un mito",
+   "tipo": "respuesta del selector",
+   "botones": [
+    {
+     "etiqueta": "Probar otra opción",
+     "destino": "J3"
+    }
+   ],
+   "cuerpo": "Es la opción que **menos** defienden los historiadores. Ya viste por qué: Tácito, Josefo y Plinio hablan de él, y Pablo conoció personalmente a Pedro y a Santiago, el hermano de Jesús *(Gálatas 1:18-19)*.\n\nLas \"copias\" de mitos paganos (Horus, Mitra…) se basan en paralelos que, en general, no resisten una lectura de las fuentes originales.\n\n**Esta puerta parece cerrada.**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Probar otra opción → J3]"
+  },
+  "J3b": {
+   "codigo": "J3b",
+   "titulo": "Una leyenda",
+   "tipo": "respuesta del selector",
+   "botones": [
+    {
+     "etiqueta": "Probar otra opción",
+     "destino": "J3"
+    }
+   ],
+   "cuerpo": "Las leyendas necesitan **tiempo**: varias generaciones, cuando ya no quedan testigos que las desmientan.\n\nPero la afirmación de que Jesús resucitó y es Señor aparece **muy pronto**. Pablo cita un credo que él mismo \"recibió\" y que la mayoría de especialistas, incluidos escépticos, sitúa a **pocos años** de la crucifixión. Además, menciona a testigos que \"viven aún\": cualquiera podía ir a preguntarles.\n\n**Para una leyenda, no hubo tiempo.**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [
+    "**Fuente:** 1 Corintios 15:3-8, carta escrita hacia el año 55 d. C. Sobre la datación temprana del credo: G. Lüdemann (crítico, no creyente) y B. Ehrman, entre otros."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Probar otra opción → J3] · [📚 Fuente]"
+  },
+  "J3c": {
+   "codigo": "J3c",
+   "titulo": "Un mentiroso",
+   "tipo": "respuesta del selector",
+   "botones": [
+    {
+     "etiqueta": "Probar otra opción",
+     "destino": "J3"
+    }
+   ],
+   "cuerpo": "Un mentiroso miente **para ganar algo**: dinero, poder, placer.\n\nJesús no ganó nada. Vivió pobre, no buscó el poder (\"mi reino no es de este mundo\") y su \"premio\" fue la tortura y la cruz. Además, su enseñanza moral es de las más altas de la historia: \"ama a tu enemigo\", \"di la verdad\".\n\n¿Es creíble que el mayor maestro de la honestidad fuera el mayor mentiroso? ¿Y que sus discípulos dieran la vida por algo que sabían falso?\n\n**Cuesta mucho creerlo.**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Probar otra opción → J3]"
+  },
+  "J3d": {
+   "codigo": "J3d",
+   "titulo": "Un loco",
+   "tipo": "respuesta del selector",
+   "botones": [
+    {
+     "etiqueta": "Probar otra opción",
+     "destino": "J3"
+    }
+   ],
+   "cuerpo": "Hay gente que cree ser Dios. Suele notarse: incoherencia, aislamiento, delirios de grandeza sin rumbo.\n\nLee unas páginas de los evangelios. Jesús responde con agudeza a quienes le tienden trampas, cuenta historias que siguen enseñando dos mil años después, trata con ternura a niños, enfermos y marginados, y mantiene la calma ante un tribunal que lo condena a muerte.\n\n¿Te parece la mente de un desequilibrado?\n\n**No encaja con lo que leemos.**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Probar otra opción → J3]"
+  },
+  "J3e": {
+   "codigo": "J3e",
+   "titulo": "El Señor",
+   "tipo": "respuesta del selector",
+   "botones": [
+    {
+     "etiqueta": "Probar otra opción",
+     "destino": "J3"
+    },
+    {
+     "etiqueta": "Seguir",
+     "destino": "J4"
+    }
+   ],
+   "cuerpo": "Si las otras puertas no convencen, queda esta: **era quien decía ser**.\n\nLewis lo dijo así: no nos dejó la opción cómoda de llamarlo simplemente \"un gran maestro moral\". Un hombre que dice lo que él dijo no es un buen maestro: o es otra cosa, o es Dios.\n\nPero un dilema no basta. **Hace falta una prueba.** Jesús mismo puso una sobre la mesa: dijo que resucitaría.\n\nVamos a investigarla.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Probar otra opción → J3] · [Seguir → J4]"
+  },
+  "J4": {
+   "codigo": "J4",
+   "titulo": "El detective de la resurrección",
+   "tipo": "interactivo, en dos fases",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "J5"
+    }
+   ],
+   "cuerpo": "## Fase 1: los hechos\n\nEstos cuatro hechos los acepta **la mayoría de los historiadores** que estudian el tema, incluidos muchos que no son creyentes:\n\n**🅰 Jesús murió crucificado.** Lo cuentan fuentes cristianas y no cristianas. Un historiador escéptico, J. D. Crossan, dijo que es tan seguro \"como cualquier cosa histórica puede serlo\".\n\n**🅱 La tumba apareció vacía.** Incluso sus enemigos lo daban por hecho: decían que \"los discípulos robaron el cuerpo\". Además, las primeras testigos fueron **mujeres**, cuyo testimonio valía poco en esa cultura. Nadie inventaría ese detalle.\n\n**🅲 Muchos aseguraron haberlo visto vivo.** Individuos y grupos, en distintos lugares. Incluso historiadores críticos admiten que **tuvieron esas experiencias**.\n\n**🅳 Enemigos y escépticos cambiaron de golpe.** Pablo **perseguía** a los cristianos. Santiago, el hermano de Jesús, **no creía** en él. Los dos pasaron a ser líderes cristianos y murieron por esa fe.\n\n## Fase 2: las teorías\n\n**Pregunta final de J4 (texto):**\n> Si Dios existe, ¿por qué no podría resucitar a alguien? Y si Jesús resucitó, **su afirmación de ser Dios queda respaldada por el propio Dios.**\n\n- 1 Corintios 15:3-8; Mateo 28:11-15 (la acusación de robo); Juan 7:5 y Marcos 3:21 (la incredulidad de la familia); Gálatas 1:13-14; Josefo, *Antigüedades* 20.200 (muerte de Santiago, año 62).\n- J. D. Crossan, *Jesús: una biografía revolucionaria* (1994).\n- G. Lüdemann, *What Really Happened to Jesus* (1995), donde un crítico reconoce las experiencias de los discípulos.\n- W. D. Edwards et al., \"On the Physical Death of Jesus Christ\", *JAMA* 255 (1986).\n- Método de los \"hechos mínimos\": G. Habermas y M. Licona, *The Case for the Resurrection of Jesus* (2004).",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [
+    "**Fuentes:**"
+   ],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [
+    {
+     "titulo": "🔍 \"Alucinaciones\"",
+     "marcas": "✖ 🅱 y ✖ 🅳",
+     "cuerpo": "Las alucinaciones no vacían tumbas. Tampoco las tienen grupos enteros a la vez, ni el enemigo que no quería ver nada (Pablo)."
+    },
+    {
+     "titulo": "🔍 \"Robaron el cuerpo\"",
+     "marcas": "✖ 🅲 y ✖ 🅳",
+     "cuerpo": "Explicaría la tumba vacía, pero no las apariciones. Y nadie da la vida por una mentira que **él mismo** inventó."
+    },
+    {
+     "titulo": "🔍 \"Fueron a la tumba equivocada\"",
+     "marcas": "✖ 🅲 y ✖ 🅳",
+     "cuerpo": "Bastaba con que las autoridades señalaran la tumba correcta y mostraran el cuerpo. No lo hicieron."
+    },
+    {
+     "titulo": "🔍 \"No murió; se desmayó\"",
+     "marcas": "✖ 🅰 y ✖ 🅲",
+     "cuerpo": "Los soldados romanos eran expertos en matar. Un estudio médico concluyó que la muerte fue segura. Y un hombre medio muerto, tras la tortura, no convence a nadie de que ha vencido a la muerte."
+    },
+    {
+     "titulo": "🔍 \"Es una leyenda posterior\"",
+     "marcas": "✖ 🅲 y ✖ 🅳",
+     "cuerpo": "Los testimonios son tempranos (ver J3b) y vinculan las apariciones con personas concretas y conocidas."
+    },
+    {
+     "titulo": "✅ \"Resucitó de verdad\"",
+     "marcas": "🅰 🅱 🅲 🅳",
+     "cuerpo": "Es la única explicación que da cuenta de los cuatro hechos. Solo la descarta quien ya decidió de antemano que los milagros son imposibles."
+    }
+   ],
+   "botones_txt": "[Continuar → J5] · [📚 Fuentes]"
+  },
+  "J5": {
+   "codigo": "J5",
+   "titulo": "No mandó un mensajero. Vino Él",
+   "tipo": "texto (2 pantallas)",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "J5b"
+    },
+    {
+     "etiqueta": "Continuar",
+     "destino": "J6"
+    }
+   ],
+   "cuerpo": "Todas las religiones son, de algún modo, **escaleras**: el ser humano intenta subir hasta Dios con esfuerzo, rituales o méritos.\n\nEl cristianismo dice algo al revés: **Dios bajó.**\n\n> \"En el principio era el Verbo, y el Verbo era con Dios, y el Verbo era Dios… Y aquel Verbo fue hecho carne, y habitó entre nosotros.\" *(Juan 1:1, 14)*\n\nEl que sostiene las galaxias aprendió a caminar, tuvo hambre, lloró ante la tumba de un amigo.\n\nSi quieres saber cómo es Dios, no hace falta imaginarlo. **Mira a Jesús.** \"El que me ha visto a mí, ha visto al Padre\" *(Juan 14:9)*.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → J5b] / [Continuar → J6]"
+  },
+  "J5b": {
+   "codigo": "J5b",
+   "titulo": "Un Dios que conoce el dolor desde dentro",
+   "tipo": "texto (2 pantallas)",
+   "botones": [],
+   "cuerpo": "Quizá te preguntas por qué hay tanto sufrimiento. Es una pregunta legítima, y no tenemos todas las respuestas.\n\nPero el cristianismo no ofrece un Dios lejano que mira el dolor desde un balcón. Ofrece un Dios que **entró** en él: traicionado por un amigo, torturado, ejecutado como un criminal.\n\nDios no sufre *como* nosotros, desde la debilidad, sino **con** nosotros, por amor.\n\nCuando alguien te diga \"Dios no sabe lo que es sufrir\", la cruz responde: **sí lo sabe.**\n\nY eso nos lleva a la gran pregunta: **¿por qué tuvo que pasar por la cruz?**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": []
+  },
+  "J6": {
+   "codigo": "J6",
+   "titulo": "Antes de la buena noticia, una pregunta honesta",
+   "tipo": "acuerdo y texto",
+   "botones": [],
+   "cuerpo": "Responde solo para ti. Nadie más lo verá:\n\n**¿Has hecho alguna vez algo que sabías que estaba mal?**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [
+    {
+     "cond": "Si respondes \"No\"",
+     "texto": "Gracias por tu sinceridad. ¿Y alguna vez has dejado de hacer el bien que sabías que debías hacer?"
+    }
+   ],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "Sí / No / No estoy seguro → J6b (cualquiera)"
+  },
+  "J6b": {
+   "codigo": "J6b",
+   "titulo": "Nos pasa a todos",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "J6c"
+    }
+   ],
+   "cuerpo": "Nos pasa a todos. Al que escribe esta página, también.\n\nUn poeta romano, Ovidio, lo dijo hace dos mil años: \"Veo lo mejor y lo apruebo, pero sigo lo peor.\" Pablo escribió casi lo mismo: \"No hago el bien que quiero, sino el mal que no quiero\" *(Romanos 7:19)*.\n\nLa Biblia llama a esto **pecado**. No es solo \"romper reglas\". Es algo más hondo: **ponernos a nosotros mismos en el centro**, en el lugar de Dios. Es la vieja tentación: \"seréis como Dios\" *(Génesis 3:5)*.\n\nY eso rompe cosas: nuestras relaciones, a nosotros mismos y, sobre todo, **nuestra relación con Dios**.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [
+    "**Fuente:** Ovidio, *Metamorfosis* 7.20-21."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → J6c]"
+  },
+  "J6c": {
+   "codigo": "J6c",
+   "titulo": "¿Por qué Dios no perdona y ya?",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "J7"
+    }
+   ],
+   "cuerpo": "Imagina que rompo una lámpara muy valiosa en tu casa. Te pido perdón de corazón y me perdonas. Pero **la lámpara sigue rota**. Alguien tiene que pagarla.\n\nEl mal que hacemos deja una deuda real. Dios es amor, pero también es **justo**. No puede hacer como si el mal no importara: eso sería injusto con todas sus víctimas.\n\nEl problema es que esa deuda **no podemos pagarla nosotros**. Ninguna cantidad de buenas acciones borra lo que ya se rompió.\n\nEntonces, ¿no hay salida?\n\n**Sí la hay. Y es lo más asombroso que vas a leer hoy.** →",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [
+    {
+     "titulo": "¿Existe el diablo?",
+     "cuerpo": "Jesús hablaba de él con toda naturalidad. No es un \"dios del mal\" a la misma altura que Dios, como el yin y el yang: es una **criatura**, un ángel que se rebeló por orgullo.\n\nSu estrategia es la de siempre:\n- hacernos creer que Dios es un tirano que nos quiere quitar algo *(Génesis 3:1-5)*;\n- llamar bueno a lo malo;\n- y, cuando caemos, susurrarnos que **no tenemos perdón**.\n\nEs mentira. La buena noticia es que **fue derrotado en la cruz** *(Colosenses 2:15)*. No hay que tenerle miedo; basta con no creerle."
+    },
+    {
+     "titulo": "¿Existe el infierno?",
+     "cuerpo": "Jesús, que no exageraba ni mentía, advirtió sobre él varias veces *(Mateo 25:31-46)*. No es un sótano de torturas de película. Es algo más serio: **una eternidad lejos de Dios**, y por tanto lejos de todo amor, toda bondad y toda belleza.\n\nDios no arrastra a nadie allí. C. S. Lewis decía que sus puertas \"están cerradas **por dentro**\". Dios respeta tu libertad hasta el final.\n\nPero Dios **no quiere** que nadie se pierda *(2 Pedro 3:9)*. Por eso hizo lo que vas a ver ahora."
+    }
+   ],
+   "fuentes": [
+    "**Fuentes:** C. S. Lewis, *El problema del dolor* (1940), cap. 8. Juan 8:44; Hebreos 2:14."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → J7]"
+  },
+  "J7": {
+   "codigo": "J7",
+   "titulo": "El juez que baja del estrado",
+   "tipo": "4 tarjetas que se pasan con el dedo",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "J8"
+    }
+   ],
+   "cuerpo": "Imagina un juicio. Eres culpable y la multa es impagable. El juez, que es justo, no puede romper la ley.\n\nEntonces se quita la toga, baja del estrado y **paga tu multa con su propio dinero**.\n\nEso es la cruz. Dios no castigó a un tercero inocente: **pagó Él mismo**, hecho hombre.\n- Hombre, para poder pagar en nombre de los hombres.\n- Dios, para que el pago tuviera un valor infinito.\n\n> \"Él herido fue por nuestras rebeliones… y por su llaga fuimos nosotros curados.\" *(Isaías 53:5, escrito siglos antes)*\n\nEn la cruz se encuentran **la justicia y el amor**. Nada quedó sin pagar.\n\n## El evangelio en 4 tarjetas\n\n**1 · Dios te ama y te creó para Él.**\nNo eres un accidente. \"De tal manera amó Dios al mundo, que ha dado a su Hijo unigénito, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna.\" *(Juan 3:16)*\n\n**2 · Nos alejamos, y ninguna escalera llega.**\n\"Todos pecaron, y están destituidos de la gloria de Dios.\" *(Romanos 3:23)* Ni la religión, ni el esfuerzo, ni ser \"buena persona\" alcanzan para cerrar esa distancia.\n\n**3 · Jesús, Dios hecho hombre, murió en tu lugar y resucitó.**\n\"Dios muestra su amor para con nosotros, en que siendo aún pecadores, Cristo murió por nosotros.\" *(Romanos 5:8)* Lo hizo **una vez y para siempre** *(Hebreos 10:14)*: no hay nada que añadir.\n\n**4 · Es un regalo. Se recibe, no se compra.**\n\"Por gracia sois salvos por medio de la fe; y esto no de vosotros, pues es don de Dios; no por obras.\" *(Efesios 2:8-9)*\n**Gracia** significa eso: un regalo que no mereces. Al primero a quien Jesús prometió el paraíso desde la cruz fue un ladrón que solo le dijo: \"Acuérdate de mí\" *(Lucas 23:42-43)*.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → J8]"
+  },
+  "J8": {
+   "codigo": "J8",
+   "titulo": "La historia que Jesús contó para que entendiéramos a Dios",
+   "tipo": "texto con ilustración (una silueta en un camino y una casa a lo lejos)",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "S0"
+    }
+   ],
+   "cuerpo": "Un hijo le pidió a su padre la herencia en vida, que era casi como decirle \"para mí estás muerto\". Se fue lejos y lo malgastó todo. Acabó cuidando cerdos, con hambre.\n\nUn día decidió volver, con un discurso preparado: \"No merezco ser tu hijo. Trátame como a un empleado.\"\n\nPero el padre **lo vio de lejos**, porque llevaba tiempo mirando el camino. Y **corrió**: un hombre mayor, en aquella cultura, corriendo. Lo abrazó y lo besó **antes** de que terminara su discurso. Le puso el anillo de la familia y organizó una fiesta.\n\n\"Este mi hijo **muerto era, y ha revivido; se había perdido, y es hallado**.\" *(Lucas 15:11-24)*\n\n**Así es Dios contigo.** No importa lo lejos que hayas ido. Está mirando el camino.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → S0]"
+  },
+  "S0": {
+   "codigo": "S0",
+   "titulo": "Gracias por llegar hasta aquí",
+   "tipo": "selector",
+   "botones": [
+    {
+     "etiqueta": "Todavía no estoy convencido",
+     "destino": "S1"
+    },
+    {
+     "etiqueta": "Quiero investigar más",
+     "destino": "S2"
+    },
+    {
+     "etiqueta": "Quiero seguir a Jesús",
+     "destino": "S3"
+    }
+   ],
+   "cuerpo": "De verdad. No mucha gente se toma diez minutos para pensar en la pregunta más importante de su vida.\n\nNo vamos a presionarte. Solo queremos saber **dónde estás ahora**, para mostrarte lo que te pueda servir.\n\n¿Con cuál te identificas más?",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [
+    {
+     "cond": "Ruta B: el botón \"Quiero investigar más\" aparece en primer lugar con una etiqueta",
+     "texto": "Recomendado si aún tienes dudas\"."
+    }
+   ],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Todavía no estoy convencido → S1] · [Quiero investigar más → S2] · [Quiero seguir a Jesús → S3]"
+  },
+  "S1": {
+   "codigo": "S1",
+   "titulo": "Está bien. En serio",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Ver mis dudas en \"Pero ¿y…?\"",
+     "destino": "panel"
+    },
+    {
+     "etiqueta": "Volver al inicio",
+     "destino": "inicio"
+    }
+   ],
+   "cuerpo": "Una decisión así no se toma a la ligera, y respetamos que necesites más tiempo o más razones.\n\nTres cosas antes de irte:\n\n1. **Tu objeción favorita** probablemente esté en el panel **\"Pero ¿y…?\"**. Échale un vistazo.\n2. **Si quieres leer más**, estos libros los escribieron personas que también dudaron:\n   - C. S. Lewis, *Mero cristianismo*;\n   - Lee Strobel, *El caso de Cristo* (un periodista ateo que investigó para desmontarlo);\n   - John Lennox, *¿Ha enterrado la ciencia a Dios?*\n3. **Esta puerta no se cierra.** Puedes volver cuando quieras: tu progreso queda guardado en tu navegador.\n\nUna última idea. Pascal decía que Dios deja \"suficiente luz para los que desean ver\". **Si algún día quieres ver, pídelo.** No pierdes nada.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Ver mis dudas en \"Pero ¿y…?\" → panel] · [Volver al inicio → inicio] · [Cerrar]"
+  },
+  "S2": {
+   "codigo": "S2",
+   "titulo": "Investiga a Jesús de primera mano",
+   "tipo": "texto con plan descargable",
+   "botones": [
+    {
+     "etiqueta": "Empezar hoy: leer Marcos 1",
+     "destino": "enlace a la Biblia en línea"
+    }
+   ],
+   "cuerpo": "Te proponemos un experimento honesto. Dura **7 días** y unos **15 minutos al día**.\n\n**Cada día:**\n1. Lee el fragmento del **Evangelio de Marcos** que toca. Es el más corto y el más antiguo, y se lee como una crónica.\n2. Antes de leer, di con sinceridad, aunque no sepas si alguien escucha:\n   > **\"Dios, no sé si estás ahí. Si existes, muéstramelo. Y si Jesús es quien dijo ser, dame la fe para creerlo.\"**\n\n| Día | Lectura | Qué buscar |\n|---|---|---|\n| 1 | Marcos 1-2 | ¿Con qué autoridad habla y actúa? |\n| 2 | Marcos 3-4 | ¿Qué piensa su propia familia de él? ¿Qué enseñan sus historias? |\n| 3 | Marcos 5-6 | ¿Cómo trata a los que sufren? |\n| 4 | Marcos 7-8 | La pregunta clave: \"¿Quién decís que soy?\" (8:29) |\n| 5 | Marcos 9-10 | ¿Qué dice que va a pasarle? |\n| 6 | Marcos 11-13 | ¿Qué acusaciones le hacen? |\n| 7 | Marcos 14-16 | La cruz y la tumba vacía |\n\n**Una promesa que puedes poner a prueba:** \"Me buscaréis y me hallaréis, porque me buscaréis de todo vuestro corazón.\" *(Jeremías 29:13)*\n\nEl astrónomo Allan Sandage, uno de los grandes cosmólogos del siglo XX, pasó gran parte de su vida sin fe y se hizo cristiano ya en su madurez. Buscar con honestidad no es de ingenuos.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [
+    "**Fuente:** A. Sandage, \"A Scientist Reflects on Religious Belief\", *Truth* 1 (1985), pp. 53-54, donde cuenta su propio camino; anunció su fe cristiana ese mismo año, con unos 59 años. Sobre su conversión: Durbin, \"Negotiating the Boundaries of Science and Religion: The Conversion of Allan Sandage\", *Zygon* 38 (2003), pp. 71-84."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Descargar el plan (imagen para el móvil)] · [Empezar hoy: leer Marcos 1 → enlace a la Biblia en línea] · [Volver al inicio]"
+  },
+  "S3": {
+   "codigo": "S3",
+   "titulo": "¿Qué significa seguir a Jesús?",
+   "tipo": "texto (3 pantallas)",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "S3b"
+    },
+    {
+     "etiqueta": "Continuar",
+     "destino": "S3c"
+    }
+   ],
+   "cuerpo": "No es apuntarte a un club ni cumplir una lista de normas. Es una **relación**: confiar en Jesús como **Salvador** (el que pagó por ti) y como **Señor** (el que ahora guía tu vida).\n\nJesús lo resumió en dos palabras: \"**arrepentíos, y creed**\" *(Marcos 1:15)*.\n- **Arrepentirse** es dar media vuelta: reconocer que vas en la dirección equivocada y volver a casa, como el hijo de la historia.\n- **Creer** es confiar, apoyar todo tu peso en Él, como quien se sienta en una silla.\n\nNo tienes que ordenar tu vida primero. Vienes como estás. **Él se encarga del resto.**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → S3b] / [Continuar → S3c]"
+  },
+  "S3b": {
+   "codigo": "S3b",
+   "titulo": "Si quieres, puedes decírselo ahora",
+   "tipo": "texto (3 pantallas)",
+   "botones": [
+    {
+     "etiqueta": "Lo he hecho",
+     "destino": "S3c"
+    },
+    {
+     "etiqueta": "Todavía no; quiero pensarlo",
+     "destino": "S2"
+    }
+   ],
+   "cuerpo": "No hay palabras mágicas. Dios mira el corazón, no la fórmula. Pero si te ayuda, puedes decirle algo así, en voz alta o en silencio:\n\n> *\"Jesús: reconozco que me he alejado de Dios y que no puedo arreglarlo solo. Creo que eres Dios hecho hombre, que moriste en mi lugar y que resucitaste. Gracias. Te recibo como mi Salvador y quiero seguirte como mi Señor. Enséñame a vivir contigo. Amén.\"*\n\n\"Si confesares con tu boca que Jesús es el Señor, y creyeres en tu corazón que Dios le levantó de los muertos, serás salvo.\" *(Romanos 10:9)*",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": []
+  },
+  "S3c": {
+   "codigo": "S3c",
+   "titulo": "Bienvenido a casa",
+   "tipo": "texto (3 pantallas)",
+   "botones": [],
+   "cuerpo": "Si lo dijiste de verdad, **el Padre ya corrió a abrazarte**. Hay fiesta en el cielo por ti *(Lucas 15:7)*.\n\nNo es el final de nada; es el principio. Cuatro pasos sencillos:\n\n1. **Habla con Dios cada día.** Orar es eso: hablar con Él con sinceridad.\n2. **Lee la Biblia.** Empieza por el **Evangelio de Juan**, un capítulo al día.\n3. **Busca una iglesia cristiana** donde se enseñe la Biblia y se predique a Cristo. Nadie crece solo.\n4. **Cuéntaselo a alguien** de confianza.\n\nY una seguridad para los días de duda: tu salvación no depende de lo fuerte que te sientas, sino de **lo que Jesús ya hizo**. \"Os he escrito… para que **sepáis** que tenéis vida eterna\" *(1 Juan 5:13)*.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": []
+  },
+  "SF": {
+   "codigo": "SF",
+   "titulo": "Despedida (en las tres salidas, al pie)",
+   "tipo": "pie fijo",
+   "botones": [],
+   "cuerpo": "> **Te deseamos el cielo.** 🕊\n> *Si esta página te hizo pensar, compártela con alguien con quien puedas hablar de ella.*",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": []
+  }
+ },
+ "orden": [
+  "INICIO",
+  "INICIO2",
+  "A0",
+  "A1",
+  "A2a",
+  "A2b",
+  "A2c",
+  "A3",
+  "A4",
+  "A4b",
+  "A5",
+  "A5b",
+  "A7",
+  "A8",
+  "A9",
+  "H0",
+  "H1",
+  "H2",
+  "H2b",
+  "H3",
+  "H4",
+  "H5",
+  "H6",
+  "H6b",
+  "H7",
+  "H8",
+  "B1",
+  "B1b",
+  "B2",
+  "B3a",
+  "B3b",
+  "B3c",
+  "B3d",
+  "B3e",
+  "B3f",
+  "B4a",
+  "B4b",
+  "B4c",
+  "B5",
+  "R0",
+  "R1",
+  "R2",
+  "R2b",
+  "R3",
+  "R4",
+  "R5",
+  "R6",
+  "R7",
+  "E0",
+  "E1",
+  "E2",
+  "E3a",
+  "E3b",
+  "E3c",
+  "E4a",
+  "E4b",
+  "E4c",
+  "E4d",
+  "E5a",
+  "E5b",
+  "E6",
+  "D0",
+  "I1",
+  "I2",
+  "I3",
+  "I4",
+  "I5",
+  "I6",
+  "T1",
+  "T2",
+  "T3",
+  "T4",
+  "T5",
+  "T6",
+  "O1",
+  "O2",
+  "O3",
+  "O4",
+  "O5",
+  "K0",
+  "K1",
+  "K2",
+  "K3",
+  "K4",
+  "K5",
+  "K6",
+  "K7",
+  "K8",
+  "K9",
+  "K10",
+  "F0",
+  "F1",
+  "F2",
+  "F3",
+  "F4",
+  "F5",
+  "F6",
+  "F7",
+  "F8",
+  "J0",
+  "J1",
+  "J2",
+  "J3",
+  "J3a",
+  "J3b",
+  "J3c",
+  "J3d",
+  "J3e",
+  "J4",
+  "J5",
+  "J5b",
+  "J6",
+  "J6b",
+  "J6c",
+  "J7",
+  "J8",
+  "S0",
+  "S1",
+  "S2",
+  "S3",
+  "S3b",
+  "S3c",
+  "SF"
+ ],
+ "alias": {
+  "A6": "A5b",
+  "H4e": "H4",
+  "J6d": "J6c"
+ },
+ "panel": {
+  "pie": "¿No encuentras tu pregunta? Es normal: no tenemos todas las respuestas. Pero sí te animamos a hacérsela a Dios directamente, y a un cristiano que sepa escuchar.",
+  "categorias": [
+   {
+    "titulo": "¿Existe Dios?",
+    "items": [
+     {
+      "id": "P1",
+      "titulo": "¿Quién creó a Dios?",
+      "etiquetas": "causa, creador, origen",
+      "cuerpo": "Buena pregunta, y tiene respuesta. Solo necesita una causa **lo que empieza a existir**. El universo empezó; Dios, por definición, no empezó: no es un ser más dentro de la cadena, sino el origen de la cadena. Preguntar quién lo creó es como preguntar qué hay al norte del Polo Norte. Y fíjate: el ateo también cree que algo es eterno (la materia, las leyes). La pregunta no es si hay algo eterno, sino **qué es**: ¿materia ciega o una mente?",
+      "ver": [
+       "A2c"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P2",
+      "titulo": "\"Soy ateo de miles de dioses; tú lo eres de todos menos uno\"",
+      "etiquetas": "Zeus, dioses, mitología, uno más",
+      "cuerpo": "Zeus, Thor o Ra eran seres **dentro** del universo: nacían, tenían padres, peleaban entre sí. El Dios de la Biblia es otra cosa: no es un ser más en la lista, sino **el fundamento de que exista algo**. No es lo mismo dejar de creer en un personaje que preguntarse por qué hay universo. Y no defendemos \"cualquier dios\", sino al que se dio a conocer en Jesús y resucitó.",
+      "ver": [],
+      "fuentes": []
+     },
+     {
+      "id": "P3",
+      "titulo": "\"Si no se puede demostrar científicamente, no lo creo\"",
+      "etiquetas": "ciencia, prueba, demostrar, cientificismo",
+      "cuerpo": "Esa misma frase **no se puede demostrar científicamente**: se refuta a sí misma. Además, creemos con buenas razones muchas cosas que no se prueban en un laboratorio: que Julio César existió, que tu madre te quiere, que la tortura está mal, que la lógica funciona. Con Dios pasa algo parecido: **hay evidencias, aunque no sea evidente**. Sabes que tu padre es tu padre por muchos indicios, no por un teorema.",
+      "ver": [
+       "A0",
+       "A6"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P4",
+      "titulo": "\"Si Dios existe, que se me aparezca\"",
+      "etiquetas": "señal, aparición, milagro, pruebas",
+      "cuerpo": "Entendemos el deseo. Pero piensa: mucha gente **vio** a Jesús hacer milagros, y aun así algunos lo crucificaron. Jesús lo dijo: \"tampoco se persuadirán aunque alguno se levantare de los muertos\" *(Lucas 16:31)*. Una aparición se puede explicar de mil maneras al día siguiente. Además, Dios no busca súbditos aplastados por la evidencia, sino hijos que lo amen libremente. Y, según el cristianismo, **ya se apareció**: se hizo hombre y resucitó.",
+      "ver": [
+       "B4a"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P5",
+      "titulo": "\"La ciencia ya explicó todo. Darwin hizo innecesario a Dios\"",
+      "etiquetas": "evolución, Darwin, ciencia, Big Bang",
+      "cuerpo": "La ciencia explica **cómo** funcionan las cosas; Dios responde **por qué hay algo** que funcione. Entender cómo funciona un motor de combustión no demuestra que Henry Ford no existió. Mecanismo y autor no compiten. La evolución, sea cual sea su alcance, no explica por qué existe un universo, por qué tiene leyes ajustadas ni por qué nuestra mente puede entenderlas. Por eso esta página **no necesita pelear contra la evolución**.",
+      "ver": [
+       "A3",
+       "A4"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P6",
+      "titulo": "\"La fe es creer sin pruebas\"",
+      "etiquetas": "fe ciega, creer, razón",
+      "cuerpo": "Hay fe ciega, religiosa **y** no religiosa. Pero la fe bíblica no es eso: es **confianza basada en evidencias**. Como la que tienes en tu pareja: no la tienes por un teorema, sino por mil señales. Los evangelios se presentan como testimonios de testigos (\"lo que hemos visto y oído\", 1 Juan 1:3), y Lucas dice que escribió \"después de haber investigado con diligencia todas las cosas desde su origen\" *(Lucas 1:3)*.",
+      "ver": [],
+      "fuentes": []
+     },
+     {
+      "id": "P7",
+      "titulo": "\"Crees porque lo necesitas\"",
+      "etiquetas": "muleta, consuelo, autosugestión, psicología",
+      "cuerpo": "Que necesites algo no lo hace real… pero tampoco lo hace falso. Y, curiosamente, las necesidades suelen señalar cosas que existen: tienes sed y existe el agua; hambre y existe la comida. ¿Sería el anhelo de eternidad la única excepción? Además, el argumento funciona en las dos direcciones: también se puede **no creer porque se necesita** que Dios no exista. Lo importante no es qué necesitamos, sino **qué es verdad**.",
+      "ver": [
+       "B4b",
+       "B4c"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P8",
+      "titulo": "\"Me gustaría creer, pero no puedo\"",
+      "etiquetas": "dudas, creer, querer creer",
+      "cuerpo": "Es más común de lo que crees, y muy honesto. **Creer es un verbo: se practica.** Prueba algo: durante unos días, lee un evangelio y habla con Dios **como si** existiera: \"No sé si estás ahí. Si estás, dame la fe.\" Muchos que hoy creen empezaron así. Y hay una promesa: \"me buscaréis y me hallaréis, porque me buscaréis de todo vuestro corazón\" *(Jeremías 29:13)*.",
+      "ver": [
+       "S2"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P9",
+      "titulo": "\"Si Dios ya sabe lo que voy a hacer, no soy libre\"",
+      "etiquetas": "libertad, predestinación, destino, omnisciencia",
+      "cuerpo": "Saber algo no es **causarlo**. Si hoy sabes quién marcó un gol ayer, tu conocimiento no le quitó libertad al que lo marcó. Dios no está dentro del tiempo como nosotros: para Él todo es presente. Que conozca tus decisiones no significa que las tome por ti.",
+      "ver": [],
+      "fuentes": []
+     },
+     {
+      "id": "P10",
+      "titulo": "\"¿Y si apostaste por el dios equivocado?\"",
+      "etiquetas": "Pascal, apuesta, otras religiones",
+      "cuerpo": "La \"apuesta de Pascal\" no prueba nada: es una invitación a **tomarse en serio** la pregunta. Y entre todas las opciones, el cristianismo es de los pocos que se apoya en **un hecho histórico comprobable**: la resurrección. \"Si Cristo no resucitó… vana es también vuestra fe\" *(1 Corintios 15:14)*. No te pedimos que apuestes a ciegas, sino que **investigues**.",
+      "ver": [
+       "J4"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P11",
+      "titulo": "\"Si hay vida en otros planetas, el cristianismo se cae\"",
+      "etiquetas": "extraterrestres, alienígenas, otros mundos",
+      "cuerpo": "No se cae. La Biblia no dice que no exista vida en otros lugares; dice que Dios creó **todo**, las cosas \"visibles e invisibles\" *(Colosenses 1:16)*. Si hubiera vida en otros planetas, también sería obra suya. Hoy no hay evidencia de vida inteligente fuera de la Tierra, pero la fe cristiana no depende de eso.",
+      "ver": [],
+      "fuentes": []
+     }
+    ]
+   },
+   {
+    "titulo": "El mal y el sufrimiento",
+    "items": [
+     {
+      "id": "P12",
+      "titulo": "\"Si Dios es bueno y todopoderoso, ¿por qué hay tanto sufrimiento?\"",
+      "etiquetas": "mal, dolor, sufrimiento, injusticia, muerte",
+      "cuerpo": "Es la pregunta más seria, y **no tenemos todas las respuestas**. Pero hay cuatro cosas que pensar:\n1. Dios no mira desde el balcón: **entró en el dolor** en la cruz.\n2. Tu indignación presupone que hay un bien real.\n3. El amor necesita libertad, y mucho mal nace de su mal uso.\n4. La historia no ha terminado: Dios promete justicia y \"enjugará toda lágrima\".",
+      "ver": [
+       "H4",
+       "J5b"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P13",
+      "titulo": "\"Recé y Dios no me lo concedió\"",
+      "etiquetas": "oración, no escucha, pedí, murió",
+      "cuerpo": "Lo sentimos de verdad, sobre todo si se trataba de alguien que querías. Un buen padre responde de tres maneras: \"sí\", \"sí, pero más tarde\" y \"no, porque te daré algo mejor\". Y desde dentro de la pecera, el pez no ve lo que hay fuera del agua. Jesús mismo pidió \"pase de mí esta copa\", y la respuesta fue no *(Mateo 26:39)*. **Dios sabe lo que es que no te concedan lo que pides.**",
+      "ver": [
+       "H4e"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P14",
+      "titulo": "\"Dios sería un tirano. El cielo sería una Corea del Norte eterna\"",
+      "etiquetas": "tirano, dictador, controlador, obediencia",
+      "cuerpo": "Esa imagen tiene un origen muy antiguo: la serpiente del Génesis pintó a Dios como alguien que **te quiere quitar algo** *(Génesis 3:1-5)*. Pero mira a Jesús: \"ya no os llamaré siervos… os he llamado **amigos**\" *(Juan 15:15)*. Ningún dictador muere por sus enemigos. **El Dios de la Biblia, sí.** Y en la historia del hijo pródigo, el padre no espera al hijo para castigarlo: **corre a abrazarlo**.",
+      "ver": [
+       "H7",
+       "J8"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P15",
+      "titulo": "\"El Edén fue una trampa: como dejar veneno al alcance de un niño\"",
+      "etiquetas": "Adán, Eva, Edén, árbol, libre albedrío",
+      "cuerpo": "La analogía falla en algo importante: Adán no era un niño ignorante, y Dios le **advirtió con claridad**. El amor necesita libertad real: si no puedes decir \"no\", tu \"sí\" no vale nada. Y Dios no abandonó a la humanidad después de la caída: **vino Él mismo a pagar el precio**.",
+      "ver": [],
+      "fuentes": []
+     },
+     {
+      "id": "P16",
+      "titulo": "\"Los cristianos solo obedecen por miedo al infierno\"",
+      "etiquetas": "miedo, castigo, infierno, motivación",
+      "cuerpo": "Si es así, algo se ha entendido mal. El motor cristiano no es el miedo, sino el **amor**: \"Nosotros le amamos a él, porque **él nos amó primero**\" *(1 Juan 4:19)*. El infierno es real en la Biblia, pero no es una amenaza para manipular: es la consecuencia de rechazar a Dios. Esta página no quiere que creas por miedo, sino porque **es verdad** y porque **eres amado**.",
+      "ver": [],
+      "fuentes": []
+     }
+    ]
+   },
+   {
+    "titulo": "Jesús y la Biblia",
+    "items": [
+     {
+      "id": "P17",
+      "titulo": "\"Jesús nunca existió\"",
+      "etiquetas": "existencia, histórico, mito",
+      "cuerpo": "Es una postura que prácticamente **ningún historiador** sostiene hoy, sea creyente o no. Lo mencionan fuentes no cristianas del siglo I y principios del II: Tácito, Flavio Josefo y Plinio el Joven. El agnóstico Bart Ehrman, gran especialista en el tema, escribió un libro entero para defender que existió.",
+      "ver": [
+       "J1",
+       "J3a"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P18",
+      "titulo": "\"Jesús es una copia de Horus, Mitra u otros mitos\"",
+      "etiquetas": "Horus, Mitra, Zeus, paganos, copia, 25 de diciembre",
+      "cuerpo": "Suena convincente en un video, pero no aguanta la revisión de las fuentes antiguas: datos como \"Horus nació de una virgen un 25 de diciembre y tuvo 12 discípulos\" **no aparecen en ellas**. Los especialistas, incluido el agnóstico Bart Ehrman, rechazan esas comparaciones. Además, los evangelios no empiezan \"érase una vez\": hablan de lugares, gobernantes y fechas concretas (\"en tiempos de Poncio Pilato\").",
+      "ver": [
+       "J3a"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P19",
+      "titulo": "\"Los milagros son imposibles: violan las leyes de la naturaleza\"",
+      "etiquetas": "milagros, Hume, leyes naturales, resurrección",
+      "cuerpo": "Las leyes naturales describen **lo que pasa normalmente** si nadie interviene. No prohíben que alguien intervenga. C. S. Lewis lo explicaba así: si dejo 2 + 2 monedas en un cajón y al día siguiente hay 3, no se rompió la aritmética; alguien metió la mano. **Si Dios existe, los milagros son posibles.** La pregunta es si ocurrieron, y eso se investiga.",
+      "ver": [
+       "J4"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P20",
+      "titulo": "\"La Biblia está llena de contradicciones\"",
+      "etiquetas": "contradicciones, errores, evangelios distintos",
+      "cuerpo": "Muchas supuestas contradicciones son **diferencias de perspectiva** normales entre testigos. De hecho, si cuatro relatos coincidieran palabra por palabra, sospecharíamos que se copiaron. Los detalles cambian; **el núcleo coincide**: Jesús enseñó, murió crucificado, la tumba apareció vacía y sus discípulos lo vieron vivo. Si tienes una contradicción concreta en mente, vale la pena mirarla en su contexto.",
+      "ver": [],
+      "fuentes": []
+     },
+     {
+      "id": "P21",
+      "titulo": "\"La Biblia la escribieron hombres\"",
+      "etiquetas": "autores, inspiración, manipulada, Constantino",
+      "cuerpo": "Sí, y la Biblia no lo esconde: tiene autores con nombre, estilo y época. La pregunta es si **Dios habló a través de ellos**. Una buena forma de empezar es tratar los evangelios como cualquier documento histórico y ver si su testimonio sobre Jesús se sostiene.",
+      "ver": [
+       "J1",
+       "J4"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P22",
+      "titulo": "\"¿Y la violencia del Antiguo Testamento?\"",
+      "etiquetas": "violencia, guerras, amalecitas, cananeos, genocidio",
+      "cuerpo": "Es una **dificultad real** y no vamos a esquivarla. Algunas claves ayudan: eran juicios concretos tras siglos de advertencias, y el lenguaje de guerra de la época era muy exagerado. Además, la Biblia muestra una revelación que **culmina en Jesús**, que mandó amar a los enemigos. Aun así, quedan preguntas difíciles. Pero esta duda no decide si Dios existe ni si Jesús resucitó: eso se investiga por separado.",
+      "ver": [],
+      "fuentes": []
+     },
+     {
+      "id": "P23",
+      "titulo": "\"El Dios del Antiguo Testamento no es el mismo que el del Nuevo\"",
+      "etiquetas": "Antiguo Testamento, Nuevo Testamento, Dios enfadado",
+      "cuerpo": "Es el mismo Dios, que se va dando a conocer **poco a poco** y se revela del todo en Jesús: \"El que me ha visto a mí, ha visto al Padre\" *(Juan 14:9)*. Ya en el Antiguo Testamento Dios se presenta como \"misericordioso y piadoso; tardo para la ira, y grande en misericordia\" *(Éxodo 34:6)*. Y Jesús dijo que no vino a abolir lo anterior, sino a **cumplirlo** *(Mateo 5:17)*.",
+      "ver": [],
+      "fuentes": []
+     },
+     {
+      "id": "P24",
+      "titulo": "\"¿Y los que vivieron miles de años antes de Jesús?\"",
+      "etiquetas": "antes de Cristo, 98.000 años, justicia, los que nunca oyeron",
+      "cuerpo": "Es una pregunta justa. Dos cosas:\n- **Dios juzga a cada uno según la luz que tuvo** *(Romanos 2:14-16)*. Nadie será juzgado por lo que no pudo conocer.\n- Según las estimaciones de los demógrafos, **más de la mitad** de los seres humanos que han existido nacieron **después** de Cristo. Jesús llegó en un momento que permitió que su mensaje se extendiera por todo el mundo.",
+      "ver": [],
+      "fuentes": [
+       "**Fuente:** Population Reference Bureau, \"How Many People Have Ever Lived on Earth?\" (2022)."
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Religión, Iglesia y otras creencias",
+    "items": [
+     {
+      "id": "P25",
+      "titulo": "\"La religión ha causado la mayoría de las guerras\"",
+      "etiquetas": "guerras, violencia, cruzadas, fanatismo",
+      "cuerpo": "Hay guerras religiosas, y es una vergüenza. Pero los historiadores las sitúan en una **pequeña minoría**: la *Encyclopedia of Wars* recoge 1.763 guerras, y en su índice solo unas 120 figuran como religiosas: **menos del 7 %**. Y el siglo XX mostró que los regímenes que eliminaron a Dios (Stalin, Mao, Pol Pot) causaron millones de muertos. Quien mata en nombre de Cristo **desobedece** a Cristo: \"Vuelve tu espada a su lugar\" *(Mateo 26:52)*.",
+      "ver": [
+       "H3"
+      ],
+      "fuentes": [
+       "**Fuente:** C. Phillips y A. Axelrod, *Encyclopedia of Wars* (2004), 3 vols.; recuento de su índice por el historiador A. Holt, \"Counting 'Religious Wars' in the Encyclopedia of Wars\" (2018): 121 entradas, un 6,9 %."
+      ]
+     },
+     {
+      "id": "P26",
+      "titulo": "\"Los cristianos son unos hipócritas\"",
+      "etiquetas": "hipocresía, iglesia, curas, pastores, escándalos",
+      "cuerpo": "Muchos lo somos, y lo decimos con vergüenza. Pero fíjate: **Jesús fue el crítico más duro de la hipocresía religiosa** *(Mateo 23)*. No juzgues a Jesús por sus malos imitadores. Él no dijo \"mírenlos a ellos\", sino \"**sígueme**\".",
+      "ver": [
+       "H3",
+       "R0"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P27",
+      "titulo": "\"La Iglesia siempre ha estado contra la ciencia\"",
+      "etiquetas": "ciencia, Galileo, oscurantismo",
+      "cuerpo": "Es un mito popular. Muchos fundadores de la ciencia moderna eran creyentes convencidos: Kepler, Newton, Maxwell… El Big Bang lo propuso por primera vez Georges Lemaître, físico y sacerdote. El caso Galileo fue real, pero mucho más complejo de lo que se suele contar. Y hoy hay científicos de primer nivel que son cristianos, como Francis Collins, que dirigió el Proyecto Genoma Humano.",
+      "ver": [],
+      "fuentes": []
+     },
+     {
+      "id": "P28",
+      "titulo": "\"Si hubieras nacido en la India, serías hindú\"",
+      "etiquetas": "cultura, geografía, educación, nacimiento",
+      "cuerpo": "Quizá. Pero de dónde viene una creencia no decide si es **verdad**. Y vale para todos: si hubieras nacido en otro lugar o en otra época, tampoco pensarías lo que piensas hoy, aunque seas ateo. La pregunta importante no es **dónde** naciste, sino **qué es verdad**. Además, el cristianismo ha crecido enormemente lejos de su cultura de origen: en África, en Asia, en América.",
+      "ver": [
+       "R3"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P29",
+      "titulo": "\"Todas las religiones son caminos al mismo Dios\"",
+      "etiquetas": "religiones, iguales, caminos, tolerancia, elefante",
+      "cuerpo": "Es una idea amable, pero las religiones dicen cosas **incompatibles**. Por ejemplo, sobre Jesús: ¿es Dios o no?, ¿murió en la cruz o no? Pueden estar todas equivocadas, pero **no pueden tener razón todas a la vez**. Respetar a todos no obliga a pensar que todos dicen lo mismo: respetar es **tomarse en serio** lo que cada uno dice.",
+      "ver": [
+       "R3"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P30",
+      "titulo": "\"Hablo con Dios directamente; no necesito una iglesia\"",
+      "etiquetas": "iglesia, comunidad, institución",
+      "cuerpo": "En parte tienes razón: Jesús abre el acceso **directo** a Dios *(1 Timoteo 2:5)*. Pero Jesús no formó solitarios: formó una **familia**. La Biblia pide \"no dejar de congregarnos\" *(Hebreos 10:25)*. No para cumplir, sino porque nadie crece solo. La iglesia, en el sentido bíblico, no es un edificio ni una institución: es **gente que sigue a Jesús junta**.",
+      "ver": [],
+      "fuentes": []
+     }
+    ]
+   },
+   {
+    "titulo": "Pecado, cruz, infierno y diablo",
+    "items": [
+     {
+      "id": "P31",
+      "titulo": "\"¿Por qué tuvo que morir Jesús? ¿No podía Dios perdonar sin más?\"",
+      "etiquetas": "cruz, sacrificio, perdón, redención",
+      "cuerpo": "Si rompo tu lámpara y te pido perdón, me perdonas… pero **la lámpara sigue rota**: alguien tiene que pagarla. El mal deja una deuda real, y Dios, que es justo, no puede hacer como si no importara. En la cruz, **Dios no castigó a un tercero inocente: pagó Él mismo**, hecho hombre. Es el juez que baja del estrado y paga tu multa.",
+      "ver": [
+       "J6c",
+       "J7"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P32",
+      "titulo": "\"Un Dios de amor no mandaría a nadie al infierno\"",
+      "etiquetas": "infierno, condenación, amor, castigo",
+      "cuerpo": "El infierno no es Dios encerrando a quien quiere estar con Él, sino Dios **respetando** a quien no quiere: una eternidad sin Dios, y por tanto sin amor, sin bondad, sin belleza. C. S. Lewis decía que sus puertas \"están cerradas **por dentro**\". Y Dios hizo todo lo posible para que nadie vaya: **la cruz**. Es paciente, \"no queriendo que ninguno perezca\" *(2 Pedro 3:9)*.",
+      "ver": [
+       "J6d"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P33",
+      "titulo": "\"Un castigo eterno por los errores de una vida es desproporcionado\"",
+      "etiquetas": "eterno, infierno, justicia, proporción",
+      "cuerpo": "La gravedad de una ofensa no depende solo del acto, sino también **de a quién** se ofende. Y el infierno no es una multa por \"unos cuantos errores\": es el estado de quien **rechaza para siempre** la fuente de todo bien. Con humildad: aquí hay misterio, y no todo nos ha sido revelado. Lo que sí sabemos es que **el juez es el mismo que murió por nosotros**.",
+      "ver": [],
+      "fuentes": []
+     },
+     {
+      "id": "P34",
+      "titulo": "\"El diablo es un invento medieval para meter miedo\"",
+      "etiquetas": "diablo, demonio, Satanás, Lucifer, mal",
+      "cuerpo": "Jesús hablaba de él con naturalidad, no como de un mito *(Mateo 4; Juan 8:44)*. Y el mal organizado y persistente de la historia cuesta explicarlo solo con \"errores\". Pero **no hay que tenerle miedo**: no es un \"dios del mal\" a la altura de Dios, como el yin y el yang; es una **criatura**, y ya fue derrotado en la cruz *(Colosenses 2:15)*.",
+      "ver": [
+       "J6d"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P35",
+      "titulo": "\"Si Dios es todopoderoso, ¿por qué no destruye ya al diablo?\"",
+      "etiquetas": "diablo, omnipotencia, tiempo, final",
+      "cuerpo": "La batalla decisiva **ya se ganó**, en la cruz y la resurrección. Lo que queda es el final anunciado *(Apocalipsis 20:10)*. Mientras tanto, Dios da tiempo para que **nosotros** respondamos: \"es paciente para con nosotros, no queriendo que ninguno perezca\" *(2 Pedro 3:9)*. Y con honestidad: no todo nos ha sido revelado.",
+      "ver": [],
+      "fuentes": []
+     },
+     {
+      "id": "P36",
+      "titulo": "\"Lucifer es más interesante. Fue la primera víctima de Dios\"",
+      "etiquetas": "Lucifer, Satanás, rebelde, literatura, víctima",
+      "cuerpo": "En la literatura el villano seduce **porque miente bien**. \"No es tan malo como lo pintan\" es justo lo que diría quien la Biblia llama \"padre de mentira\" *(Juan 8:44)*, que \"se disfraza como ángel de luz\" *(2 Corintios 11:14)*. No es una víctima: lo recibió todo y eligió \"no serviré\". La única víctima inocente de esta historia es **Cristo**.",
+      "ver": [],
+      "fuentes": []
+     },
+     {
+      "id": "P37",
+      "titulo": "\"El único pecado es la ignorancia: con educación, el mal desaparece\"",
+      "etiquetas": "educación, ignorancia, cultura, pecado",
+      "cuerpo": "Ojalá fuera así. Pero muchos responsables de los grandes crímenes del siglo XX eran **muy cultos**: Joseph Goebbels era doctor en Filología. La educación es un bien enorme, pero **no cura el corazón**. Un poeta romano lo dijo hace dos mil años: \"Veo lo mejor y lo apruebo, pero sigo lo peor.\" El problema es de **voluntad**, no solo de información.",
+      "ver": [
+       "J6b"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P38",
+      "titulo": "\"He hecho cosas demasiado graves. No tengo perdón\"",
+      "etiquetas": "culpa, perdón, pasado, vergüenza",
+      "cuerpo": "\"No tengo perdón de Dios\" es una frase **falsa**. No hay nada que Él no perdone si vuelves: \"Si confesamos nuestros pecados, él es fiel y justo para perdonar\" *(1 Juan 1:9)*. Jesús prometió el paraíso a un **ladrón** crucificado *(Lucas 23:43)*. Y esa voz que te dice que no tienes remedio… **no viene de Dios**.",
+      "ver": [
+       "H7",
+       "J8"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P39",
+      "titulo": "\"¿Y si cometí el pecado imperdonable?\"",
+      "etiquetas": "pecado imperdonable, Espíritu Santo, blasfemia",
+      "cuerpo": "Jesús habló de él *(Marcos 3:28-30)*: es **llamar malo a Dios y bueno al mal** hasta el final, rechazando por completo su llamada. Hay una buena noticia: **si te preocupa haberlo cometido, eso demuestra que no lo has hecho**. Tu corazón todavía responde a Dios.",
+      "ver": [],
+      "fuentes": []
+     },
+     {
+      "id": "P40",
+      "titulo": "\"Es injusto que un asesino arrepentido se salve y una buena persona no\"",
+      "etiquetas": "justicia, buenas obras, arrepentimiento, gracia",
+      "cuerpo": "Nadie entra en el cielo por ser \"bastante bueno\": **todos** fallamos *(Romanos 3:23)*. Se entra recibiendo un **regalo** *(Efesios 2:8-9)*. A quien le parece injusto, Jesús le cuenta la historia del **hermano mayor** del hijo pródigo, el \"bueno\", que se enfadó cuando su hermano fue perdonado *(Lucas 15:25-32)*. El padre salió a buscarlo también a él.",
+      "ver": [
+       "R2b"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P41",
+      "titulo": "\"Hablar de pecado solo genera culpa y baja la autoestima\"",
+      "etiquetas": "culpa, autoestima, psicología, pecado",
+      "cuerpo": "La culpa real no se cura **negándola**, sino **perdonándola**. El evangelio dice dos cosas a la vez: eres más imperfecto de lo que te gustaría admitir, y **más amado de lo que te atreviste a imaginar**. Y ningún psicólogo puede ofrecer lo que ofrece Dios: borrar la deuda del todo.",
+      "ver": [],
+      "fuentes": []
+     }
+    ]
+   },
+   {
+    "titulo": "Energías, universo y espiritualidad",
+    "items": [
+     {
+      "id": "P42",
+      "titulo": "\"Dios es todo y todo es Dios\"",
+      "etiquetas": "panteísmo, universo, uno, todo",
+      "cuerpo": "Es una idea bella, pero choca con dos cosas. El universo **empezó**, y lo que empieza no es eterno. Y si todo es Dios, **el mal también lo sería**: no habría diferencia entre el verdugo y la víctima. La Biblia propone otra cosa: Dios **crea** el universo y está presente en él, como el artista en su obra, **sin confundirse** con ella.",
+      "ver": [
+       "E4b"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P43",
+      "titulo": "\"Un Dios personal es demasiado humano\"",
+      "etiquetas": "persona, impersonal, energía, antropomorfismo",
+      "cuerpo": "\"Personal\" no significa \"con barba\". Significa que **piensa, conoce, quiere y ama**. Lo impersonal no es \"más\" que una persona, sino **menos**: una piedra es impersonal. Decir que Dios es persona es decir que es, al menos, todo lo que tú eres, y muchísimo más.",
+      "ver": [
+       "E3c"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P44",
+      "titulo": "\"Yo siento la energía cuando medito\"",
+      "etiquetas": "meditación, experiencia, energía, reiki",
+      "cuerpo": "No negamos tu experiencia. La pregunta es **qué significa**. Toda experiencia espiritual hay que contrastarla con la verdad: \"no creáis a todo espíritu, sino probad los espíritus\" *(1 Juan 4:1)*. Jesús ofrece una paz distinta: \"mi paz os doy; yo no os la doy como el mundo la da\" *(Juan 14:27)*.",
+      "ver": [],
+      "fuentes": []
+     },
+     {
+      "id": "P45",
+      "titulo": "\"El karma es más justo que el perdón\"",
+      "etiquetas": "karma, reencarnación, justicia, gracia",
+      "cuerpo": "El karma es justicia **sin misericordia**: lo pagas todo tú, quizá vida tras vida. Y una pregunta: si es una ley moral perfecta, ¿**quién** lleva la cuenta? La cruz es justicia **con** misericordia: la deuda se paga entera, pero **la paga Dios mismo**.",
+      "ver": [
+       "E4c"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P46",
+      "titulo": "\"Si vibras alto, el universo te lo devuelve\" (ley de atracción)",
+      "etiquetas": "ley de atracción, manifestar, vibración, decretar",
+      "cuerpo": "Pone el **yo** en el centro: el universo pasa a ser un catálogo de deseos. Y tiene un lado cruel: si te va mal, la culpa es tuya, por \"vibrar bajo\". Jesús invierte la lógica: \"no se haga mi voluntad, sino la tuya\" *(Lucas 22:42)*. Y nunca culpó a los que sufrían: los **abrazó**.",
+      "ver": [],
+      "fuentes": []
+     }
+    ]
+   },
+   {
+    "titulo": "Preguntas del corazón",
+    "items": [
+     {
+      "id": "P47",
+      "titulo": "\"La verdad, me deprimiría que Dios existiera\"",
+      "etiquetas": "no quiero, libertad, miedo, control",
+      "cuerpo": "Gracias por la sinceridad: pocos lo admiten. El filósofo ateo Thomas Nagel también lo reconoció: \"No quiero que haya un Dios.\" Quizá vale la pena preguntarse **qué Dios** imaginas. Si es un vigilante que te quita la libertad, nosotros tampoco querríamos que existiera. Pero el Dios que se mostró en Jesús no viene a quitarte la vida, sino a **dártela en abundancia** *(Juan 10:10)*.",
+      "ver": [
+       "H2",
+       "B4c"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P48",
+      "titulo": "\"¿Qué piensa el cristianismo de las personas LGBT?\"",
+      "etiquetas": "homosexualidad, LGBT, sexualidad, homofobia",
+      "cuerpo": "Es una pregunta seria, y merece una conversación, no una frase. Lo que sí podemos decirte: **Dios ama a toda persona sin excepción**, y Jesús fue conocido por sentarse a la mesa con quienes otros despreciaban. La Biblia llama a **todos**, sin distinción, a poner su vida entera bajo Jesús, y nadie entra por ser moralmente superior. Si quieres hablarlo a fondo, hazlo con un cristiano que **sepa escuchar**.",
+      "ver": [],
+      "fuentes": []
+     }
+    ]
+   }
+  ]
+ }
+};
