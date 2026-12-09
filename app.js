@@ -9,6 +9,8 @@
 
   /* ---------- Rutas ---------- */
   var COMUN = ["J0", "J1", "J2", "J3", "J4", "J5", "J5b", "J6", "J6b", "J6c", "J7", "J8", "S0"];
+  var COMUN_SIN_J0 = COMUN.slice(1);          // V8 e Y8 ya hacen de entrada al bloque común
+  var PLAN_JUAN = ["E0", "V0", "Y0"];        // rutas cuyo plan de 7 días usa el Evangelio de Juan
   function serie(prefijo, desde, hasta) {
     var out = [];
     for (var n = desde; n <= hasta; n++) out.push(prefijo + n);
@@ -28,13 +30,17 @@
     O1: serie("O", 1, 5).concat(COMUN),
     R3: ["R3", "R4", "R5"].concat(COMUN),
     K0: serie("K", 0, 10).concat(COMUN),
+    V0: ["V0", "V1", "V2@", "V3", "V4a", "V4b", "V4c", "V5", "V6", "V7", "V8"].concat(COMUN_SIN_J0),
+    Y0: ["Y0", "Y1", "Y2", "Y3a", "Y3b", "Y3c", "Y4", "Y5", "Y6", "Y7", "Y7b", "Y8"].concat(COMUN_SIN_J0),
     F0: serie("F", 0, 8),
     J0: COMUN,
     S3: ["S3", "S3b", "S3c"]
   };
   var RESUMENES = {
     B3f: { claves: ["B2", "B3a", "B3b", "B3d", "B3e"] },
-    A7: { claves: ["A2a", "A2b", "A3", "A4", "A5"] }
+    A7: { claves: ["A2a", "A2b", "A3", "A4", "A5"] },
+    V5: { claves: ["V4a", "V4b", "V4c"], minimo: 2 },
+    Y4: { claves: ["Y3a", "Y3b", "Y3c"], minimo: 2 }
   };
 
   /* ---------- Estado ---------- */
@@ -69,6 +75,10 @@
       var e1 = respuesta("E1");
       return ["E4a", "E4b", "E4c", "E4d"][typeof e1 === "number" ? e1 : 3];
     }
+    if (c === "V2@") {
+      var v1 = respuesta("V1");
+      return ["V2a", "V2b", "V2c", "V2d"][typeof v1 === "number" ? v1 : 3];
+    }
     return c;
   }
   function flujoActual() { return FLUJOS[estado.flujo] || FLUJOS.INICIO; }
@@ -100,6 +110,8 @@
     else if (FLUJOS[destino]) {
       if (estado.flujo === "INICIO" || estado.flujo === "INICIO2" || estado.flujo === "D0") {
         estado.ruta = estado.flujo === "D0" ? "D0" : (destino === "INICIO2" ? null : destino);
+      } else if (destino === "V0" || destino === "Y0") {
+        estado.ruta = destino;                  // cambio entre las rutas de devotos y de orishas
       }
       estado.flujo = destino; estado.i = 0; estado.desvio = null;
     }
@@ -243,7 +255,7 @@
         var s = r === "Sí" ? "✔" : r === "No" ? "✖" : "?";
         return "- " + s + " " + resto;
       });
-      var v2 = si >= 3 ? variantes[0] : variantes[1];
+      var v2 = si >= (RESUMENES[codigo].minimo || 3) ? variantes[0] : variantes[1];
       if (v2) letraPequena.push({ texto: v2.texto, clase: "aviso" });
     } else {
       variantes.forEach(function (v) {
@@ -349,7 +361,7 @@
 
     // Pie de despedida en las salidas
     if (["S1", "S2", "S3c"].indexOf(codigo) >= 0 && P.SF) tarjeta.appendChild(el("div", { class: "aviso" }, md(P.SF.cuerpo)));
-    if (codigo === "S2" && estado.ruta === "E0") {
+    if (codigo === "S2" && PLAN_JUAN.indexOf(estado.ruta) >= 0) {
       tarjeta.appendChild(el("p", { class: "aviso" }, inl("**En tu caso te sugerimos el Evangelio de Juan:** capítulos 1-3, 4-5, 6-7, 8-9, 10-11, 12-17 y 18-21, uno por día.")));
     }
 
@@ -368,7 +380,7 @@
       var d = b.destino;
       var esContinuar = /^(Continuar|Siguiente|Seguir|Vamos|Empezar|Ya está)/i.test(b.etiqueta);
       if (/Biblia/i.test(d)) {
-        var libro = estado.ruta === "E0" ? "Juan 1" : "Marcos 1";
+        var libro = PLAN_JUAN.indexOf(estado.ruta) >= 0 ? "Juan 1" : "Marcos 1";
         explicitos.push(el("a", { class: "btn", href: "https://www.biblegateway.com/passage/?search=" + encodeURIComponent(libro) + "&version=RVR1960", target: "_blank", rel: "noopener" },
           inl("Empezar hoy: leer " + libro + " ↗")));
         return;

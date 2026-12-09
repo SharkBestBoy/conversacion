@@ -30,13 +30,23 @@ window.CONTENIDO = {
      "respuesta": null
     },
     {
-     "etiqueta": "**Tengo otra religión**",
-     "destino": "D0",
+     "etiqueta": "**Soy católico**",
+     "destino": "K0",
      "respuesta": null
     },
     {
-     "etiqueta": "**Soy católico / creo en los santos y la Virgen**",
-     "destino": "K0",
+     "etiqueta": "**Le rezo a un santo o a una Virgen, o le hago promesas** (San Lázaro, la Caridad, Guadalupe…)",
+     "destino": "V0",
+     "respuesta": null
+    },
+    {
+     "etiqueta": "**Creo en los orishas o practico la santería**",
+     "destino": "Y0",
+     "respuesta": null
+    },
+    {
+     "etiqueta": "**Tengo otra religión**",
+     "destino": "D0",
      "respuesta": null
     },
     {
@@ -2173,6 +2183,650 @@ window.CONTENIDO = {
    "teorias": [],
    "botones_txt": "[Sí, ya lo creo: ir a \"Dios hecho hombre\" → J5] · [Quiero repasar las pruebas igualmente → J0]"
   },
+  "V0": {
+   "codigo": "V0",
+   "titulo": "Nadie hace una promesa porque sí",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "V1"
+    },
+    {
+     "etiqueta": "También creo en los orishas: ir a esa ruta",
+     "destino": "Y0"
+    }
+   ],
+   "cuerpo": "Detrás de una promesa casi siempre hay **amor**. Un hijo enfermo. Una madre en el hospital. Un viaje peligroso. Un problema sin salida.\n\nRezaste porque alguien te importaba. Y porque creíste que **alguien más grande que tú podía escucharte**.\n\nEn eso estamos de acuerdo contigo.\n\nNo venimos a burlarnos de tu fe ni de lo que te enseñaron en casa. Y da igual si te consideras católico o si hace años que no entras en una iglesia.\n\nSolo te proponemos una pregunta, con la Biblia abierta: **¿quién es el que escucha?**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → V1] · [También creo en los orishas: ir a esa ruta → Y0]"
+  },
+  "V1": {
+   "codigo": "V1",
+   "titulo": "Cuéntanos a quién acudes",
+   "tipo": "selector (se guarda para V2)",
+   "botones": [],
+   "cuerpo": "Cuando tienes un problema de verdad, ¿a quién le rezas más?",
+   "opciones": [
+    {
+     "etiqueta": "**A San Lázaro**",
+     "destino": null,
+     "respuesta": null
+    },
+    {
+     "etiqueta": "**A la Virgen**: la Caridad del Cobre, Guadalupe u otra",
+     "destino": null,
+     "respuesta": null
+    },
+    {
+     "etiqueta": "**A otro santo**: San Judas, Santa Bárbara, San Antonio…",
+     "destino": null,
+     "respuesta": null
+    },
+    {
+     "etiqueta": "**A varios**, según lo que necesite",
+     "destino": null,
+     "respuesta": null
+    }
+   ],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "las 4 opciones → V2"
+  },
+  "V2a": {
+   "codigo": "V2a",
+   "titulo": "Los dos Lázaros",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "V3"
+    }
+   ],
+   "cuerpo": "En la Biblia hay **dos** hombres con ese nombre:\n- **El mendigo** lleno de llagas, al que se acercaban los perros. Es el personaje de una **historia que contó Jesús** *(Lucas 16:19-31)*. A él se parece la imagen que conoces.\n- **El amigo de Jesús**, que enfermó y **murió** *(Juan 11:1-44)*.\n\nFíjate en el segundo. Llevaba cuatro días en la tumba. Ya no podía ayudar a nadie, ni a sí mismo.\n\nEntonces Jesús lloró por él y lo llamó: \"**¡Lázaro, ven fuera!**\" *(Juan 11:43)*. Y salió vivo.\n\nLázaro no hizo el milagro. **Lo recibió.** ¿Y si el que puede ayudarte es **el que lo llamó por su nombre**?\n\n> \"Yo soy la resurrección y la vida; el que cree en mí, aunque esté muerto, vivirá.\" *(Juan 11:25)*",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [
+    {
+     "titulo": "¿Y cuál de los dos es San Lázaro?",
+     "cuerpo": "La Iglesia católica recuerda como santo al amigo de Jesús, Lázaro de Betania. En la devoción popular, su nombre se unió a la imagen del mendigo de la parábola, con sus muletas y sus perros. En Cuba, además, muchos lo identifican con el orisha Babalú Ayé."
+    }
+   ],
+   "fuentes": [
+    "**Fuentes:** Lucas 16:19-31; Juan 11:1-44. Vatican News, santoral del 29 de julio. \"Devoción por San Lázaro en Cuba\", Wikipedia en español."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → V3]"
+  },
+  "V2b": {
+   "codigo": "V2b",
+   "titulo": "Muchos nombres, una sola madre",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "V3"
+    }
+   ],
+   "cuerpo": "La Caridad del Cobre, Guadalupe, Regla, Fátima… Para la Iglesia católica no son mujeres distintas. Son **nombres de una sola**: María, la madre de Jesús.\n\nDios la eligió, y ella dijo que sí. Merece todo nuestro respeto.\n\nEntonces, ¿qué hacía **ella** cuando alguien tenía un problema?\n\nEn una boda en Caná se acabó el vino. María no hizo el milagro. Fue a contárselo a Jesús, y luego dijo a los sirvientes:\n\n> \"Haced todo lo que os dijere.\" *(Juan 2:5)*\n\nSon sus últimas palabras en los evangelios. Y Jesús convirtió el agua en vino.\n\nUna buena madre no se queda con tu mirada: la lleva hacia su Hijo. **¿Y si hoy le hicieras caso?**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [
+    {
+     "titulo": "\"La Virgen es madre, y una madre entiende mejor.\"",
+     "cuerpo": "Es muy humano sentirlo, sobre todo si tu madre fue tu refugio. Pero Dios también habla así de sí mismo: \"Como aquel a quien consuela su madre, así os consolaré yo a vosotros\" *(Isaías 66:13)*. La ternura que buscas en ella **nació en Él**."
+    }
+   ],
+   "fuentes": [
+    "**Fuentes:** Juan 2:1-11. \"Virgen de la Caridad del Cobre\" y \"Nuestra Señora de Guadalupe\", Wikipedia en español."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → V3]"
+  },
+  "V2c": {
+   "codigo": "V2c",
+   "titulo": "¿Y ellos a quién acudían?",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "V3"
+    }
+   ],
+   "cuerpo": "Algunos de los santos más queridos caminaron con Jesús. **Judas Tadeo**, al que se le piden las causas difíciles, fue uno de los doce apóstoles. De otros, como santa Bárbara, casi todo lo que sabemos viene de la tradición.\n\n¿Qué hacía Judas Tadeo cuando no entendía algo? **Se lo preguntaba a Jesús** *(Juan 14:22)*. Y Jesús le habló de quien lo ama: mi Padre y yo \"**vendremos a él, y haremos morada con él**\" *(Juan 14:23)*. No una visita: **una casa**.\n\nCuando Pedro curó a un hombre que no podía andar, la gente lo miró asombrada. Pedro protestó:\n\n> \"¿Por qué ponéis los ojos en nosotros, como si por nuestro poder o piedad hubiésemos hecho andar a este?\" *(Hechos 3:12)*\n\nEllos no querían quedarse con las miradas. **Señalaban a Jesús.**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [
+    "**Fuentes:** Lucas 6:16; Juan 14:22-23; Hechos 3:1-16. \"Judas Tadeo\" y \"Bárbara de Nicomedia\", Wikipedia en español."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → V3]"
+  },
+  "V2d": {
+   "codigo": "V2d",
+   "titulo": "Uno para cada problema",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "V3"
+    }
+   ],
+   "cuerpo": "San Judas para lo imposible. San Antonio para lo perdido. San Lázaro para la salud. La Virgen para los hijos.\n\nSe entiende. Cuando algo duele de verdad, uno toca **todas las puertas**.\n\nPero puede ser agotador: ¿a quién le toca esto? ¿Le recé bien? ¿Y si era otro?\n\nImagina que hubiera **uno solo** que pudiera con todo, que ya te conociera y que nunca te dijera \"eso no es lo mío\".\n\n> \"Sean conocidas vuestras peticiones delante de Dios en toda oración y ruego.\" *(Filipenses 4:6)*\n\n> \"Echando toda vuestra ansiedad sobre él, porque **él tiene cuidado de vosotros**.\" *(1 Pedro 5:7)*\n\nToda tu ansiedad. No solo una parte. **¿Y si bastara con una puerta?**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → V3]"
+  },
+  "V3": {
+   "codigo": "V3",
+   "titulo": "Una pregunta solo para ti",
+   "tipo": "selector privado (\"tu respuesta no se guarda ni se envía\")",
+   "botones": [],
+   "cuerpo": "Piensa en lo que has pedido o prometido.\n\n> **¿Qué sientes cuando lo recuerdas?**",
+   "opciones": [
+    {
+     "etiqueta": "**Gratitud: me ayudó.**",
+     "destino": null,
+     "respuesta": "Qué bueno que seas agradecido: mucha gente recibe y se olvida. Vamos a ver de dónde viene lo bueno que nos pasa."
+    },
+    {
+     "etiqueta": "**Peso: me da miedo no cumplir.**",
+     "destino": null,
+     "respuesta": "Gracias por decirlo. Muchos cargan con eso en silencio. Quien te ama no quiere que vivas con ese miedo. Sigue: hay una pantalla pensada para ti."
+    },
+    {
+     "etiqueta": "**Dolor: pedí, y no pasó.**",
+     "destino": null,
+     "respuesta": "Lo sentimos mucho. No fue porque rezaras mal ni porque prometieras poco. Jesús también lloró ante la tumba de un amigo. No tenemos todas las respuestas, pero no estás solo."
+    },
+    {
+     "etiqueta": "**Costumbre: en mi casa siempre se hizo.**",
+     "destino": null,
+     "respuesta": "Es bonito tener algo que une a la familia. Hoy puedes hacerte la pregunta por ti mismo: ¿a quién le hablo cuando rezo?"
+    }
+   ],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "las 4 opciones → respuesta → V4a"
+  },
+  "V4a": {
+   "codigo": "V4a",
+   "titulo": "A las tres de la mañana",
+   "tipo": "acuerdo",
+   "botones": [],
+   "cuerpo": "Una niña tiene fiebre y llama a su padre a las tres de la mañana. Él se levanta corriendo.\n\n¿Te lo imaginas diciéndole: \"Te ayudo, pero **qué me das a cambio**\"?\n\nUna promesa nace del amor. Pero a veces, sin querer, se parece a un trato: \"si tú me das esto, yo te doy aquello\".\n\nJesús comparó a Dios con un buen padre: \"¿**cuánto más** vuestro Padre que está en los cielos dará buenas cosas a los que le pidan?\" *(Mateo 7:11)*. A los que le **pidan**. No a los que le paguen.\n\n> **¿De acuerdo en que quien te ama de verdad no te cobra por ayudarte?**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "Sí / No / No estoy seguro → V4b"
+  },
+  "V4b": {
+   "codigo": "V4b",
+   "titulo": "Si el dueño de la casa te invita",
+   "tipo": "acuerdo",
+   "botones": [],
+   "cuerpo": "Muchos acuden a un santo porque sienten que Dios está lejos, o muy ocupado, o que ellos no son dignos de hablarle.\n\nEs humildad, y la respetamos. Pero mira a quién recibía Jesús: a leprosos, a madres desesperadas, a gente de mala fama. **No había que ser importante ni digno para acercarse.**\n\nY a todos les dijo: \"**Venid a mí** todos los que estáis trabajados y cargados, y yo os haré descansar\" *(Mateo 11:28)*.\n\n> **¿De acuerdo en que, si Jesús mismo te invita, puedes hablarle directamente?**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [
+    {
+     "titulo": "\"Yo solo le pido al santo que interceda por mí.\"",
+     "cuerpo": "Es una distinción justa: no es lo mismo pedir a alguien que rece por ti que adorarlo. Pero la Biblia dice que hay \"**un solo mediador** entre Dios y los hombres, Jesucristo hombre\" *(1 Timoteo 2:5)*, y no muestra a nadie rezándole a un creyente que ya murió. Si la puerta principal está abierta, **¿por qué buscar otra?**"
+    }
+   ],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "Sí / No / No estoy seguro → V4c"
+  },
+  "V4c": {
+   "codigo": "V4c",
+   "titulo": "Diez se curaron. Uno volvió",
+   "tipo": "acuerdo",
+   "botones": [],
+   "cuerpo": "Diez leprosos le gritaron a Jesús desde lejos, pidiendo compasión. Los diez quedaron sanos. **Solo uno volvió** a darle las gracias.\n\nJesús preguntó: \"¿No son diez los que fueron limpiados? Y los nueve, **¿dónde están?**\" *(Lucas 17:17)*.\n\nNo les quitó la salud a los otros nueve. Pero el que volvió encontró algo más grande que la curación: **lo encontró a Él**.\n\nLa Biblia dice que \"toda buena dádiva y todo don perfecto **desciende de lo alto**\", del Padre *(Santiago 1:17)*.\n\n> **¿De acuerdo en que lo bueno que has recibido viene, al final, de Dios?**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [
+    {
+     "titulo": "\"Pero a mí el santo me cumplió. Yo lo viví.\"",
+     "cuerpo": "No negamos lo que viviste, ni podemos explicar cada caso. Nos alegramos contigo. Solo te dejamos la pregunta de los diez leprosos: si lo bueno viene de Dios, ¿has vuelto alguna vez a darle las gracias **a Él**?"
+    }
+   ],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "Sí / No / No estoy seguro → V5"
+  },
+  "V5": {
+   "codigo": "V5",
+   "titulo": "Mira lo que tú mismo has dicho",
+   "tipo": "interactivo (resumen dinámico)",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "V6"
+    }
+   ],
+   "cuerpo": "Esto es lo que **tú** has respondido:\n- ✔/✖/? Quien me ama de verdad no me cobra por ayudarme.\n- ✔/✖/? Si Jesús me invita, puedo hablarle directamente.\n- ✔/✖/? Lo bueno que he recibido viene, al final, de Dios.\n\nNadie te ha pedido que dejes de querer a nadie. Solo hemos seguido el camino del regalo **hasta quien lo da**.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [
+    {
+     "cond": "Si respondió \"Sí\" en 2 o más",
+     "texto": "Entonces quizá ya no necesitas ofrecer nada para que te escuchen. Falta ver por qué es gratis para ti, y cuánto le costó a Él."
+    },
+    {
+     "cond": "Si respondió \"Sí\" en menos de 2",
+     "texto": "Gracias por responder con sinceridad. No hace falta que lo veas claro ahora. Lo que viene no es un argumento: es una historia."
+    }
+   ],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → V6]"
+  },
+  "V6": {
+   "codigo": "V6",
+   "titulo": "Él hizo el camino por ti",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "V7"
+    }
+   ],
+   "cuerpo": "Quizá has visto a alguien llegar a un santuario de rodillas, con la piel rota. Quizá fuiste tú. Cuesta mirarlo sin emocionarse: **eso se hace por amor**.\n\nAhora mira a otro que caminó con el cuerpo roto. Llevaba una cruz. No iba a pagar un favor: **iba a hacerlo**. Y lo hacía por ti.\n\nAntes de morir dijo: \"**Consumado es**\" *(Juan 19:30)*. Cumplido. Terminado. No queda deuda.\n\n> \"Por gracia sois salvos por medio de la fe; y esto no de vosotros, pues es **don de Dios**.\" *(Efesios 2:8)*\n\nDurante años quizá pensaste: \"¿qué puedo prometerle para que me ayude?\". La buena noticia es al revés: **Él hizo la promesa, y Él la cumplió.**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → V7]"
+  },
+  "V7": {
+   "codigo": "V7",
+   "titulo": "¿Y si no cumplí?",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "V8"
+    }
+   ],
+   "cuerpo": "Hay quien vive con esa angustia: \"Si no voy este año, me castiga\". \"Esto me pasó por no cumplir\".\n\nPero Jesús no recibía así a la gente. Quien se le acercaba con las manos vacías encontraba **compasión**, no una cuenta pendiente.\n\n> \"El perfecto amor **echa fuera el temor**.\" *(1 Juan 4:18)*\n\n> \"Ninguna condenación hay para los que están en Cristo Jesús.\" *(Romanos 8:1)*\n\nSi algo te pesa, puedes decírselo a Él hoy mismo, con tus palabras. No hace falta ir a ningún sitio ni hacerte daño. \"**Misericordia quiero, y no sacrificio**\" *(Mateo 9:13)*.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [
+    {
+     "titulo": "Entonces, ¿tengo que cumplir la promesa que hice?",
+     "cuerpo": "La Biblia se toma en serio lo que le prometemos a Dios: \"Cuando a Dios haces promesa, no tardes en cumplirla\" *(Eclesiastés 5:4)*. Por eso, habla con Él con sinceridad. Si prometiste algo bueno, como ayudar a alguien, hazlo **por gratitud, no por miedo**. Si prometiste hacerte daño, Él no lo necesita. Y si fallaste, \"él es fiel y justo para perdonar\" *(1 Juan 1:9)*."
+    },
+    {
+     "titulo": "Estoy rezando por un enfermo",
+     "cuerpo": "Sigue orando, y háblale a Jesús de esa persona por su nombre. Y sigue también con los médicos y el tratamiento: una cosa no quita la otra. Dios también cuida a través de manos humanas. No podemos prometerte que todo saldrá como deseas. Sí que **no tendrás que pasarlo solo**."
+    }
+   ],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → V8]"
+  },
+  "V8": {
+   "codigo": "V8",
+   "titulo": "Esta vez, háblale a Él",
+   "tipo": "selector",
+   "botones": [
+    {
+     "etiqueta": "Quiero saber quién es Jesús, desde el principio",
+     "destino": "J1"
+    },
+    {
+     "etiqueta": "Ya creo en Él: ir a \"Dios hecho hombre\"",
+     "destino": "J5"
+    }
+   ],
+   "cuerpo": "Te proponemos algo pequeño. Esta noche, cuando reces, prueba a decirlo así:\n\n> **\"Jesús, hoy quiero hablarte a ti. Tú sabes lo que me preocupa. No traigo nada para pagarte. Si de verdad me escuchas, ayúdame a conocerte.\"**\n\nSin vela, sin promesa, sin trato. Solo tú y Él. Si prefieres no hacerlo, también está bien.\n\nY si vas a hablarle, querrás saber **quién es**. ¿Un hombre bueno? ¿Un santo más? ¿O alguien mucho más grande?\n\n**¿Por dónde quieres seguir?**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Quiero saber quién es Jesús, desde el principio → J1] · [Ya creo en Él: ir a \"Dios hecho hombre\" → J5]"
+  },
+  "Y0": {
+   "codigo": "Y0",
+   "titulo": "Una fe que sobrevivió a las cadenas",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "Y1"
+    },
+    {
+     "etiqueta": "Le rezo sobre todo a un santo o a una Virgen: ir a esa ruta",
+     "destino": "V0"
+    }
+   ],
+   "cuerpo": "Tu tradición llegó a América con personas arrancadas de África. Les quitaron la tierra, la familia y la libertad. **No pudieron quitarles la fe.** Eso merece respeto.\n\nY hay algo que debemos decir con vergüenza: muchos de los que las encadenaron **se llamaban cristianos**. Fue un pecado terrible y una traición a Jesús. **Lo lamentamos.**\n\nTambién hay algo en lo que estamos de acuerdo: el mundo no es solo lo que se ve. Hay un Creador, hay una realidad espiritual, y necesitamos ayuda.\n\nNo venimos a insultar a tus mayores. Queremos hacerte **una pregunta sobre el Creador**.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [
+    "**Fuentes:** J. Fernández Cano, *Gazeta de Antropología* 21 (2005), art. 17, sobre la santería cubana. \"Santería\", Wikipedia en inglés."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → Y1] · [Le rezo sobre todo a un santo o a una Virgen: ir a esa ruta → V0]"
+  },
+  "Y1": {
+   "codigo": "Y1",
+   "titulo": "Cuéntanos qué es para ti",
+   "tipo": "selector privado (\"tu respuesta no se guarda ni se envía\")",
+   "botones": [],
+   "cuerpo": "> **¿Qué es lo que más te acerca a tu tradición?**",
+   "opciones": [
+    {
+     "etiqueta": "**Protección**: sentirme cuidado",
+     "destino": null,
+     "respuesta": "Todos necesitamos saber que alguien nos cuida. Guarda esta pregunta: ¿quién es el más fuerte de todos, y qué siente por ti?"
+    },
+    {
+     "etiqueta": "**Salud o solución** a un problema",
+     "destino": null,
+     "respuesta": "Cuando algo duele, uno busca ayuda donde sea. Jesús pasó buena parte de su vida con gente así. Vas a conocerlo."
+    },
+    {
+     "etiqueta": "**Guía** para saber qué hacer",
+     "destino": null,
+     "respuesta": "Querer decidir bien es sabio. La Biblia dice que si a alguien le falta sabiduría, se la pida a Dios, 'el cual da a todos abundantemente y sin reproche' (Santiago 1:5)."
+    },
+    {
+     "etiqueta": "**Mis raíces**: mi familia y mis mayores",
+     "destino": null,
+     "respuesta": "Honrar a los que vinieron antes es algo muy valioso. Nadie te pide que te avergüences de ellos. Solo que te hagas, por ti mismo, una pregunta más."
+    }
+   ],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "las 4 opciones → respuesta → Y2"
+  },
+  "Y2": {
+   "codigo": "Y2",
+   "titulo": "El Creador que está lejos",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "Y3a"
+    }
+   ],
+   "cuerpo": "Tu tradición enseña que hay un ser supremo, creador de todo: **Olodumare**, también llamado Olofi u Olorun.\n\nPero suele decirse que está **lejos** y que casi no interviene en la vida de la gente. Por eso se acude a los orishas.\n\nHace casi dos mil años, en Atenas, Pablo habló ante personas que honraban a muchos dioses. No se burló de ellas. Les dijo que el Dios que hizo el mundo \"**no está lejos de cada uno de nosotros**\" *(Hechos 17:27)*.\n\n> **¿Y si el Creador no quisiera quedarse lejos?**\n> **¿Y si quisiera conocerte a ti, por tu nombre?**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [
+    "**Fuentes:** \"Santería\", Wikipedia en inglés, apartado sobre Olodumare y los orichas. P. Boi, \"La santería cubana\", *Meer* (2023). Hechos 17:16-34."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → Y3a]"
+  },
+  "Y3a": {
+   "codigo": "Y3a",
+   "titulo": "¿De dónde viene el ashé?",
+   "tipo": "acuerdo",
+   "botones": [],
+   "cuerpo": "En tu tradición, el **ashé** (o aché) es la fuerza que da vida y hace que las cosas ocurran. Está en los orishas, en las plantas, en las palabras.\n\nPero su fuente última es **Olodumare**. Los demás la reciben.\n\nPiensa en un río. Puedes beber de muchos arroyos, y todos traen agua. Pero ninguno la **fabrica**: viene del manantial.\n\n> **¿De acuerdo en que la Fuente es más grande que todo lo que recibe de ella?**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [
+    "**Fuente:** \"Santería\", Wikipedia en inglés (Olodumare como fuente última del aché)."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "Sí / No / No estoy seguro → Y3b"
+  },
+  "Y3b": {
+   "codigo": "Y3b",
+   "titulo": "Si fueras tú",
+   "tipo": "acuerdo",
+   "botones": [],
+   "cuerpo": "Imagina que tienes un hijo. Lo quisiste antes de que naciera.\n\n¿Te gustaría que, para hablar contigo, tuviera que pasar **siempre** por otra persona? ¿Que pensara que estás demasiado lejos para escucharlo?\n\nJesús llamaba al Creador \"**Padre**\" y nos enseñó a hacer lo mismo *(Mateo 6:9)*. Y a los suyos les dijo: \"Ya no os llamaré siervos… os he llamado **amigos**\" *(Juan 15:15)*.\n\n> **¿De acuerdo en que un Creador que te ama querría que le hablaras directamente?**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "Sí / No / No estoy seguro → Y3c"
+  },
+  "Y3c": {
+   "codigo": "Y3c",
+   "titulo": "¿Cuándo está todo pagado?",
+   "tipo": "acuerdo",
+   "botones": [],
+   "cuerpo": "Sabes lo que es **dar**: tiempo, esfuerzo, ofrendas. Muchos lo hacen con una entrega que impresiona.\n\nPero la vida trae otro problema. Y con él, otra consulta, otra obra, otra ofrenda.\n\nResponde solo para ti: ¿has sentido alguna vez que **ya está**? ¿Que no debes nada? ¿Que puedes descansar?\n\n> **¿De acuerdo en que sería una buena noticia que alguien lo hubiera pagado todo, de una vez para siempre?**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "Sí / No / No estoy seguro → Y4"
+  },
+  "Y4": {
+   "codigo": "Y4",
+   "titulo": "Mira lo que tú mismo has dicho",
+   "tipo": "interactivo (resumen dinámico)",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "Y5"
+    }
+   ],
+   "cuerpo": "Esto es lo que **tú** has respondido:\n- ✔/✖/? La Fuente es más grande que todo lo que recibe de ella.\n- ✔/✖/? Un Creador que me ama querría que le hablara directamente.\n- ✔/✖/? Sería una buena noticia que alguien lo hubiera pagado todo.\n\nLas tres cosas son justo lo que los cristianos decimos que ocurrió **en Jesús**: la Fuente se acercó, nos habló y pagó.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [
+    {
+     "cond": "Si respondió \"Sí\" en 2 o más",
+     "texto": "Quizá lo que buscas no es un poder más, sino al dueño de todo poder. Veamos si de verdad vino."
+    },
+    {
+     "cond": "Si respondió \"Sí\" en menos de 2",
+     "texto": "Gracias por responder con sinceridad. No tienes que estar de acuerdo para seguir. Mira la historia y júzgala tú."
+    }
+   ],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → Y5]"
+  },
+  "Y5": {
+   "codigo": "Y5",
+   "titulo": "Tú entiendes algo que otros olvidaron",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "Y6"
+    }
+   ],
+   "cuerpo": "A mucha gente de hoy le extraña la palabra **sacrificio**. A ti no. Sabes que lo valioso cuesta, y que la vida está en la sangre.\n\nEl pueblo de la Biblia también lo sabía. Durante siglos ofreció animales en el Templo. Pero había que repetirlo, una y otra vez, porque \"la sangre de los toros y de los machos cabríos **no puede quitar los pecados**\" *(Hebreos 10:4)*. Era una señal de algo mayor.\n\nUn día, Juan el Bautista vio venir a Jesús y dijo: \"He aquí **el Cordero de Dios**, que quita el pecado del mundo\" *(Juan 1:29)*.\n\nEsta vez no fue el ser humano quien llevó una ofrenda a Dios. **Dios mismo se ofreció por nosotros**, \"una vez para siempre\" *(Hebreos 10:10)*.\n\nDespués de eso, **no hace falta más sangre**.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [
+    "**Fuentes:** Levítico 17:11; Hebreos 10:1-14."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → Y6]"
+  },
+  "Y6": {
+   "codigo": "Y6",
+   "titulo": "¿De qué lado estaba Jesús?",
+   "tipo": "texto y desplegable",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "Y7"
+    }
+   ],
+   "cuerpo": "Quizá piensas: \"Jesús es el dios de los que nos esclavizaron\". Se entiende. Pero mira quién fue:\n- Nació **pobre**, en un pueblo ocupado por un imperio.\n- Ese imperio lo azotó y lo mató con un castigo propio de **esclavos**.\n- Dijo que venía \"a pregonar **libertad a los cautivos**… a poner en libertad a los oprimidos\" *(Lucas 4:18)*.\n\nY África estuvo en esta historia **desde el principio**. Simón, de Cirene, en el norte de África, le ayudó a llevar la cruz *(Marcos 15:21)*. Uno de los primeros bautizados que cuenta la Biblia fue un alto funcionario africano *(Hechos 8:26-39)*.\n\nLos amos usaron su nombre. **Él no estaba de su lado.**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [
+    {
+     "titulo": "¿Y los santos que se unieron a los orishas?",
+     "cuerpo": "A los africanos esclavizados los bautizaban, y muchos siguieron honrando a sus orishas tras la imagen de un santo: Changó con santa Bárbara, Ochún con la Caridad del Cobre, Yemayá con la Virgen de Regla, Babalú Ayé con San Lázaro. Hoy algunos practicantes insisten en que **no son lo mismo**. Por eso te invitamos a conocer a Jesús **por sí mismo**, sin máscara de nadie: con lo que dijo e hizo."
+    }
+   ],
+   "fuentes": [
+    "**Fuentes:** J. Fernández Cano, *Gazeta de Antropología* 21 (2005), art. 17. \"¿Qué es la santería?\", Telemundo 51. Sobre la crucifixión como castigo de esclavos: M. Hengel, *Crucifixion* (1977)."
+   ],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → Y7]"
+  },
+  "Y7": {
+   "codigo": "Y7",
+   "titulo": "Una pregunta solo para ti",
+   "tipo": "selector privado (\"tu respuesta no se guarda ni se envía\")",
+   "botones": [],
+   "cuerpo": "No todo el mundo lo siente. Pero algunos cargan con ello en silencio.\n\n> **¿Hay algo que te dé miedo?**",
+   "opciones": [
+    {
+     "etiqueta": "**Que alguien me haga un daño**",
+     "destino": null,
+     "respuesta": "Es una angustia muy real. Pablo escribió que ni ángeles, ni principados, ni potestades, ni ninguna otra cosa nos podrá separar del amor de Dios (Romanos 8:38-39). Nada. Nadie."
+    },
+    {
+     "etiqueta": "**Que me castiguen si me alejo**",
+     "destino": null,
+     "respuesta": "Gracias por la confianza. Jesús no retiene a nadie con amenazas. De los suyos dijo: 'nadie las arrebatará de mi mano' (Juan 10:28). Es una mano que cuida, no que aprieta."
+    },
+    {
+     "etiqueta": "**Perder a mi familia o a mi gente**",
+     "destino": null,
+     "respuesta": "Es un miedo muy comprensible. Seguir a Jesús no es dejar de quererlos: es aprender a quererlos más. Y puedes ir despacio. Nadie te apura."
+    },
+    {
+     "etiqueta": "**Nada, vivo tranquilo**",
+     "destino": null,
+     "respuesta": "Nos alegramos. Entonces puedes mirar lo que sigue con calma y decidir si es verdad."
+    }
+   ],
+   "comun": "",
+   "desplegables": [],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "las 4 opciones → respuesta → Y7b"
+  },
+  "Y7b": {
+   "codigo": "Y7b",
+   "titulo": "No un resguardo. Una Persona",
+   "tipo": "texto",
+   "botones": [
+    {
+     "etiqueta": "Continuar",
+     "destino": "Y8"
+    }
+   ],
+   "cuerpo": "La Biblia no dice que el mundo espiritual sea un cuento. Dice algo mejor: que **Jesús está por encima de todo él**. En la cruz venció a los \"principados\" y a las \"potestades\", \"**triunfando sobre ellos**\" *(Colosenses 2:15)*.\n\n> \"**Mayor es el que está en vosotros**, que el que está en el mundo.\" *(1 Juan 4:4)*\n\nPero Jesús no es un resguardo más fuerte que se lleva en el bolsillo. Es **Alguien** que te conoce y te quiere.\n\nY seremos honestos: seguirlo no quita todos los problemas. Él mismo lo avisó: \"En el mundo tendréis aflicción; pero confiad, **yo he vencido al mundo**\" *(Juan 16:33)*.\n\nNo te promete una vida sin golpes. Te promete que **ya no tendrás que vivir con miedo**.",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [
+    {
+     "titulo": "Creo que alguien me ha hecho un daño. ¿Qué hago?",
+     "cuerpo": "Puedes pedirle ayuda a Jesús ahora mismo, con palabras sencillas. No necesitas pagar, ni devolver el golpe, ni averiguar quién fue. Habla también con alguien de confianza. Y si tienes síntomas, no duermes o la angustia no te deja vivir, **ve al médico**: pedir esa ayuda no es falta de fe."
+    }
+   ],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Continuar → Y8]"
+  },
+  "Y8": {
+   "codigo": "Y8",
+   "titulo": "El Creador tiene rostro",
+   "tipo": "texto y desplegable",
+   "botones": [
+    {
+     "etiqueta": "Investigar a Jesús",
+     "destino": "J1"
+    }
+   ],
+   "cuerpo": "Empezamos con una pregunta: ¿y si el Creador no quisiera quedarse lejos?\n\nLos cristianos creemos que **no se quedó lejos**. Que el que hizo el cielo, el mar, el río y el trueno **se hizo hombre** y caminó entre nosotros. Se llama **Jesús**.\n\nEs una afirmación enorme. No tienes que creerla porque lo digamos nosotros. Se puede **investigar**: qué dijo, qué hizo y qué pasó con su tumba.\n\nY si quieres, puedes hablarle tú mismo al Creador, sin nadie en medio:\n\n> **\"Tú que me hiciste: si eres como dice Jesús, quiero conocerte. Muéstramelo.\"**",
+   "opciones": [],
+   "comun": "",
+   "desplegables": [
+    {
+     "titulo": "¿Puedo seguir a Jesús y también a mis orishas?",
+     "cuerpo": "Merece una respuesta clara. Jesús no pide un sitio en el altar junto a otros: \"Ninguno puede servir a dos señores\" *(Mateo 6:24)*. No es celos de alguien inseguro. Es como un matrimonio: el amor entero no se reparte. Pero **no tienes que decidirlo hoy**. Primero, conócelo. Si es quien dijo ser, verás que no te falta nada."
+    }
+   ],
+   "fuentes": [],
+   "variantes": [],
+   "casillas": [],
+   "teorias": [],
+   "botones_txt": "[Investigar a Jesús → J1]"
+  },
   "F0": {
    "codigo": "F0",
    "titulo": "Gracias por querer compartir lo más valioso que tienes",
@@ -2223,7 +2877,7 @@ window.CONTENIDO = {
      "destino": "F3"
     }
    ],
-   "cuerpo": "La pregunta más útil no es \"¿crees en Dios?\", sino \"**¿por qué no crees?**\" o \"**¿qué te alejó?**\". Muchas veces la respuesta no es un argumento, sino **una historia**.\n\n| Si tu amigo dice… | Probablemente es… | Lo que necesita primero | Ruta |\n|---|---|---|---|\n| \"No hay evidencia\" | Ateo racionalista | Rigor, respeto y buenas razones | A1 |\n| \"Si Dios existe, ¿por qué permitió…?\" o \"La Iglesia me hizo daño\" | Ateo herido | **Ser escuchado.** Compasión antes que argumentos | A2 |\n| \"No sé, no se puede saber\" | Agnóstico | Un motivo para buscar | B |\n| \"Creo en Dios, pero no en las religiones\" | Dios sin religión | Ver que Jesús no es una religión, sino una Persona | C |\n| \"Creo en la energía, en el universo\" | Espiritual sin Dios personal | Pasar de \"algo\" a \"Alguien\" | C2 |\n| \"Soy musulmán / judío / budista…\" | Otra religión | Respeto profundo y la pregunta sobre Jesús | D |\n| \"Soy católico\" | Católico | Lo que compartimos, y la Biblia en la mano | E |\n\n**Un consejo:** si alguien está **enfadado** con Dios, no está siendo \"irracional\": quizá esté **herido**. No le respondas con un silogismo. Pregúntale qué pasó.",
+   "cuerpo": "La pregunta más útil no es \"¿crees en Dios?\", sino \"**¿por qué no crees?**\" o \"**¿qué te alejó?**\". Muchas veces la respuesta no es un argumento, sino **una historia**.\n\n| Si tu amigo dice… | Probablemente es… | Lo que necesita primero | Ruta |\n|---|---|---|---|\n| \"No hay evidencia\" | Ateo racionalista | Rigor, respeto y buenas razones | A1 |\n| \"Si Dios existe, ¿por qué permitió…?\" o \"La Iglesia me hizo daño\" | Ateo herido | **Ser escuchado.** Compasión antes que argumentos | A2 |\n| \"No sé, no se puede saber\" | Agnóstico | Un motivo para buscar | B |\n| \"Creo en Dios, pero no en las religiones\" | Dios sin religión | Ver que Jesús no es una religión, sino una Persona | C |\n| \"Creo en la energía, en el universo\" | Espiritual sin Dios personal | Pasar de \"algo\" a \"Alguien\" | C2 |\n| \"Soy musulmán / judío / budista…\" | Otra religión | Respeto profundo y la pregunta sobre Jesús | D |\n| \"Soy católico\" | Católico | Lo que compartimos, y la Biblia en la mano | E |\n| \"San Lázaro me cumplió\", \"Le debo una promesa a la Virgen\" | Devoto de un santo o una Virgen | Respeto por lo que vivió, y descubrir que Jesús no cobra | G |\n| \"Tengo hecho santo\", \"Soy hijo de Ochún\" | Cree en los orishas | Respeto por su historia, y nada de miedo | Y |\n\n**Un consejo:** si alguien está **enfadado** con Dios, no está siendo \"irracional\": quizá esté **herido**. No le respondas con un silogismo. Pregúntale qué pasó.",
    "opciones": [],
    "comun": "",
    "desplegables": [],
@@ -3021,6 +3675,32 @@ window.CONTENIDO = {
   "K8",
   "K9",
   "K10",
+  "V0",
+  "V1",
+  "V2a",
+  "V2b",
+  "V2c",
+  "V2d",
+  "V3",
+  "V4a",
+  "V4b",
+  "V4c",
+  "V5",
+  "V6",
+  "V7",
+  "V8",
+  "Y0",
+  "Y1",
+  "Y2",
+  "Y3a",
+  "Y3b",
+  "Y3c",
+  "Y4",
+  "Y5",
+  "Y6",
+  "Y7",
+  "Y7b",
+  "Y8",
   "F0",
   "F1",
   "F2",
@@ -3549,6 +4229,111 @@ window.CONTENIDO = {
       "etiquetas": "homosexualidad, LGBT, sexualidad, homofobia",
       "cuerpo": "Es una pregunta seria, y merece una conversación, no una frase. Lo que sí podemos decirte: **Dios ama a toda persona sin excepción**, y Jesús fue conocido por sentarse a la mesa con quienes otros despreciaban. La Biblia llama a **todos**, sin distinción, a poner su vida entera bajo Jesús, y nadie entra por ser moralmente superior. Si quieres hablarlo a fondo, hazlo con un cristiano que **sepa escuchar**.",
       "ver": [],
+      "fuentes": []
+     }
+    ]
+   },
+   {
+    "titulo": "Santos, promesas y orishas",
+    "items": [
+     {
+      "id": "P49",
+      "titulo": "\"A mí el santo (o la Virgen) me cumplió\"",
+      "etiquetas": "San Lázaro, Caridad del Cobre, Guadalupe, San Judas, milagro, favor, manda, promesa",
+      "cuerpo": "Nos alegramos contigo, y no negamos lo que viviste. Solo preguntamos **de dónde viene** lo bueno. La Biblia dice que \"todo don perfecto desciende de lo alto\", del Padre *(Santiago 1:17)*. Cuando Pedro curó a un hombre, no dejó que lo miraran a él: señaló a Jesús *(Hechos 3:12-16)*. Quizá el favor que recibiste era una invitación a conocer **a quien lo dio**.",
+      "ver": [
+       "V4c",
+       "V2a",
+       "V2b"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P50",
+      "titulo": "\"Si no cumplo la promesa, me castiga\"",
+      "etiquetas": "promesa, manda, castigo, miedo, San Lázaro, Virgen, deuda",
+      "cuerpo": "Es un peso enorme, y mucha gente lo lleva en silencio. Pero piensa: quien te ayuda por amor, ¿te haría daño por no pagarle? \"El perfecto amor **echa fuera el temor**\" *(1 Juan 4:18)*. Jesús no cobra los favores: en la cruz dijo \"**Consumado es**\" *(Juan 19:30)*. Si algo te pesa, díselo a Él. Si prometiste algo bueno, hazlo por gratitud. Si prometiste hacerte daño, Él no lo necesita.",
+      "ver": [
+       "V7",
+       "V6"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P51",
+      "titulo": "\"Dios está muy ocupado; por eso le pido a un santo\"",
+      "etiquetas": "intercesión, intermediario, mediador, santos, Virgen, digno",
+      "cuerpo": "Hay humildad en esa idea. Pero Dios no tiene una cola de espera: Jesús dijo que hasta los cabellos de tu cabeza están contados *(Mateo 10:30)*. Y fue Él quien nos invitó: \"**Venid a mí**\" *(Mateo 11:28)*. La Biblia habla de \"un solo mediador entre Dios y los hombres, Jesucristo hombre\" *(1 Timoteo 2:5)*. No tienes que ser digno para hablarle. Basta con que quieras hacerlo.",
+      "ver": [
+       "V4b",
+       "K5"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P52",
+      "titulo": "\"La Virgen es parte de mi patria y de mi familia\"",
+      "etiquetas": "Guadalupe, Caridad del Cobre, Cachita, morenita, México, Cuba, patria, tradición, cultura",
+      "cuerpo": "Lo entendemos: es tu abuela rezando, tu tierra, tu bandera. Nadie te pide que dejes de amar eso. Y honramos a María: creyó cuando era difícil creer. Solo te invitamos a hacer lo que **ella** pidió: \"Haced todo lo que os dijere\" *(Juan 2:5)*. Puedes querer mucho a tu gente y tu historia y, a la vez, poner tu confianza **en su Hijo**.",
+      "ver": [
+       "V2b",
+       "K6"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P53",
+      "titulo": "\"¿Puedo creer en Jesús y en los orishas a la vez?\"",
+      "etiquetas": "santería, yoruba, Regla de Ocha, lucumí, Changó, Shangó, Ochún, Oshún, Yemayá, Obatalá, Elegguá, Babalú Ayé, las dos cosas",
+      "cuerpo": "Mucha gente lo hace, y con sinceridad. Pero Jesús no se presentó como una ayuda más, sino como **el único camino** al Padre *(Juan 14:6)*: \"Ninguno puede servir a dos señores\" *(Mateo 6:24)*. Si es quien dijo ser, el Creador hecho hombre, no necesitas a nadie más. Si no lo es, no merece ni un rincón del altar. Por eso la primera pregunta no es qué dejar, sino **quién es Él**.",
+      "ver": [
+       "Y8",
+       "Y2"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P54",
+      "titulo": "\"Si dejo mi religión, me va a pasar algo malo\"",
+      "etiquetas": "santería, santo hecho, iniciación, castigo, miedo, brujería, daño, trabajo, maldición, mal de ojo",
+      "cuerpo": "Ese miedo es muy real, y no nos reímos de él. La Biblia dice que Jesús venció a **todo** poder *(Colosenses 2:15)* y que nada \"nos podrá separar del amor de Dios\" *(Romanos 8:38-39)*. No te promete una vida sin problemas, porque nadie la tiene. Pero un problema no será un castigo por haberte acercado a Él. Ve a tu ritmo y busca a un cristiano que te escuche **sin asustarte**.",
+      "ver": [
+       "Y7b",
+       "Y7"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P55",
+      "titulo": "\"El cristianismo es la religión de los que nos esclavizaron\"",
+      "etiquetas": "esclavitud, colonia, África, racismo, conquista, imposición",
+      "cuerpo": "Muchos esclavizadores se llamaban cristianos. Fue un pecado gravísimo, y no tiene excusa. Pero traicionaban a Jesús, que nació pobre, murió con un castigo de esclavos y vino \"a pregonar libertad a los cautivos\" *(Lucas 4:18)*. Y la fe en Él no llegó a África con los barcos negreros: ya estaba allí **más de mil años antes**, en Egipto y en Etiopía. No juzgues a Jesús por quienes lo desobedecieron.",
+      "ver": [
+       "Y6"
+      ],
+      "fuentes": [
+       "**Fuente:** sobre la conversión del reino de Aksum (Etiopía) en el siglo IV: Rufino de Aquilea, *Historia eclesiástica* 10.9-10."
+      ]
+     },
+     {
+      "id": "P56",
+      "titulo": "\"La consulta me dijo cosas que nadie sabía\"",
+      "etiquetas": "caracoles, Ifá, babalawo, adivinación, registro, cartas, tarot, santero, vidente",
+      "cuerpo": "No vamos a decirte que lo inventas. Pero que algo acierte no demuestra que **te convenga**, ni que te quiera. La Biblia pide no buscar respuestas en la adivinación *(Deuteronomio 18:10-12)*, y ofrece algo mejor: pedirle sabiduría directamente a Dios, \"el cual da a todos abundantemente y sin reproche\" *(Santiago 1:5)*. Él no solo conoce tu futuro: **quiere caminarlo contigo**.",
+      "ver": [
+       "Y3b"
+      ],
+      "fuentes": []
+     },
+     {
+      "id": "P57",
+      "titulo": "\"Yo hablo con mis muertos\"",
+      "etiquetas": "muertos, egun, espíritus, espiritismo, ancestros, bóveda, duelo, difuntos, misa espiritual",
+      "cuerpo": "Detrás de eso suele haber mucho amor, y echar de menos a alguien duele. La Biblia nos invita a llevarle ese dolor a Dios, no a los muertos: \"¿Consultará a los muertos por los vivos?\" *(Isaías 8:19)*. No es frialdad. Jesús **lloró** ante la tumba de un amigo *(Juan 11:35)*, y luego dijo: \"Yo soy la resurrección y la vida\". Puedes hablarle a Él de la persona que extrañas.",
+      "ver": [
+       "V2a",
+       "J5b"
+      ],
       "fuentes": []
      }
     ]
