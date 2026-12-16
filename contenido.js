@@ -219,8 +219,8 @@ window.CONTENIDO = {
    "comun": "",
    "desplegables": [
     {
-     "titulo": "Lo que diría un escéptico:",
-     "cuerpo": "Aparecen **en el vacío cuántico**, que no es la \"nada\": es un campo con energía, regido por leyes físicas. Que no sepamos predecir *cuándo* aparece una partícula no significa que surja de nada."
+     "titulo": "Lo que diría un escéptico: \"En física cuántica las partículas aparecen sin causa.\"",
+     "cuerpo": "**Respuesta:**\nAparecen **en el vacío cuántico**, que no es la \"nada\": es un campo con energía, regido por leyes físicas. Que no sepamos predecir *cuándo* aparece una partícula no significa que surja de nada."
     }
    ],
    "fuentes": [],
@@ -240,8 +240,8 @@ window.CONTENIDO = {
    "comun": "",
    "desplegables": [
     {
-     "titulo": "Lo que diría un escéptico:",
-     "cuerpo": "Es posible, y hay físicos serios que lo estudian. El teorema se aplica también a esos modelos si se expanden en promedio; otros lo esquivan, pero por ahora son especulativos. Si este paso no te convence, responde que no: hay otras pistas que no dependen de él."
+     "titulo": "Lo que diría un escéptico: \"Quizá hubo un universo antes, o un multiverso eterno.\"",
+     "cuerpo": "**Respuesta:**\nEs posible, y hay físicos serios que lo estudian. El teorema se aplica también a esos modelos si se expanden en promedio; otros lo esquivan, pero por ahora son especulativos. Si este paso no te convence, responde que no: hay otras pistas que no dependen de él."
     }
    ],
    "fuentes": [
@@ -268,8 +268,8 @@ window.CONTENIDO = {
    "comun": "",
    "desplegables": [
     {
-     "titulo": "Lo que diría un escéptico:",
-     "cuerpo": "Nadie: según el paso 1, solo necesita causa **lo que empieza a existir**, y Dios, por definición, no empezó. No es una trampa: el ateo también cree que algo es eterno (la materia, las leyes). La pregunta no es *si* hay algo eterno, sino **qué es**: ¿materia ciega o una mente?"
+     "titulo": "Lo que diría un escéptico: \"¿Y quién creó a Dios?\"",
+     "cuerpo": "**Respuesta:**\nNadie: según el paso 1, solo necesita causa **lo que empieza a existir**, y Dios, por definición, no empezó. No es una trampa: el ateo también cree que algo es eterno (la materia, las leyes). La pregunta no es *si* hay algo eterno, sino **qué es**: ¿materia ciega o una mente?"
     }
    ],
    "fuentes": [],
@@ -356,8 +356,8 @@ window.CONTENIDO = {
    "comun": "",
    "desplegables": [
     {
-     "titulo": "Lo que diría un escéptico:",
-     "cuerpo": "A veces sí, para cosas prácticas como dónde hay un león. Pero la física cuántica o la filosofía no ayudaron a sobrevivir a nadie en la sabana. Y si la selección solo garantiza que **sobrevivas**, no que **aciertes**, la duda de Darwin sigue en pie."
+     "titulo": "Lo que diría un escéptico: \"La evolución favorece creencias verdaderas, porque ayudan a sobrevivir.\"",
+     "cuerpo": "**Respuesta:**\nA veces sí, para cosas prácticas como dónde hay un león. Pero la física cuántica o la filosofía no ayudaron a sobrevivir a nadie en la sabana. Y si la selección solo garantiza que **sobrevivas**, no que **aciertes**, la duda de Darwin sigue en pie."
     }
    ],
    "fuentes": [
@@ -395,12 +395,12 @@ window.CONTENIDO = {
    "comun": "",
    "desplegables": [
     {
-     "titulo": "Lo que diría un escéptico:",
-     "cuerpo": "Eso puede explicar por qué **sentimos** ciertas cosas, pero no por qué **deben** obligarnos. Si la evolución nos hubiera hecho como a ciertas especies que matan a las crías ajenas, ¿eso sería \"bueno\"? Un sentimiento útil no es lo mismo que una verdad moral."
+     "titulo": "Lo que diría un escéptico: \"La moral es un producto de la evolución: la cooperación ayudó a sobrevivir.\"",
+     "cuerpo": "**Respuesta:**\nEso puede explicar por qué **sentimos** ciertas cosas, pero no por qué **deben** obligarnos. Si la evolución nos hubiera hecho como a ciertas especies que matan a las crías ajenas, ¿eso sería \"bueno\"? Un sentimiento útil no es lo mismo que una verdad moral."
     },
     {
-     "titulo": "Lo que diría un escéptico:",
-     "cuerpo": "Ninguna de las dos: el bien no está **por encima** de Dios ni es **un capricho** suyo. Es **su propia naturaleza**. Dios manda el bien porque Él **es** bueno."
+     "titulo": "Otra objeción: \"¿Y el dilema de Eutifrón? ¿Algo es bueno porque Dios lo manda, o Dios lo manda porque es bueno?\"",
+     "cuerpo": "**Respuesta:**\nNinguna de las dos: el bien no está **por encima** de Dios ni es **un capricho** suyo. Es **su propia naturaleza**. Dios manda el bien porque Él **es** bueno."
     },
     {
      "titulo": "Las cosas que das por supuestas",
